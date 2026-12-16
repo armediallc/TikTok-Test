@@ -1,6 +1,6 @@
 # Glimmerwick: village, seasons and gameplay-style videos
 
-The channel's home base is **Glimmerwick**, a moss-roofed fae village at the edge of Moonmoss Hollow.
+The channel's home base is **Glimmerwick**, a moss-roofed fae village beneath **Starhold Castle**, at the edge of Moonmoss Hollow. Everything is in the [90s psychedelic CGI style](dream-tour-style.md).
 The Lantern Market lands in its square on full moons, and past the Wardgate lies the **Gloamwood**, full of evil fairies, goblins and worse.
 Full details: [Glimmerwick world page](worlds/glimmerwick.md) · map below.
 
@@ -10,7 +10,9 @@ Full details: [Glimmerwick world page](worlds/glimmerwick.md) · map below.
 ![Seasons](../visuals/glimmerwick-seasons.png)
 ![Times of day](../visuals/glimmerwick-times.png)
 
-**Times of day:** `dawn` · `day` · `golden-hour` · `dusk` · `night` · `full-moon`
+**Times of day:** `sunrise` · `dawn` · `day` · `golden-hour` · `sunset` · `dusk` · `night` · `full-moon`
+
+Sunrise and sunset get their own psychedelic colour schemes (tie-dye swirl skies). Full-moon nights get a swirling galaxy sky.
 **Seasons:** `spring` · `summer` · `autumn` · `winter`
 
 ### How to keep the landscape consistent (the important part)
@@ -22,7 +24,7 @@ AI models redraw a scene from scratch every time, so "the same village" drifts u
    python generate.py image --preset glimmerwick:image:1 --season summer --time day --name master
    ```
    Rename your favourite to `outputs\master.png`.
-3. **Use it as a reference** for every other season and time. The generator tells the model to *"keep the exact same place, buildings, layout and camera angle as @ref1"*:
+3. **Use it as a reference** for every other season and time. The generator tells the model to keep the *"same place, buildings, layout and camera angle as @ref1"*:
    ```powershell
    # one variation
    python generate.py image --preset glimmerwick:image:1 --ref outputs\master.png --season winter --time night
@@ -59,7 +61,18 @@ tavern · apothecary · dream shop · lamplighter's workshop · library in the o
    ```
 Add the `prompt-enter.png` HUD overlay on clip 1 ("[E] Enter …") for the game feel.
 
-## 3. Into the Gloamwood (live-action gameplay feel)
+## 3. Characters you run into
+Sixteen characters react to the viewer (no dialogue, they act it out): knights, a squire, wizards, fairies, goblins, a goblin king, a troll, a gnome, mushroom folk, a sun spirit and more.
+
+![Encounters](../visuals/encounters.png)
+
+```powershell
+python generate.py image --preset glimmerwick:portrait:4             # still of the wizard
+python generate.py video --preset glimmerwick:meet:4 --shot face     # he reacts to you
+```
+Full table: [world page](worlds/glimmerwick.md#characters-you-run-into).
+
+## 4. Into the Gloamwood (video-game feel)
 **Enemies:** Gloam Sprites (evil fairies) · Bramble Goblins · Wisp Lures · Mossback Troll (mini-boss) · The Thorn Queen (final boss). See the [bestiary](worlds/glimmerwick.md#bestiary).
 
 ### Gameplay camera shots (`--shot`)
@@ -71,7 +84,7 @@ Add the `prompt-enter.png` HUD overlay on clip 1 ("[E] Enter …") for the game 
 | `bodycam` | Chest-mounted action cam, slight shake | Found-footage horror moments |
 | `drone` | Smooth aerial | Establishing shots, seasons |
 
-Glimmerwick defaults to the **live-action** style (photoreal, cinema camera). Use `--style painterly` for an illustrated look.
+Everything uses the **90s psychedelic CGI** style by default ([style guide](dream-tour-style.md)). `--style painterly` and `--style live-action` are still available for experiments.
 
 ### Making it feel like real gameplay
 - **Keep the player consistent:** generate one image of *The Wanderer* (prompt on the world page) and pass it as `--ref` for over-the-shoulder shots.
@@ -93,7 +106,7 @@ All overlays avoid TikTok's on-screen buttons and caption area.
 
 ![HUD preview](../visuals/hud-preview.png)
 
-- **Sound sells it:** footsteps change from cobbles to leaves at the Wardgate, a low drone when enemies are near, a UI "ding" on quest banners.
+- **Music only:** let the song carry it, and cut on the beat. The HUD overlays are optional extras for a video-game episode.
 
 ### Episode series: *"Into the Gloamwood"* (Part 1–5)
 | Part | Clips (presets) | Overlays | Hook text |

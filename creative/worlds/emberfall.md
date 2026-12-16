@@ -49,10 +49,10 @@ Hulking knight whose armour is fused with basalt; a furnace glows through the ga
 - Cloak snapping in hot wind
 - Lava slowly pulsing in floor cracks
 
-## Audio
-- **Music prompt** (Eleven Music): Slow dark-fantasy choir over low cello drones and distant war drums, a mournful solo female voice, 70 BPM, epic and sorrowful
-- **Sound effects** (SFX 2.1): Crackling embers with distant rumbling lava; Heavy armoured footsteps on stone and ash; A deep bell tolling in a vast ruined hall
-- **Narrator voice:** Low, weathered narrator; slow and solemn
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Slow dark-fantasy choir over low cello drones and distant war drums, a mournful solo female voice, 70 BPM, epic and sorrowful
+- **Optional sound accents** (SFX 2.1): Crackling embers with distant rumbling lava; Heavy armoured footsteps on stone and ash; A deep bell tolling in a vast ruined hall
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset emberfall:image:1`):

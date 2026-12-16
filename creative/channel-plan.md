@@ -1,5 +1,7 @@
 # Channel plan: Violet & Neon Jade
 
+> **Style update:** everything is now made in the [90s psychedelic CGI style](dream-tour-style.md), music only. The generator applies it automatically.
+
 ![Channel look](../visuals/channel-look.png)
 
 ## Direction
@@ -76,9 +78,11 @@ Tip: run each video preset as an **image first** (8 credits) to check the look, 
 
 ### Day 6: Lore drop, *The Lamplighter*
 - **Clips:** `lantern-market:image:4` still (8) + `python generate.py video --preset lantern-market:video:5` (60) + `moonmoss:video:6` Glimmerkin scattering (60)
-- **Narration** (Runway text-to-speech, slow and theatrical):
-  > "Every full moon, the Lamplighter walks the Market. Every lantern it passes comes alive. The Glimmerkin hide when it comes… because the last time it went out, so did the forest."
-- **Audio:** low drone + lanterns igniting (whoosh-flicker SFX).
+- **On-screen text** (one line per clip, music only):
+  1. "Every full moon, the Lamplighter walks the Market."
+  2. "Every lantern it passes comes alive."
+  3. "The Glimmerkin always hide. 👀"
+- **Audio:** your song; optional quiet whoosh as lanterns ignite.
 - **Caption:** *Part 1 of the Lamplighter lore 🏮 follow for part 2 #lore #fantasystory #aiart*
 - **Credits:** 128
 

@@ -290,10 +290,43 @@ const TIME = {
   dawn: { sky: ['#3b2a6b', '#c98bc4', '#ffc7a8'], tint: '#e7a7c6', amt: 0.25, lit: 0.4, sun: { x: 0.2, y: 760, c: '#ffd9b8' } },
   day: { sky: ['#2f7fd0', '#6fb4ea', '#cfe8f7'], tint: '#ffffff', amt: 0.0, lit: 0.0, sun: { x: 0.75, y: 230, c: '#fff6d6' } },
   'golden-hour': { sky: ['#5b3a8e', '#e0703c', '#ffcf7a'], tint: '#ffb347', amt: 0.28, lit: 0.3, sun: { x: 0.82, y: 700, c: '#ffd27a' } },
-  dusk: { sky: ['#12061F', '#3d1a7a', '#8A3FFC'], tint: '#3a1c6e', amt: 0.55, lit: 0.85, moon: { x: 0.7, y: 300 } },
-  night: { sky: ['#05020d', '#12061F', '#2a0f55'], tint: '#120a2a', amt: 0.72, lit: 1, moon: { x: 0.72, y: 260 } },
-  'full-moon': { sky: ['#0a0420', '#1B1033', '#4a1c8a'], tint: '#1b1040', amt: 0.6, lit: 1, moon: { x: 0.5, y: 330, big: true }, lanterns: true },
+  sunrise: { sky: ['#5A2BD8', '#FF2E9A', '#FF8C1A', '#FFE14D'], tint: '#ff9ab5', amt: 0.22, lit: 0.35, sun: { x: 0.8, y: 640, c: '#FFD166', rays: true }, swirl: ['#FF2E9A', '#FF8C1A', '#FFE14D'] },
+  sunset: { sky: ['#2a0f55', '#8A2BE2', '#FF2E9A', '#FF8C1A'], tint: '#e0379b', amt: 0.4, lit: 0.6, sun: { x: 0.25, y: 690, c: '#FF9A3C', rays: true }, swirl: ['#FF2E9A', '#8A2BE2', '#FF8C1A'], sparkles: 30 },
+  dusk: { sky: ['#12061F', '#3d1a7a', '#8A3FFC'], tint: '#3a1c6e', amt: 0.55, lit: 0.85, moon: { x: 0.7, y: 300 }, sparkles: 20 },
+  night: { sky: ['#05020d', '#12061F', '#2a0f55'], tint: '#120a2a', amt: 0.72, lit: 1, moon: { x: 0.72, y: 260 }, sparkles: 40 },
+  'full-moon': { sky: ['#0a0420', '#1B1033', '#4a1c8a'], tint: '#1b1040', amt: 0.6, lit: 1, moon: { x: 0.78, y: 200 }, lanterns: true, galaxy: true, sparkles: 70 },
 };
+
+function sparkle(ctx, x, y, r, col) { // 90s CGI four-point star
+  const g = ctx.createRadialGradient(x, y, 0, x, y, r * 2.2); g.addColorStop(0, hexA(col, 0.9)); g.addColorStop(1, hexA(col, 0)); ctx.fillStyle = g; ctx.fillRect(x - r * 2.2, y - r * 2.2, r * 4.4, r * 4.4);
+  ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.moveTo(x, y - r * 2); ctx.lineTo(x + r * 0.22, y - r * 0.22); ctx.lineTo(x + r * 2, y); ctx.lineTo(x + r * 0.22, y + r * 0.22); ctx.lineTo(x, y + r * 2); ctx.lineTo(x - r * 0.22, y + r * 0.22); ctx.lineTo(x - r * 2, y); ctx.lineTo(x - r * 0.22, y - r * 0.22); ctx.fill();
+}
+function swirlSky(ctx, cx, cy, cols, maxR, alpha) { // psychedelic tie-dye spiral
+  ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.lineCap = 'round';
+  const arms = cols.length * 2;
+  for (let a = 0; a < arms; a++) { ctx.strokeStyle = hexA(cols[a % cols.length], alpha); ctx.beginPath();
+    for (let r = 8; r < maxR; r += 6) { const th = a * (Math.PI * 2 / arms) + r / 95; ctx.lineWidth = 6 + r / 9; const x = cx + Math.cos(th) * r, y = cy + Math.sin(th) * r * 0.82; r === 8 ? ctx.moveTo(x, y) : ctx.lineTo(x, y); }
+    ctx.stroke(); }
+  ctx.restore();
+}
+function galaxySky(ctx, R) {
+  const cx = 470, cy = 300; swirlSky(ctx, cx, cy, ['#5A2BD8', '#33E6FF', '#FF2E9A'], 620, 0.16);
+  for (let i = 0; i < 520; i++) { const t = R() * 14, arm = (i % 3) * 2.09, rr = 18 + t * 38 + R() * 30, th = arm + t * 0.62 + R() * 0.3;
+    const x = cx + Math.cos(th) * rr, y = cy + Math.sin(th) * rr * 0.8; ctx.fillStyle = hexA(['#ffffff', '#FFD166', '#33E6FF', '#FF9AE0'][i % 4], 0.5 + R() * 0.5); ctx.beginPath(); ctx.arc(x, y, 1 + R() * 2.6, 0, 7); ctx.fill(); }
+  const core = ctx.createRadialGradient(cx, cy, 0, cx, cy, 120); core.addColorStop(0, 'rgba(255,240,220,0.9)'); core.addColorStop(1, 'rgba(255,200,240,0)'); ctx.fillStyle = core; ctx.fillRect(cx - 120, cy - 120, 240, 240);
+}
+function castle(ctx, x, base, shade, lit, banner) {
+  const stone = shade('#4a5a9a'), dark = shade('#2a3366', 0.05), roof = shade('#2f3fb0');
+  ctx.fillStyle = stone; ctx.fillRect(x - 120, base - 150, 240, 150);                    // keep wall
+  for (let k = 0; k < 6; k++) ctx.fillRect(x - 120 + k * 44, base - 168, 26, 20);         // crenellations
+  [[-130, 250, 42], [130, 230, 40], [-40, 300, 48], [55, 280, 44]].forEach(([dx, h, w]) => {
+    ctx.fillStyle = stone; ctx.fillRect(x + dx - w / 2, base - h, w, h);
+    ctx.fillStyle = roof; ctx.beginPath(); ctx.moveTo(x + dx - w / 2 - 8, base - h); ctx.lineTo(x + dx, base - h - w * 1.5); ctx.lineTo(x + dx + w / 2 + 8, base - h); ctx.fill();
+    ctx.fillStyle = banner; ctx.fillRect(x + dx - 1, base - h - w * 1.5 - 30, 3, 30); ctx.beginPath(); ctx.moveTo(x + dx + 2, base - h - w * 1.5 - 30); ctx.lineTo(x + dx + 26, base - h - w * 1.5 - 22); ctx.lineTo(x + dx + 2, base - h - w * 1.5 - 14); ctx.fill();
+    for (let wy = base - h + 30; wy < base - 40; wy += 46) { ctx.fillStyle = mix(dark, '#FFD84A', lit); ctx.fillRect(x + dx - 7, wy, 14, 20); }
+  });
+  ctx.fillStyle = mix(dark, '#FFD84A', lit * 0.8); ctx.beginPath(); ctx.arc(x, base - 40, 26, Math.PI, 0); ctx.fillRect(x - 26, base - 40, 52, 40); ctx.fill();
+}
 function drawVillage(ctx, s, R) {
   const se = SEASON[s.season], ti = TIME[s.time], night = ti.lit > 0.5;
   const shade = (c, extra = 0) => mix(c, ti.tint, Math.min(0.9, ti.amt + extra));
@@ -301,12 +334,19 @@ function drawVillage(ctx, s, R) {
   const g = ctx.createLinearGradient(0, 0, 0, 1000); ti.sky.forEach((c, i) => g.addColorStop(i / (ti.sky.length - 1), c));
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
   if (night || s.time === 'dawn') drawStarsBg(ctx, R, night ? 240 : 60, '#ffffff', 650);
+  if (ti.galaxy) galaxySky(ctx, rng('galaxy'));
+  if (ti.swirl) swirlSky(ctx, W * ti.sun.x, ti.sun.y, ti.swirl, 900, 0.12);
+  if (ti.sun && ti.sun.rays) { ctx.save(); ctx.translate(W * ti.sun.x, ti.sun.y); for (let k = 0; k < 16; k++) { ctx.rotate(Math.PI / 8); ctx.fillStyle = hexA(k % 2 ? '#FFE14D' : '#FF8C1A', 0.9); ctx.beginPath(); ctx.moveTo(-22, -95); ctx.lineTo(0, -170 - (k % 2) * 40); ctx.lineTo(22, -95); ctx.fill(); } ctx.restore(); }
   if (ti.sun) { const x = W * ti.sun.x, gl = ctx.createRadialGradient(x, ti.sun.y, 20, x, ti.sun.y, 520); gl.addColorStop(0, hexA(ti.sun.c, 0.7)); gl.addColorStop(1, hexA(ti.sun.c, 0)); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H); ctx.fillStyle = ti.sun.c; ctx.beginPath(); ctx.arc(x, ti.sun.y, 80, 0, 7); ctx.fill(); }
   if (ti.moon) { const x = W * ti.moon.x, r = ti.moon.big ? 150 : 70, gl = ctx.createRadialGradient(x, ti.moon.y, r, x, ti.moon.y, r * 4); gl.addColorStop(0, 'rgba(232,243,255,0.35)'); gl.addColorStop(1, 'rgba(232,243,255,0)'); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#eef4ff'; ctx.beginPath(); ctx.arc(x, ti.moon.y, r, 0, 7); ctx.fill(); }
   // far hills + forest wall
   const R2 = rng('glimmerwick-layout'); // layout never changes between seasons
   ridge(ctx, shade(mix(se.trees, ti.sky[2], 0.55)), 700, 120, 1, R2);
   for (let k = 0; k < 26; k++) { const x = k * 44 + R2() * 20, y = 760 + R2() * 40, r = 60 + R2() * 40; ctx.fillStyle = shade(se.trees, 0.08); ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); if (s.season === 'winter') { ctx.fillStyle = shade('#f4f8fc', 0.05); ctx.beginPath(); ctx.arc(x, y - r * 0.55, r * 0.6, Math.PI, 0); ctx.fill(); } }
+  // Starhold Castle on the left hill
+  ctx.fillStyle = shade(mix(se.ground, '#2a3550', 0.3)); ctx.beginPath(); ctx.moveTo(-40, 820); ctx.quadraticCurveTo(170, 600, 380, 820); ctx.fill();
+  castle(ctx, 170, 690, shade, ti.lit, '#8A3FFC');
+  if (s.season === 'winter') { ctx.fillStyle = shade('#f4f8fc'); ctx.beginPath(); ctx.moveTo(-40, 820); ctx.quadraticCurveTo(170, 640, 380, 820); ctx.quadraticCurveTo(170, 700, -40, 820); ctx.fill(); }
   // ground
   ctx.fillStyle = shade(se.ground); ctx.beginPath(); ctx.moveTo(0, 820); ctx.bezierCurveTo(300, 790, 700, 830, W, 800); ctx.lineTo(W, H); ctx.lineTo(0, H); ctx.fill();
   // great hollow oak
@@ -345,8 +385,9 @@ function drawVillage(ctx, s, R) {
   if (s.season === 'winter') for (let k = 0; k < 380; k++) dot(R5() * W, R5() * 1400, 1 + R5() * 3, '#ffffff', 0.5 + R5() * 0.5);
   if (s.season === 'spring') for (let k = 0; k < 70; k++) { ctx.save(); ctx.translate(R5() * W, R5() * 1350); ctx.rotate(R5() * 6); ctx.fillStyle = hexA(se.bloom[k % 2], 0.85); ctx.beginPath(); ctx.ellipse(0, 0, 8, 4, 0, 0, 7); ctx.fill(); ctx.restore(); }
   if (s.season === 'autumn') for (let k = 0; k < 60; k++) { ctx.save(); ctx.translate(R5() * W, R5() * 1350); ctx.rotate(R5() * 6); ctx.fillStyle = shade(se.bloom[k % 3]); ctx.beginPath(); ctx.ellipse(0, 0, 11, 6, 0, 0, 7); ctx.fill(); ctx.restore(); }
-  if (s.season === 'summer' && ti.lit > 0.3) for (let k = 0; k < 120; k++) { const x = R5() * W, y = 500 + R5() * 850, gl = ctx.createRadialGradient(x, y, 0, x, y, 14); gl.addColorStop(0, hexA('#1FE08F', 0.8)); gl.addColorStop(1, hexA('#1FE08F', 0)); ctx.fillStyle = gl; ctx.fillRect(x - 14, y - 14, 28, 28); }
-  if (ti.lanterns) for (let k = 0; k < 40; k++) lantern(ctx, R5() * W, 120 + R5() * 700, 9 + R5() * 9, k % 3 ? '#FFB347' : '#1FE08F');
+  if (s.season === 'summer' && ti.lit >= 0.85) for (let k = 0; k < 120; k++) { const x = R5() * W, y = 500 + R5() * 850, gl = ctx.createRadialGradient(x, y, 0, x, y, 14); gl.addColorStop(0, hexA('#1FE08F', 0.8)); gl.addColorStop(1, hexA('#1FE08F', 0)); ctx.fillStyle = gl; ctx.fillRect(x - 14, y - 14, 28, 28); }
+  if (ti.lanterns) for (let k = 0; k < 30; k++) lantern(ctx, R5() * W, 420 + R5() * 450, 9 + R5() * 9, k % 3 ? '#FFB347' : '#1FE08F');
+  if (ti.sparkles) for (let k = 0; k < ti.sparkles; k++) sparkle(ctx, R5() * W, R5() * 760, 3 + R5() * 9, ['#33E6FF', '#FF9AE0', '#FFD166', '#ffffff'][k % 4]);
 }
 
 const LAYERS = { village: drawVillage, spires: drawSpires, trees: drawTrees, columns: drawColumns, islands: drawIslands, dunes: drawDunes, ice: drawIce, rooftops: drawRooftops, inkmountains: drawInkMountains };

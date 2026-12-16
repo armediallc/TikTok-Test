@@ -8,7 +8,8 @@ Vertical (9:16) fantasy images and videos for TikTok, made with the Runway API.
 | Folder / file | What it is |
 |---|---|
 | [`creative/`](creative/README.md) | **The creative bible.** The Glimmerwick village home base plus 8 original worlds: themes, colours, characters, enemies, movement, audio, video ideas and book/game inspiration |
-| [`creative/village-and-gameplay.md`](creative/village-and-gameplay.md) | **Start here:** seasons and times of day, building tours, gameplay-style videos |
+| [`creative/dream-tour-style.md`](creative/dream-tour-style.md) | **Start here:** the 90s psychedelic CGI style and the first video, shot by shot |
+| [`creative/village-and-gameplay.md`](creative/village-and-gameplay.md) | The village: seasons, times of day, characters you meet, building tours |
 | [`visuals/`](visuals/) | Moodboards (1080×1920), season grids, game map, and [`hud/`](visuals/hud) overlays for CapCut |
 | `generate.py` | The program that sends prompts to Runway and saves the results in `outputs/` |
 | `tools/` | Rebuilds the moodboards and world pages from `creative/worlds.json` (you don't need this to make videos) |
@@ -53,6 +54,7 @@ Each time you open a new PowerShell window, first run `.venv\Scripts\Activate.ps
 ```powershell
 python generate.py list                                  # every preset, season, time and shot
 python generate.py image --preset glimmerwick:image:1 --season winter --time night --dry-run   # check prompt + cost first
+python generate.py video --preset glimmerwick:meet:15 --shot face   # the goblin king reacts to you
 python generate.py image --preset emberfall:image:1      # a still (~8 credits)
 python generate.py video --preset emberfall:video:1      # a 5-second vertical clip (60 credits)
 python generate.py image "a glowing fox spirit in a snowy forest"   # your own prompt
@@ -74,10 +76,10 @@ The [village guide](creative/village-and-gameplay.md) walks through these step b
 | Option | Meaning |
 |---|---|
 | `--preset world:kind:n` | Use a ready-made prompt from the creative bible |
-| `--season` / `--time` | spring, summer, autumn, winter / dawn, day, golden-hour, dusk, night, full-moon |
-| `--shot` | Gameplay camera: fps, combat, ots, bodycam, drone |
+| `--season` / `--time` | spring, summer, autumn, winter / sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon |
+| `--shot` | Camera: glide, face (the Dream Tour moves), fps, combat, ots, bodycam, drone |
 | `--ref master.png` | Keep the same place or character as a reference image (up to 3) |
-| `--style` | painterly or live-action |
+| `--style` | dream-cgi (default: 90s psychedelic CGI), painterly or live-action |
 | `--dry-run` | Show the final prompt and credit cost without spending anything |
 | `--duration 5` | Video length, 2–10 seconds (12 credits per second) |
 | `--image file.png` | Start the video from your own image |

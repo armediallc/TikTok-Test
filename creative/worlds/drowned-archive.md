@@ -49,10 +49,10 @@ Weathered marble colossus streaked with green verdigris tears; its eyes glow gol
 - Dust motes in soft light beams
 - Statue eyes slowly igniting
 
-## Audio
-- **Music prompt** (Eleven Music): Minimal ambient piano with soft reverb, distant choir pads and gentle water textures, 60 BPM, calm and haunting
-- **Sound effects** (SFX 2.1): Water dripping in a vast echoing hall; Pages turning and fluttering; Slow soft footsteps wading through shallow water
-- **Narrator voice:** Calm, intimate, slightly echoing narrator
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Minimal ambient piano with soft reverb, distant choir pads and gentle water textures, 60 BPM, calm and haunting
+- **Optional sound accents** (SFX 2.1): Water dripping in a vast echoing hall; Pages turning and fluttering; Slow soft footsteps wading through shallow water
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset drowned-archive:image:1`):

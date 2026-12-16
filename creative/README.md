@@ -5,11 +5,12 @@ Everything you need to plan the videos before spending any credits.
 ![All worlds](../visuals/overview.png)
 
 ## ★ Current direction
-- **Home base: [Glimmerwick Village](village-and-gameplay.md).** One magical village shown in every season and time of day, with building tours
-  and live-action-gameplay trips into the Gloamwood to face evil fairies, goblins and the Thorn Queen.
-- **Look:** vibrant violet and neon jade against deep night (purple and green perform best). Glimmerwick sits between
+- **Style: [90s psychedelic CGI](dream-tour-style.md).** Glossy retro 3D, giant expressive faces, glowing paths, tie-dye and galaxy skies. Music only, no talking.
+- **Home base: [Glimmerwick Village](village-and-gameplay.md)** under Starhold Castle: knights, wizards, gnomes, fairies, goblins, trolls and mushroom folk,
+  shown in every season and time of day (including sunrise and sunset), with building tours and trips into the Gloamwood.
+- **Look:** vibrant violet, cyan and toxic green against deep night (purple and green perform best), plus sunrise/sunset and tie-dye schemes. Glimmerwick sits between
   **Moonmoss Hollow** and **The Midnight Lantern Market**, so their characters live there too.
-- Plans: **[village, seasons and gameplay guide](village-and-gameplay.md)** · [first-week plan and scripts](channel-plan.md)
+- Plans: **[Dream Tour style guide + first video](dream-tour-style.md)** · [village, seasons and characters](village-and-gameplay.md) · [first-week plan](channel-plan.md)
 
 ## Start here
 1. **Look at the [moodboards](../visuals/)**: one vertical (9:16) still per world.
@@ -30,11 +31,12 @@ Everything you need to plan the videos before spending any credits.
 | Inkbrush Spirit Realm | minimal ink-wash spirits | [inkbrush](worlds/inkbrush.md) |
 
 ## Guides
-- **[Village, seasons and gameplay guide](village-and-gameplay.md)**
+- **[Dream Tour style guide (start here)](dream-tour-style.md)**
+- [Village, seasons and characters guide](village-and-gameplay.md)
 - [Channel plan + week-1 scripts](channel-plan.md)
 - [Video ideas and series formats](ideas.md)
 - [Movement: camera moves and motion words](movement.md)
-- [Audio: music, sound effects, voice](audio.md)
+- [Music and sound](audio.md)
 - [Inspiration: books and games, and how to use them safely](inspiration.md)
 - [Character roster](characters.md) · [Colour palettes](palettes.md)
 

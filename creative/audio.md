@@ -1,35 +1,20 @@
-# Audio guide
+# Music and sound
 
-Sound is half of a TikTok. Each world page has a ready-made **music prompt**, **sound effects** and a **narrator voice**.
-Runway's API can generate all three, so you don't need outside tools.
+**Videos are music-only:** a song plays the whole time, with no talking or narration. Characters act things out instead.
 
-| Need | Runway endpoint / model | Use it for |
-|---|---|---|
-| Background music | `text_to_music` · Eleven Music v2.5 | Each world's theme (prompt is on its page) |
-| Sound effects | `sound_effect` · SFX 2.1 | Embers, wind, footsteps, bells |
-| Sound matched to a clip | `video_to_audio` · SFX 2.1 | Upload a finished video, get matching sound |
-| Narration | `text_to_speech` · Eleven v4 | Lore drops, "A day in the life" |
-| Voice changes | `speech_to_speech` | Turn your own voice into a character voice |
+## Music
+- Pick a song in the TikTok app (best for reach: trending sounds), or make an original track with Runway's `text_to_music` (Eleven Music v2.5).
+- **Vibe:** psychedelic dream-pop, lo-fi synth, 90s ambient/trance, groovy hippie-folk with a steady beat (90–110 BPM).
+- **Cut on the beat:** a new shot every 2–3 seconds, hard cuts, no fancy transitions (like the reference video).
+- Each world page has a music mood/prompt you can paste into Eleven Music.
 
-## Layering recipe (for one 10–20 s video)
-1. **Bed:** a music track at low volume.
-2. **Ambience:** one continuous sound (wind, crowd, forest).
-3. **Accents:** 1–3 sharp effects on key moments (bell toll, cork pop, ice crack).
-4. **Voice (optional):** a short narration line over the top.
-
-## World sound identities (at a glance)
-| World | Instruments | Signature sound |
-|---|---|---|
-| Emberfall | choir, cello drones, war drums | tolling bell in a ruined hall |
-| Moonmoss Hollow | celesta, harp, music box | soft wing flutters, sparkles |
-| The Drowned Archive | ambient piano, choir pads | water drips echoing |
-| The Skyward Isles | flute, strings, light percussion | wind gusts, whale song |
-| Saltglass Dunes | oud, duduk, frame drum | hissing sand, glyph hum |
-| Frostwake Reach | throat singing, tagelharpa, drums | glacier groaning and cracking |
-| Midnight Lantern Market | accordion waltz, glockenspiel | cork pop, market murmur |
-| Inkbrush Spirit Realm | shakuhachi, koto, taiko | brush on paper |
+## Optional sound accents (keep them quiet under the song)
+| Need | Runway endpoint / model |
+|---|---|
+| A sparkle, whoosh or magic shimmer on a cut | `sound_effect` · SFX 2.1 |
+| Sound matched to a finished clip | `video_to_audio` · SFX 2.1 |
 
 ## TikTok notes
 - Trending sounds can only be added **inside the TikTok app**, and business accounts are limited to the Commercial Music Library.
-- Music you generate with Runway avoids copyright strikes; check Runway's terms for commercial use.
-- Keep voice-over short (one or two sentences) and add on-screen captions, because many people watch muted.
+- Original Runway music avoids copyright strikes; check Runway's terms for commercial use.
+- Since nobody talks, on-screen text does the storytelling: short, big, one line per shot at most.

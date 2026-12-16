@@ -49,10 +49,10 @@ Colossal translucent serpent of fused sand-glass that splits sunlight into rainb
 - Glyphs igniting one by one
 - Heat shimmer on the horizon
 
-## Audio
-- **Music prompt** (Eleven Music): Meditative desert ambience with oud, low duduk melody, frame drum and airy pads, 75 BPM, spiritual and vast
-- **Sound effects** (SFX 2.1): Desert wind hissing across sand; Fine glass sand trickling; Low resonant hum of glowing glyphs
-- **Narrator voice:** Warm, slow, reverent narrator
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Meditative desert ambience with oud, low duduk melody, frame drum and airy pads, 75 BPM, spiritual and vast
+- **Optional sound accents** (SFX 2.1): Desert wind hissing across sand; Fine glass sand trickling; Low resonant hum of glowing glyphs
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset saltglass-dunes:image:1`):

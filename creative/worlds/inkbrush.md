@@ -49,10 +49,10 @@ White fox spirit with nine tails that end in dripping ink brushes, vermilion mar
 - Brush strokes drawing themselves
 - Mist flowing between peaks
 
-## Audio
-- **Music prompt** (Eleven Music): Sparse ink-wash ambience with shakuhachi flute, koto plucks and soft taiko, 70 BPM, tranquil and mystical
-- **Sound effects** (SFX 2.1): A brush stroking across paper; Gentle mountain stream; Wind through bamboo
-- **Narrator voice:** Soft, poetic, unhurried narrator
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Sparse ink-wash ambience with shakuhachi flute, koto plucks and soft taiko, 70 BPM, tranquil and mystical
+- **Optional sound accents** (SFX 2.1): A brush stroking across paper; Gentle mountain stream; Wind through bamboo
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset inkbrush:image:1`):

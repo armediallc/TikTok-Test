@@ -6,6 +6,7 @@ Examples:
   python generate.py image --preset glimmerwick:image:1 --season winter --time night --ref outputs\\master.png
   python generate.py variants --preset glimmerwick:image:1 --ref outputs\\master.png --seasons all --times day,night
   python generate.py video --preset glimmerwick:video:4 --shot fps          # gameplay-style POV
+  python generate.py video --preset glimmerwick:meet:4 --time night        # meet the wizard
   python generate.py video "slow push-in" --image outputs\\still.png
   python generate.py restyle --video outputs\\clip.mp4 --season winter       # re-season a finished clip
 Add --dry-run to any command to see the final prompt and the credit cost without spending anything.
@@ -41,6 +42,8 @@ def list_presets(bible: dict) -> None:
         for kind in ("image", "video"):
             for i, prompt in enumerate(world["prompts"][kind], start=1):
                 print(f"  {world['id']}:{kind}:{i}  {prompt[:90]}{'...' if len(prompt) > 90 else ''}")
+        for i, e in enumerate(world.get("encounters", []), start=1):
+            print(f"  {world['id']}:portrait:{i} / {world['id']}:meet:{i}  {e['name']} ({e['kind']}, {e['where']})")
     print("\nSeasons (--season):", ", ".join(bible["seasons"]))
     print("Times of day (--time):", ", ".join(bible["times"]))
     print("Gameplay shots (--shot):", ", ".join(bible["shots"]))
@@ -58,6 +61,13 @@ def resolve_preset(bible: dict, preset: str, kind: str) -> tuple[str, dict]:
     try:
         world_id, preset_kind, number = preset.split(":")
         world = find_world(bible, world_id)
+        # Characters you meet: "portrait" = still image of them, "meet" = video of them interacting with the viewer.
+        if preset_kind in ("portrait", "meet"):
+            encounter = world["encounters"][int(number) - 1]
+            needed = "image" if preset_kind == "portrait" else "video"
+            if kind != needed and not (kind == "variants" and needed == "image"):
+                sys.exit(f"Preset {preset} is a {needed} prompt; use `python generate.py {needed} --preset {preset}`.")
+            return encounter["image" if preset_kind == "portrait" else "video"], world
         if preset_kind != kind and not (kind == "variants" and preset_kind == "image"):
             sys.exit(f"Preset {preset} is a {preset_kind} prompt; use `python generate.py {preset_kind} --preset {preset}`.")
         return world["prompts"][preset_kind][int(number) - 1], world
@@ -82,7 +92,7 @@ def build_prompt(bible: dict, base: str, world: dict | None, args, season=None, 
     if shot:
         parts.append(shot)
     if getattr(args, "ref", None):
-        parts.append("Keep the exact same place, buildings, layout and camera angle as @ref1, but change the time and season.")
+        parts.append("Same place, buildings, layout and camera angle as @ref1")
     parts.append(base)
     for extra in (pick(bible["times"], time_of_day or args.time, "time"), pick(bible["seasons"], season or args.season, "season")):
         if extra:
@@ -147,9 +157,9 @@ def main() -> None:
     parser.add_argument("prompt", nargs="?", help="What to generate (max 1000 characters)")
     parser.add_argument("--preset", help="Preset prompt like glimmerwick:image:1 (see `list`)")
     parser.add_argument("--season", help="spring, summer, autumn, winter")
-    parser.add_argument("--time", help="dawn, day, golden-hour, dusk, night, full-moon")
+    parser.add_argument("--time", help="sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon")
     parser.add_argument("--shot", help="Gameplay camera: fps, combat, ots, bodycam, drone")
-    parser.add_argument("--style", help="painterly or live-action (default depends on the world)")
+    parser.add_argument("--style", help="painterly, live-action or game-cinematic (default depends on the world)")
     parser.add_argument("--no-style", action="store_true", help="Don't append a style to the prompt")
     parser.add_argument("--ref", action="append", help="Reference image to keep the same place/character (up to 3)")
     parser.add_argument("--turbo", action="store_true", help="Cheaper image model (2 credits); needs --ref")

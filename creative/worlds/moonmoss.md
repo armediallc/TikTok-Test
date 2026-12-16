@@ -59,10 +59,10 @@ Tiny round glowing spirits, each the size of a plum, wearing leaf hats; they glo
 - Mushrooms pulsing with light
 - Wings fluttering in slow motion
 
-## Audio
-- **Music prompt** (Eleven Music): Delicate celesta and harp lullaby with soft music-box chimes and airy female humming, 80 BPM, magical and mysterious
-- **Sound effects** (SFX 2.1): Night forest ambience with crickets and soft wind chimes; Tiny magical sparkle twinkles; Soft fluttering wings
-- **Narrator voice:** Whispery, playful storyteller
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Delicate celesta and harp lullaby with soft music-box chimes and airy female humming, 80 BPM, magical and mysterious
+- **Optional sound accents** (SFX 2.1): Night forest ambience with crickets and soft wind chimes; Tiny magical sparkle twinkles; Soft fluttering wings
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset moonmoss:image:1`):

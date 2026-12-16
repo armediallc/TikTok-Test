@@ -3,16 +3,15 @@
     {
       "id": "glimmerwick",
       "name": "Glimmerwick Village",
-      "style": "live-action",
-      "logline": "A moss-roofed fae village at the edge of Moonmoss Hollow, where the Lantern Market lands on full moons and the dark Gloamwood waits beyond the Wardgate.",
+      "logline": "A trippy 90s-CGI fae village beneath Starhold Castle, where knights, wizards, gnomes, fairies and mushroom folk live under a swirling tie-dye sky, and goblins and trolls lurk in the Gloamwood.",
       "mood": [
-        "cosy",
-        "magical",
-        "lived-in",
-        "adventurous",
-        "a little dangerous"
+        "dreamy",
+        "psychedelic",
+        "nostalgic 90s CGI",
+        "whimsical",
+        "a little creepy"
       ],
-      "anchor": "the moss-roofed fae village of Glimmerwick: crooked timber cottages with round violet-glass windows around a giant hollow oak with a glowing round jade door, a stone arch bridge over a firefly creek, giant glowing mushrooms, dark forest all around",
+      "anchor": "the fae village of Glimmerwick: crooked timber cottages with glowing yellow windows and round violet-glass panes around a giant hollow oak with a glowing jade door, cobbled paths, giant spotted mushrooms, and a medieval castle with tall blue towers and violet banners on the hill above",
       "palette": [
         {
           "name": "Deep Night",
@@ -39,22 +38,29 @@
         "books": [
           "The Hobbit — J. R. R. Tolkien (the Shire as a cosy home base)",
           "Howl's Moving Castle — Diana Wynne Jones",
-          "Stardust — Neil Gaiman (the village of Wall and the market)"
+          "Stardust — Neil Gaiman (the village of Wall and the market)",
+          "The Once and Future King — T. H. White (knights, a wizard mentor, castle life)"
         ],
         "games": [
           "The Elder Scrolls V: Skyrim (village life, walking into every house)",
           "The Witcher 3 (monster hunts beyond the village)",
-          "Fable (a storybook village with a dark wood)"
+          "Fable (a storybook village with a dark wood)",
+          "Fable / Kingdom Come: Deliverance (castles and knights at ground level)",
+          "Late-1990s 3D fantasy PC games, screensavers and early CGI music videos (the overall render style)"
         ],
-        "borrow": "A home base you get to know in every season, buildings you can walk into, and a dangerous wood just past the edge of town. Explore, return, repeat."
+        "borrow": "A home base you get to know in every season, buildings to glide into, and a trippy dangerous wood beyond town. Retro-CGI surrealism: giant expressive faces, glowing paths, swirling psychedelic skies."
       },
       "settings": [
-        "The village green and Great Hollow Oak (establishing shot)",
+        "Starhold Castle on the hill at sunset",
+        "The village green and Great Hollow Oak",
         "Firefly Bridge over the creek",
-        "Market square and the Moonwell",
-        "The Wardgate: rune-carved arch where the village ends and the Gloamwood begins"
+        "The Wardgate, where the village ends and the Gloamwood begins"
       ],
       "landmarks": [
+        {
+          "name": "Starhold Castle",
+          "about": "A medieval stone castle on the hill above the village: tall towers, violet banners, jade-glass windows, a wizard's star tower and the knights of the Violet Watch."
+        },
         {
           "name": "The Great Hollow Oak",
           "about": "Ancient oak in the centre of the village; its trunk holds the library and village hall behind a round jade door."
@@ -136,6 +142,30 @@
           "name": "The Green-Fire Forge",
           "inside": "A blacksmith's forge burning green, sparks, swords with violet runes cooling on racks.",
           "prompt": "Inside a fantasy blacksmith's forge burning with bright green fire, sparks flying from the anvil, swords with glowing violet runes cooling on racks"
+        },
+        {
+          "id": "great-hall",
+          "name": "Starhold Great Hall",
+          "inside": "Long feast tables, violet banners, a huge hearth, knights in armour, floating candles and star-shaped chandeliers.",
+          "prompt": "Inside a grand medieval castle great hall, long feast tables, violet banners hanging from stone arches, a huge roaring hearth, knights in armour, floating candles and sparkling star-shaped chandeliers"
+        },
+        {
+          "id": "throne-room",
+          "name": "Starhold Throne Room",
+          "inside": "A starlit throne under a domed ceiling painted with constellations that slowly move.",
+          "prompt": "Inside a medieval castle throne room, a silver throne beneath a domed ceiling painted with glowing constellations that slowly move, violet carpet, jade-glass windows, knights standing guard"
+        },
+        {
+          "id": "star-tower",
+          "name": "The Wizard's Star Tower",
+          "inside": "A round tower room full of brass telescopes, floating star charts, spell books, and CGI star particles swirling in the air.",
+          "prompt": "Inside a round wizard's tower room full of brass telescopes, floating glowing star charts, stacks of spell books, sparkling star particles swirling in the air, a huge window open to the night sky"
+        },
+        {
+          "id": "armoury",
+          "name": "Castle Armoury",
+          "inside": "Racks of swords and shields with glowing violet runes, suits of armour that turn their heads to watch you.",
+          "prompt": "Inside a medieval castle armoury, racks of swords and shields with glowing violet runes, rows of suits of armour, torchlight, one helmet slowly turning to watch"
         }
       ],
       "gloamwood": {
@@ -202,7 +232,7 @@
           "name": "Old Fennick",
           "role": "Innkeeper of The Sleeping Glimmerkin (quest-giver)",
           "look": "Round, bearded gnome-like innkeeper with moss in his beard, an apron and spectacles; always polishing a mug.",
-          "motion": "Leans in and whispers rumours about the Gloamwood.",
+          "motion": "Leans over the bar, winks, and slides a glowing map across the counter.",
           "prompt": "a round bearded gnome-like innkeeper with moss growing in his white beard, little spectacles and a stained apron, polishing a mug behind a wooden bar"
         }
       ],
@@ -220,14 +250,12 @@
         ]
       },
       "audio": {
-        "music": "Cosy fantasy village theme with fiddle, acoustic guitar, flute and soft hand percussion, 96 BPM, warm and adventurous",
+        "music": "Psychedelic dream-pop / lo-fi synth track with a steady groove, 90–110 BPM; cut every 2–3 seconds on the beat (no voice-over)",
         "sfx": [
-          "Village ambience: distant chatter, chickens, a creaking sign, a creek",
-          "Footsteps on cobblestones then forest leaves",
-          "Goblin cackles and rustling bushes",
-          "Fairy giggles with buzzing wings"
+          "Optional: soft magical whooshes on each cut",
+          "Optional: low sparkle shimmer under star moments"
         ],
-        "voice": "Friendly in-game guide voice, like a quest narrator"
+        "voice": "None. Videos are music-only."
       },
       "prompts": {
         "image": [
@@ -235,7 +263,9 @@
           "Eye-level view walking up the cobbled main street of {anchor}, the hollow oak at the end of the street",
           "The Wardgate: a rune-carved stone arch glowing violet at the edge of a magical village, beyond it a dark twisted forest full of violet fog and sickly green lights",
           "Inside a cosy crooked fantasy tavern with low wooden beams, a hearth burning with green fire, cloaked patrons, tiny glowing spirits asleep in teacups on the shelves",
-          "A pack of knee-high goblins with mossy grey-green skin and glowing yellow-green eyes, bark and bone armour, crouching in dark ferns, ready to ambush"
+          "A pack of knee-high goblins with mossy grey-green skin and glowing yellow-green eyes, bark and bone armour, crouching in dark ferns, ready to ambush",
+          "A medieval castle with blue towers and glowing yellow windows beneath a swirling spiral galaxy sky full of sparkling stars, rainbow candy-cone trees and topiary bushes beside a winding path",
+          "A path of glowing cyan crackled stone leading through a dark violet forest under a violet lightning storm sky with bats, glowing mushrooms along the path"
         ],
         "video": [
           "Slow drone shot gliding over {anchor}",
@@ -243,7 +273,10 @@
           "Walking up to a crooked tavern door that swings open, revealing a warm interior with a hearth burning green fire and cloaked patrons turning to look",
           "Walking slowly along a dark twisted forest path in violet fog, a goblin with glowing eyes bursts out of the bushes and charges toward the camera",
           "A swarm of evil fairies with torn black-violet wings and sickly green glow streams out of the dark trees toward the camera, giggling",
-          "A corrupted fae queen with a crown of black thorns rises above a throne of thorns, violet fog swirling, black thorns bursting from the ground toward the camera"
+          "A corrupted fae queen with a crown of black thorns rises above a throne of thorns, violet fog swirling, black thorns bursting from the ground toward the camera",
+          "Slow floating glide along a path of glowing cyan crackled stone through a dark violet forest, a violet lightning storm sky with flying bats overhead, glowing mushrooms lining the path, a little wizard in a starry robe walking ahead",
+          "Slow glide up a winding path toward a medieval castle with blue towers and glowing yellow windows, beneath a swirling spiral galaxy sky full of sparkling stars, rainbow candy-cone trees and round topiary bushes beside the path",
+          "Slow glide through a psychedelic grove of giant tie-dye mushrooms, kaleidoscope patterns rippling across the sky, lava-lamp blobs floating upward, sparkling stars"
         ]
       },
       "scene": {
@@ -267,7 +300,169 @@
         "celestial": "moon",
         "celestialColor": "#E8F3FF",
         "panel": "#0b0418"
-      }
+      },
+      "encounters": [
+        {
+          "name": "Sir Aldric Vane",
+          "kind": "knight",
+          "attitude": "friendly",
+          "where": "Starhold Castle gate",
+          "look": "Tall knight in polished silver plate with violet enamel trim, a violet cape, a helmet with a jade plume, a kite shield painted with a silver star.",
+          "interaction": "Blocks your path with his spear, studies you, then steps aside and salutes.",
+          "image": "a tall knight in polished silver plate armour with violet enamel trim, a violet cape, a helmet with a jade-green plume, a kite shield painted with a silver star, standing at a castle gate",
+          "video": "A tall knight in silver and violet armour lowers his spear across the camera's path at a castle gate, looks directly into the camera, then raises the spear and salutes, torches flickering"
+        },
+        {
+          "name": "Dame Rowena Stormguard",
+          "kind": "knight",
+          "attitude": "quest-giver",
+          "where": "Castle ramparts at sunset",
+          "look": "Knight-captain with a short silver braid, a scar across one cheek, dented gold-and-violet armour and a longsword over her shoulder.",
+          "interaction": "Turns from the battlements, points toward the dark forest and hands you a sealed scroll.",
+          "image": "a knight-captain woman with a short silver braid and a scar across her cheek, dented gold and violet armour, longsword over her shoulder, on castle battlements at sunset",
+          "video": "On castle battlements at sunset, a knight-captain turns toward the camera, points out at a dark forest on the horizon, then holds out a sealed scroll toward the camera"
+        },
+        {
+          "name": "Pip Larkspur",
+          "kind": "squire",
+          "attitude": "friendly companion",
+          "where": "Castle courtyard",
+          "look": "Gangly teenage squire in oversized dented armour, helmet falling over his eyes, holding a wooden practice sword.",
+          "interaction": "Trips running up to you, pushes his helmet up and asks to come along.",
+          "image": "a gangly teenage squire in oversized dented armour, helmet slipping over his eyes, holding a wooden practice sword, in a castle courtyard",
+          "video": "A gangly teenage squire in oversized armour runs toward the camera, trips, scrambles up, pushes his helmet off his eyes and grins hopefully at the camera"
+        },
+        {
+          "name": "Magister Quill Everspark",
+          "kind": "wizard",
+          "attitude": "mentor",
+          "where": "The Wizard's Star Tower",
+          "look": "Ancient wizard with a long silver beard braided with tiny stars, a midnight-violet robe stitched with moving constellations, and a staff topped with a floating star.",
+          "interaction": "Taps his staff; a swirl of CGI stars forms a glowing map in the air in front of you.",
+          "image": "an ancient wizard with a long silver beard braided with tiny glowing stars, a midnight-violet robe stitched with glowing constellations, a staff topped with a floating star, in a tower full of telescopes",
+          "video": "An ancient wizard in a violet star-covered robe taps his staff and a swirl of sparkling star particles forms a glowing map in the air between him and the camera, he smiles at the camera"
+        },
+        {
+          "name": "Morwen Ashgrove",
+          "kind": "wizard",
+          "attitude": "mysterious",
+          "where": "Crossroads outside the village",
+          "look": "Young hooded sorceress with jade-green eyes, violet runes glowing on her hands, a crow on her shoulder.",
+          "interaction": "Appears in a burst of stars, circles you, offers either a glowing jade or violet orb.",
+          "image": "a young hooded sorceress with glowing jade-green eyes, violet runes glowing on her hands, a crow on her shoulder, standing at a misty forest crossroads",
+          "video": "A hooded sorceress appears in a burst of sparkling stars at a misty crossroads, circles around the camera, then holds out a glowing jade orb in one hand and a violet orb in the other"
+        },
+        {
+          "name": "Elowen Brightwing",
+          "kind": "fairy",
+          "attitude": "guide",
+          "where": "Firefly Bridge at night",
+          "look": "Hand-sized fairy with iridescent violet-and-jade wings, a dress of petals and a trail of sparkling stars wherever she flies.",
+          "interaction": "Zips up to the lens, waves you to follow, and leaves a trail of stars down the path.",
+          "image": "a hand-sized fairy with iridescent violet and jade wings and a dress of petals, leaving a trail of sparkling stars, hovering over a mossy stone bridge at night",
+          "video": "A tiny glowing fairy with violet and jade wings zips up close to the camera, waves for the viewer to follow, then flies away down a forest path leaving a trail of sparkling stars"
+        },
+        {
+          "name": "Nettle",
+          "kind": "fairy",
+          "attitude": "trickster",
+          "where": "Village market",
+          "look": "Spiky-haired fairy with moth-brown wings and a stolen gold coin as big as her head.",
+          "interaction": "Snatches a coin from your hand and blows a raspberry before vanishing.",
+          "image": "a mischievous spiky-haired fairy with moth-brown wings hugging a stolen gold coin as big as her head, in a lantern-lit market",
+          "video": "A mischievous fairy darts in from the side and snatches a gold coin from a gloved hand at the bottom of the frame, sticks out her tongue at the camera and zips away"
+        },
+        {
+          "name": "Snag & Grub",
+          "kind": "goblin",
+          "attitude": "hostile (can be bribed)",
+          "where": "The lantern road beyond the Wardgate",
+          "look": "Two goblins with mossy green skin and glowing yellow eyes; Snag is skinny with a rusty sword, Grub is round with a frying-pan shield.",
+          "interaction": "Leap out of the ferns, demand a toll, argue with each other, then charge.",
+          "image": "two goblins with mossy green skin and glowing yellow eyes on a dark forest road, a skinny one with a rusty sword and a round one holding a frying pan as a shield",
+          "video": "Two goblins leap out of dark ferns onto the forest road in front of the camera, one points a rusty sword at the camera, they bicker, then both charge toward the camera"
+        },
+        {
+          "name": "Old Mossbottom",
+          "kind": "troll",
+          "attitude": "riddle-keeper",
+          "where": "The stone bridge in the Gloamwood",
+          "look": "Huge, slow troll with mossy stone skin, mushrooms growing on his shoulders, tiny kind eyes and a lantern hanging from one tusk.",
+          "interaction": "Rises from under the bridge, leans down close to the camera and asks a riddle.",
+          "image": "a huge gentle troll with mossy stone skin, mushrooms growing on his shoulders, small kind eyes and a lantern hanging from one tusk, rising from under a forest bridge",
+          "video": "A huge mossy troll slowly rises from under a stone bridge, mushrooms on his shoulders, leans down close to the camera and squints thoughtfully"
+        },
+        {
+          "name": "Elder Cap Morel",
+          "kind": "mushroom folk",
+          "attitude": "friendly",
+          "where": "Mushroom grove at the edge of the Gloamwood",
+          "look": "Knee-high mushroom elder with a wide violet spotted cap, a moss beard, a twig cane and glowing jade gills.",
+          "interaction": "Bows, then puffs a cloud of glowing spores that shows you a vision of the Thorn Queen.",
+          "image": "a knee-high mushroom elder with a wide violet spotted cap, a moss beard, a twig walking cane and softly glowing jade-green gills, in a glowing mushroom grove",
+          "video": "A small mushroom elder with a violet cap bows to the camera, then puffs a cloud of glowing jade spores toward the camera that sparkle like stars"
+        },
+        {
+          "name": "The Starwarden",
+          "kind": "knight-wizard",
+          "attitude": "legend",
+          "where": "Castle tower at sunrise",
+          "look": "Mysterious figure in starlit black armour, a cloak that looks like the night sky with moving stars, a sword that glows like a comet.",
+          "interaction": "Stands on the tower as the sun rises, turns, and the sky behind fills with falling stars.",
+          "image": "a mysterious knight in starlit black armour with a cloak like the night sky full of moving stars, holding a sword glowing like a comet, on a castle tower at sunrise",
+          "video": "On a castle tower at sunrise, a knight in starlit black armour turns toward the camera as shooting stars streak across the violet and pink sky behind, the cloak rippling with moving stars"
+        },
+        {
+          "name": "Old Sol Groovington",
+          "kind": "sun spirit",
+          "attitude": "watchful",
+          "where": "Above the village rooftops at sunrise",
+          "look": "A colossal sun with a sleepy, grumpy face, flaming tie-dye rays, a long curly moustache and puffs of rainbow steam from his nose.",
+          "interaction": "Slowly opens his heavy eyelids and looks down at you as you walk the cobbled street.",
+          "image": "a colossal sun with a sleepy grumpy face, flaming tie-dye rays, a long curly moustache and puffs of rainbow steam, hovering over crooked medieval village rooftops",
+          "video": "A colossal sun with a grumpy face hovers over medieval village rooftops, slowly opens his heavy eyelids and looks down at the camera as it glides up the cobbled street, rainbow steam puffing from his nose"
+        },
+        {
+          "name": "Bramblecap",
+          "kind": "gnome",
+          "attitude": "startled",
+          "where": "Glowing stepping-stone path",
+          "look": "Tiny bearded gnome in a tall blue star-speckled hat, sitting on a giant black-and-white spotted mushroom, huge surprised eyes.",
+          "interaction": "Jumps in surprise as you float past and his hat flops over.",
+          "image": "a tiny white-bearded gnome in a tall blue star-speckled hat sitting on a giant black and white spotted mushroom, huge surprised eyes, glowing flowers and lava stepping-stones around him",
+          "video": "The camera glides along a path of glowing lava stepping-stones past a tiny bearded gnome on a giant spotted mushroom, he jumps in surprise and his tall star-speckled hat flops over"
+        },
+        {
+          "name": "Grizzlewart",
+          "kind": "goblin",
+          "attitude": "mischievous",
+          "where": "The Potion Shop",
+          "look": "Big-eared green goblin with bumpy skin, giant orange eyes and a toothy grin, stirring a cauldron of bubbling toxic-green goo.",
+          "interaction": "Lifts a dripping ladle of glowing goo toward the camera and grins.",
+          "image": "a big-eared green goblin with bumpy textured skin, huge orange eyes and a toothy grin, stirring a cauldron of bubbling glowing toxic-green goo in a cluttered candlelit potion shop",
+          "video": "Slow push-in on a grinning green goblin in a cluttered candlelit potion shop as he lifts a dripping ladle of glowing toxic-green goo toward the camera, bubbles popping"
+        },
+        {
+          "name": "King Gobbledrum",
+          "kind": "goblin king",
+          "attitude": "boss",
+          "where": "The Treasure Hall under Starhold",
+          "look": "Enormous blue goblin face with glowing yellow eyes, jagged fangs and a tall spiky gold crown, on a throne surrounded by gold, fire and skulls.",
+          "interaction": "Narrows his eyes, then opens a huge fanged mouth toward the camera.",
+          "image": "an enormous blue goblin king face with glowing yellow eyes, jagged fangs and a tall spiky gold crown, in a stone treasure hall full of gold coins, torches and fire",
+          "video": "Slow push-in toward an enormous blue goblin king with a spiky gold crown in a fiery treasure hall, his glowing yellow eyes narrow and he slowly opens his huge fanged mouth toward the camera"
+        },
+        {
+          "name": "Mama Shroomadelic",
+          "kind": "mushroom spirit",
+          "attitude": "blissful",
+          "where": "The Tie-Dye Grove",
+          "look": "Giant smiling mushroom with a swirling rainbow tie-dye cap, flower-crown, half-closed peaceful eyes, glowing spores like stars.",
+          "interaction": "Sways and exhales a cloud of rainbow sparkles that swirls into a spiral.",
+          "image": "a giant smiling mushroom spirit with a swirling rainbow tie-dye cap, a crown of daisies and peaceful half-closed eyes, glowing star-like spores floating around her",
+          "video": "A giant smiling tie-dye mushroom spirit sways gently and exhales a cloud of rainbow sparkles that swirls into a hypnotic spiral in front of the camera"
+        }
+      ]
     },
     {
       "id": "emberfall",
@@ -1330,17 +1525,20 @@
     }
   ],
   "styles": {
+    "dream-cgi": "retro 1990s CGI 3D render like a vintage fantasy PC game, glossy bump-mapped textures, psychedelic neon violet, cyan, toxic green and lava orange, deep blue-black shadows, surreal trippy glow",
     "painterly": "cinematic fantasy concept art, vibrant saturated colours, high contrast, glowing light against deep shadows, painterly, subtle film grain",
     "live-action": "photorealistic live-action footage, cinema camera, realistic textures, practical lighting, vivid violet and neon green glow, high contrast"
   },
-  "default_style": "painterly",
+  "default_style": "dream-cgi",
   "times": {
+    "sunrise": "at sunrise, a swirling sky melting from violet to hot pink to tangerine, a glowing sun with rays cresting the hills, rainbow lens flares, mist",
     "dawn": "at dawn, soft pink and lilac light, low mist, dew sparkling",
     "day": "in bright midday sun, clear blue sky, vivid colours, crisp shadows",
     "golden-hour": "at golden hour, warm low sun, long shadows, glowing haze",
+    "sunset": "at sunset, a psychedelic tie-dye sky swirling orange, hot pink and magenta into deep violet, towers silhouetted, sparkling CGI stars appearing",
     "dusk": "at dusk, deep violet sky, first windows and lanterns glowing jade and amber",
     "night": "at night, lit only by glowing jade mushrooms, violet lanterns and warm windows, stars overhead",
-    "full-moon": "on a full-moon night, huge bright moon, magic lanterns floating everywhere, fireflies, intense violet and green glow"
+    "full-moon": "on a full-moon night, a swirling spiral galaxy sky full of sparkling stars, a huge glowing moon, floating lanterns, intense violet and neon green glow"
   },
   "seasons": {
     "spring": "in spring, violet wisteria and blossom trees in bloom, fresh green grass, petals drifting",
@@ -1349,10 +1547,171 @@
     "winter": "in winter, deep snow on the roofs, icicles, a frozen creek, jade lanterns glowing against the snow"
   },
   "shots": {
-    "fps": "First-person POV like live-action game footage, a gloved hand holding a glowing jade lantern at the bottom of the frame, walking forward",
-    "combat": "First-person POV like live-action game combat, a gloved hand gripping a short sword with glowing violet runes",
-    "ots": "Third-person over-the-shoulder shot like live-action game footage, following a hooded adventurer in a dark green cloak",
+    "fps": "First-person POV like video game footage, a gloved hand holding a glowing jade lantern at the bottom of the frame",
+    "combat": "First-person POV like video game combat, a gloved hand gripping a short sword with glowing violet runes",
+    "ots": "Third-person over-the-shoulder shot like video game footage, following a hooded adventurer in a dark green cloak",
     "bodycam": "Handheld chest-mounted action-camera footage, wide-angle lens, slight shake",
-    "drone": "Smooth cinematic aerial drone shot"
-  }
+    "drone": "Smooth cinematic aerial drone shot",
+    "glide": "Slow floating first-person glide forward along a glowing path, steady and dreamlike",
+    "face": "Slow push-in toward a giant character face until it fills the frame, eyes moving"
+  },
+  "color_schemes": {
+    "dream-cgi": {
+      "label": "90s Dream CGI (main)",
+      "use": "Everything: the channel's core look",
+      "colors": [
+        {
+          "name": "Abyss Blue",
+          "hex": "#080B1C"
+        },
+        {
+          "name": "Royal Violet",
+          "hex": "#5A2BD8"
+        },
+        {
+          "name": "Electric Cyan",
+          "hex": "#33E6FF"
+        },
+        {
+          "name": "Toxic Green",
+          "hex": "#39FF14"
+        },
+        {
+          "name": "Lava Orange",
+          "hex": "#FF7A1A"
+        },
+        {
+          "name": "Crown Gold",
+          "hex": "#E8C14A"
+        }
+      ]
+    },
+    "tie-dye": {
+      "label": "Tie-Dye Trip",
+      "use": "Psychedelic skies, swirl transitions, mushroom groves",
+      "colors": [
+        {
+          "name": "Hot Magenta",
+          "hex": "#FF2E9A"
+        },
+        {
+          "name": "Tangerine",
+          "hex": "#FF8C1A"
+        },
+        {
+          "name": "Sunshine",
+          "hex": "#FFE14D"
+        },
+        {
+          "name": "Lime Pop",
+          "hex": "#8CFF3D"
+        },
+        {
+          "name": "Aqua Swirl",
+          "hex": "#2EE6D6"
+        },
+        {
+          "name": "Groovy Purple",
+          "hex": "#8A2BE2"
+        }
+      ]
+    },
+    "sunset": {
+      "label": "Sunset Blaze",
+      "use": "Castle ramparts, golden hour, knights returning",
+      "colors": [
+        {
+          "name": "Violet Dusk",
+          "hex": "#4B1D8F"
+        },
+        {
+          "name": "Magenta Glow",
+          "hex": "#E0379B"
+        },
+        {
+          "name": "Coral Flame",
+          "hex": "#FF6B5A"
+        },
+        {
+          "name": "Sunset Orange",
+          "hex": "#FF9A3C"
+        },
+        {
+          "name": "Golden Sun",
+          "hex": "#FFD166"
+        },
+        {
+          "name": "Neon Jade (accent)",
+          "hex": "#1FE08F"
+        }
+      ]
+    },
+    "sunrise": {
+      "label": "Sunrise Bloom",
+      "use": "Morning village, fairies, hopeful openings",
+      "colors": [
+        {
+          "name": "Lilac Dawn",
+          "hex": "#8E6CCF"
+        },
+        {
+          "name": "Rose Sky",
+          "hex": "#F39AC0"
+        },
+        {
+          "name": "Peach Glow",
+          "hex": "#FFB38A"
+        },
+        {
+          "name": "Pale Gold",
+          "hex": "#FFE3A3"
+        },
+        {
+          "name": "Mint Mist",
+          "hex": "#A8F0D1"
+        },
+        {
+          "name": "Electric Violet (accent)",
+          "hex": "#8A3FFC"
+        }
+      ]
+    },
+    "night-glow": {
+      "label": "Night Glow (signature)",
+      "use": "Night, full moon, Gloamwood",
+      "colors": [
+        {
+          "name": "Deep Night",
+          "hex": "#12061F",
+          "use": "Backgrounds and shadows (keep 60% of the frame dark)"
+        },
+        {
+          "name": "Electric Violet",
+          "hex": "#8A3FFC",
+          "use": "Main colour: magic, cloaks, skies"
+        },
+        {
+          "name": "Neon Jade",
+          "hex": "#1FE08F",
+          "use": "Second colour: glow, eyes, flora, spells"
+        },
+        {
+          "name": "Glow Cyan",
+          "hex": "#5FF2D8",
+          "use": "Highlights and sparkles"
+        },
+        {
+          "name": "Magenta Bloom",
+          "hex": "#E040FB",
+          "use": "Small pops: flowers, potions"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#FFB347",
+          "use": "Tiny warm accent only (under 5% of the frame) for contrast"
+        }
+      ]
+    }
+  },
+  "psychedelic": "swirling tie-dye spiral sky, kaleidoscope fractal patterns, melting rainbow colours, lava-lamp blobs, sparkling CGI stars"
 }

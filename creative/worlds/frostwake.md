@@ -49,10 +49,10 @@ Mountain-sized giant of blue ice and black stone, snow on his shoulders, runes r
 - Ice cracking and breaking away
 - Runes pulsing with light
 
-## Audio
-- **Music prompt** (Eleven Music): Nordic folk score with deep throat singing, tagelharpa drones, frame drums and a lone female vocal, 65 BPM, ancient and powerful
-- **Sound effects** (SFX 2.1): Howling arctic wind; Deep groaning and cracking glacier ice; Crunching footsteps in fresh snow
-- **Narrator voice:** Deep, resonant, saga-telling narrator
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Nordic folk score with deep throat singing, tagelharpa drones, frame drums and a lone female vocal, 65 BPM, ancient and powerful
+- **Optional sound accents** (SFX 2.1): Howling arctic wind; Deep groaning and cracking glacier ice; Crunching footsteps in fresh snow
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset frostwake:image:1`):

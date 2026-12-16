@@ -2,9 +2,9 @@
 
 ![Glimmerwick Village moodboard](../../visuals/glimmerwick.png)
 
-> A moss-roofed fae village at the edge of Moonmoss Hollow, where the Lantern Market lands on full moons and the dark Gloamwood waits beyond the Wardgate.
+> A trippy 90s-CGI fae village beneath Starhold Castle, where knights, wizards, gnomes, fairies and mushroom folk live under a swirling tie-dye sky, and goblins and trolls lurk in the Gloamwood.
 
-**Mood:** cosy · magical · lived-in · adventurous · a little dangerous
+**Mood:** dreamy · psychedelic · nostalgic 90s CGI · whimsical · a little creepy
 
 ## Colour palette
 | Name | Hex |
@@ -16,15 +16,15 @@
 | Lantern Amber | `#FFB347` |
 
 ## Inspiration (mood only: never copy characters, logos or names)
-**Books:** The Hobbit — J. R. R. Tolkien (the Shire as a cosy home base); Howl's Moving Castle — Diana Wynne Jones; Stardust — Neil Gaiman (the village of Wall and the market)
-**Games:** The Elder Scrolls V: Skyrim (village life, walking into every house); The Witcher 3 (monster hunts beyond the village); Fable (a storybook village with a dark wood)
-**What to borrow:** A home base you get to know in every season, buildings you can walk into, and a dangerous wood just past the edge of town. Explore, return, repeat.
+**Books:** The Hobbit — J. R. R. Tolkien (the Shire as a cosy home base); Howl's Moving Castle — Diana Wynne Jones; Stardust — Neil Gaiman (the village of Wall and the market); The Once and Future King — T. H. White (knights, a wizard mentor, castle life)
+**Games:** The Elder Scrolls V: Skyrim (village life, walking into every house); The Witcher 3 (monster hunts beyond the village); Fable (a storybook village with a dark wood); Fable / Kingdom Come: Deliverance (castles and knights at ground level); Late-1990s 3D fantasy PC games, screensavers and early CGI music videos (the overall render style)
+**What to borrow:** A home base you get to know in every season, buildings to glide into, and a trippy dangerous wood beyond town. Retro-CGI surrealism: giant expressive faces, glowing paths, swirling psychedelic skies.
 
 ## Settings
-- The village green and Great Hollow Oak (establishing shot)
+- Starhold Castle on the hill at sunset
+- The village green and Great Hollow Oak
 - Firefly Bridge over the creek
-- Market square and the Moonwell
-- The Wardgate: rune-carved arch where the village ends and the Gloamwood begins
+- The Wardgate, where the village ends and the Gloamwood begins
 
 ## Characters
 ### The Wanderer: You, the player
@@ -34,14 +34,15 @@ Hooded adventurer in a dark green cloak, leather gloves, jade lantern, short swo
 
 ### Old Fennick: Innkeeper of The Sleeping Glimmerkin (quest-giver)
 Round, bearded gnome-like innkeeper with moss in his beard, an apron and spectacles; always polishing a mug.
-- **Signature motion:** Leans in and whispers rumours about the Gloamwood.
+- **Signature motion:** Leans over the bar, winks, and slides a glowing map across the counter.
 - **Prompt description:** `a round bearded gnome-like innkeeper with moss growing in his white beard, little spectacles and a stained apron, polishing a mug behind a wooden bar`
 
 ## Location anchor (keeps the place consistent)
 Every Glimmerwick prompt reuses this exact description. Presets insert it wherever `{anchor}` appears:
-> the moss-roofed fae village of Glimmerwick: crooked timber cottages with round violet-glass windows around a giant hollow oak with a glowing round jade door, a stone arch bridge over a firefly creek, giant glowing mushrooms, dark forest all around
+> the fae village of Glimmerwick: crooked timber cottages with glowing yellow windows and round violet-glass panes around a giant hollow oak with a glowing jade door, cobbled paths, giant spotted mushrooms, and a medieval castle with tall blue towers and violet banners on the hill above
 
 ## Landmarks
+- **Starhold Castle:** A medieval stone castle on the hill above the village: tall towers, violet banners, jade-glass windows, a wizard's star tower and the knights of the Violet Watch.
 - **The Great Hollow Oak:** Ancient oak in the centre of the village; its trunk holds the library and village hall behind a round jade door.
 - **Firefly Bridge:** Mossy stone arch over Firefly Creek, the main way into the village.
 - **Market Square & the Moonwell:** Cobbled square with an old well that glows on full moons, when the Lantern Market appears.
@@ -64,11 +65,38 @@ Every Glimmerwick prompt reuses this exact description. Presets insert it wherev
 | Wren's Post Roost | Walls of cubbyholes, glowing letters fluttering between them like moths, parcels tied with violet string. | `Inside a tall leaning post office tower with walls of wooden cubbyholes, glowing letters fluttering between them like moths, parcels tied with violet string` |
 | Cottage Loft Bedroom | A round violet-glass window, patchwork quilt, rain on the roof, a candle and a sleeping Glimmerkin on the pillow. | `A cosy cottage loft bedroom with a round violet-glass window, a patchwork quilt, rain streaming on the window, a candle, a tiny glowing spirit asleep on the pillow` |
 | The Green-Fire Forge | A blacksmith's forge burning green, sparks, swords with violet runes cooling on racks. | `Inside a fantasy blacksmith's forge burning with bright green fire, sparks flying from the anvil, swords with glowing violet runes cooling on racks` |
+| Starhold Great Hall | Long feast tables, violet banners, a huge hearth, knights in armour, floating candles and star-shaped chandeliers. | `Inside a grand medieval castle great hall, long feast tables, violet banners hanging from stone arches, a huge roaring hearth, knights in armour, floating candles and sparkling star-shaped chandeliers` |
+| Starhold Throne Room | A starlit throne under a domed ceiling painted with constellations that slowly move. | `Inside a medieval castle throne room, a silver throne beneath a domed ceiling painted with glowing constellations that slowly move, violet carpet, jade-glass windows, knights standing guard` |
+| The Wizard's Star Tower | A round tower room full of brass telescopes, floating star charts, spell books, and CGI star particles swirling in the air. | `Inside a round wizard's tower room full of brass telescopes, floating glowing star charts, stacks of spell books, sparkling star particles swirling in the air, a huge window open to the night sky` |
+| Castle Armoury | Racks of swords and shields with glowing violet runes, suits of armour that turn their heads to watch you. | `Inside a medieval castle armoury, racks of swords and shields with glowing violet runes, rows of suits of armour, torchlight, one helmet slowly turning to watch` |
 
 ## Beyond the Wardgate: the Gloamwood
 The dark forest beyond the Wardgate: twisted black trees, violet poison fog, sickly green light, and things that do not want you there.
 
 **Zones:** The Whispering Thicket → The Goblin Warrens (mushroom caves) → The Gloam Court fairy ring → The Drowning Bog → The Thorn Throne (boss arena)
+
+## Characters you run into
+Each one has a still (`portrait`) and a video where they react to the viewer (`meet`). No dialogue: they act it out.
+![Encounters](../../visuals/encounters.png)
+
+| # | Character | Kind | Where | What happens | Commands |
+|---|---|---|---|---|---|
+| 1 | **Sir Aldric Vane** | knight (friendly) | Starhold Castle gate | Blocks your path with his spear, studies you, then steps aside and salutes. | `--preset glimmerwick:portrait:1` · `--preset glimmerwick:meet:1` |
+| 2 | **Dame Rowena Stormguard** | knight (quest-giver) | Castle ramparts at sunset | Turns from the battlements, points toward the dark forest and hands you a sealed scroll. | `--preset glimmerwick:portrait:2` · `--preset glimmerwick:meet:2` |
+| 3 | **Pip Larkspur** | squire (friendly companion) | Castle courtyard | Trips running up to you, pushes his helmet up and asks to come along. | `--preset glimmerwick:portrait:3` · `--preset glimmerwick:meet:3` |
+| 4 | **Magister Quill Everspark** | wizard (mentor) | The Wizard's Star Tower | Taps his staff; a swirl of CGI stars forms a glowing map in the air in front of you. | `--preset glimmerwick:portrait:4` · `--preset glimmerwick:meet:4` |
+| 5 | **Morwen Ashgrove** | wizard (mysterious) | Crossroads outside the village | Appears in a burst of stars, circles you, offers either a glowing jade or violet orb. | `--preset glimmerwick:portrait:5` · `--preset glimmerwick:meet:5` |
+| 6 | **Elowen Brightwing** | fairy (guide) | Firefly Bridge at night | Zips up to the lens, waves you to follow, and leaves a trail of stars down the path. | `--preset glimmerwick:portrait:6` · `--preset glimmerwick:meet:6` |
+| 7 | **Nettle** | fairy (trickster) | Village market | Snatches a coin from your hand and blows a raspberry before vanishing. | `--preset glimmerwick:portrait:7` · `--preset glimmerwick:meet:7` |
+| 8 | **Snag & Grub** | goblin (hostile (can be bribed)) | The lantern road beyond the Wardgate | Leap out of the ferns, demand a toll, argue with each other, then charge. | `--preset glimmerwick:portrait:8` · `--preset glimmerwick:meet:8` |
+| 9 | **Old Mossbottom** | troll (riddle-keeper) | The stone bridge in the Gloamwood | Rises from under the bridge, leans down close to the camera and asks a riddle. | `--preset glimmerwick:portrait:9` · `--preset glimmerwick:meet:9` |
+| 10 | **Elder Cap Morel** | mushroom folk (friendly) | Mushroom grove at the edge of the Gloamwood | Bows, then puffs a cloud of glowing spores that shows you a vision of the Thorn Queen. | `--preset glimmerwick:portrait:10` · `--preset glimmerwick:meet:10` |
+| 11 | **The Starwarden** | knight-wizard (legend) | Castle tower at sunrise | Stands on the tower as the sun rises, turns, and the sky behind fills with falling stars. | `--preset glimmerwick:portrait:11` · `--preset glimmerwick:meet:11` |
+| 12 | **Old Sol Groovington** | sun spirit (watchful) | Above the village rooftops at sunrise | Slowly opens his heavy eyelids and looks down at you as you walk the cobbled street. | `--preset glimmerwick:portrait:12` · `--preset glimmerwick:meet:12` |
+| 13 | **Bramblecap** | gnome (startled) | Glowing stepping-stone path | Jumps in surprise as you float past and his hat flops over. | `--preset glimmerwick:portrait:13` · `--preset glimmerwick:meet:13` |
+| 14 | **Grizzlewart** | goblin (mischievous) | The Potion Shop | Lifts a dripping ladle of glowing goo toward the camera and grins. | `--preset glimmerwick:portrait:14` · `--preset glimmerwick:meet:14` |
+| 15 | **King Gobbledrum** | goblin king (boss) | The Treasure Hall under Starhold | Narrows his eyes, then opens a huge fanged mouth toward the camera. | `--preset glimmerwick:portrait:15` · `--preset glimmerwick:meet:15` |
+| 16 | **Mama Shroomadelic** | mushroom spirit (blissful) | The Tie-Dye Grove | Sways and exhales a cloud of rainbow sparkles that swirls into a spiral. | `--preset glimmerwick:portrait:16` · `--preset glimmerwick:meet:16` |
 
 ## Bestiary
 ### Gloam Sprites (Evil fairies (swarm))
@@ -108,10 +136,10 @@ Corrupted fae queen with a crown of black thorns, a gown of dead roses and viole
 - Fairies swarming toward the camera
 - Seasonal particles: petals, fireflies, falling leaves, snow
 
-## Audio
-- **Music prompt** (Eleven Music): Cosy fantasy village theme with fiddle, acoustic guitar, flute and soft hand percussion, 96 BPM, warm and adventurous
-- **Sound effects** (SFX 2.1): Village ambience: distant chatter, chickens, a creaking sign, a creek; Footsteps on cobblestones then forest leaves; Goblin cackles and rustling bushes; Fairy giggles with buzzing wings
-- **Narrator voice:** Friendly in-game guide voice, like a quest narrator
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Psychedelic dream-pop / lo-fi synth track with a steady groove, 90–110 BPM; cut every 2–3 seconds on the beat (no voice-over)
+- **Optional sound accents** (SFX 2.1): Optional: soft magical whooshes on each cut; Optional: low sparkle shimmer under star moments
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset glimmerwick:image:1`):
@@ -120,6 +148,8 @@ Image (run with `python generate.py image --preset glimmerwick:image:1`):
 3. The Wardgate: a rune-carved stone arch glowing violet at the edge of a magical village, beyond it a dark twisted forest full of violet fog and sickly green lights
 4. Inside a cosy crooked fantasy tavern with low wooden beams, a hearth burning with green fire, cloaked patrons, tiny glowing spirits asleep in teacups on the shelves
 5. A pack of knee-high goblins with mossy grey-green skin and glowing yellow-green eyes, bark and bone armour, crouching in dark ferns, ready to ambush
+6. A medieval castle with blue towers and glowing yellow windows beneath a swirling spiral galaxy sky full of sparkling stars, rainbow candy-cone trees and topiary bushes beside a winding path
+7. A path of glowing cyan crackled stone leading through a dark violet forest under a violet lightning storm sky with bats, glowing mushrooms along the path
 
 Video (run with `python generate.py video --preset glimmerwick:video:1`):
 1. Slow drone shot gliding over {anchor}
@@ -128,3 +158,6 @@ Video (run with `python generate.py video --preset glimmerwick:video:1`):
 4. Walking slowly along a dark twisted forest path in violet fog, a goblin with glowing eyes bursts out of the bushes and charges toward the camera
 5. A swarm of evil fairies with torn black-violet wings and sickly green glow streams out of the dark trees toward the camera, giggling
 6. A corrupted fae queen with a crown of black thorns rises above a throne of thorns, violet fog swirling, black thorns bursting from the ground toward the camera
+7. Slow floating glide along a path of glowing cyan crackled stone through a dark violet forest, a violet lightning storm sky with flying bats overhead, glowing mushrooms lining the path, a little wizard in a starry robe walking ahead
+8. Slow glide up a winding path toward a medieval castle with blue towers and glowing yellow windows, beneath a swirling spiral galaxy sky full of sparkling stars, rainbow candy-cone trees and round topiary bushes beside the path
+9. Slow glide through a psychedelic grove of giant tie-dye mushrooms, kaleidoscope patterns rippling across the sky, lava-lamp blobs floating upward, sparkling stars

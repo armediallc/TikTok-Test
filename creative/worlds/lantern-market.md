@@ -59,10 +59,10 @@ Tall, faceless figure in a long violet cloak with a glowing jade lantern where i
 - Paper folding and unfolding
 - Light swirling inside bottles
 
-## Audio
-- **Music prompt** (Eleven Music): Whimsical waltz with accordion, pizzicato strings, glockenspiel and soft clarinet, 90 BPM, cosy and enchanting
-- **Sound effects** (SFX 2.1): Murmuring night-market crowd and distant laughter; Clinking glass bottles and a cork popping; Crisp paper folding
-- **Narrator voice:** Charming, theatrical shopkeeper voice
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Whimsical waltz with accordion, pizzicato strings, glockenspiel and soft clarinet, 90 BPM, cosy and enchanting
+- **Optional sound accents** (SFX 2.1): Murmuring night-market crowd and distant laughter; Clinking glass bottles and a cork popping; Crisp paper folding
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset lantern-market:image:1`):

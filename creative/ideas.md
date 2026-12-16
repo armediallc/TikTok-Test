@@ -9,7 +9,7 @@ Most Runway clips are 5–10 seconds, so plan each idea as 1–4 clips stitched 
 | **"POV: you wake up in…"** | First-person camera moving through a world, text on screen | 1–2 clips | POV: you wake up in the Drowned Archive and the tide is rising |
 | **"Which realm would you live in?"** | 4 quick clips, one per world, ask viewers to comment | 4 × 3 s | Emberfall, Moonmoss, Skyward Isles, Lantern Market |
 | **Character reveal** | Silhouette → slow push-in → reveal, with a one-line lore caption | 2 clips | "She was the last priestess of a dead god." (Sera Ashveil) |
-| **Lore drop** | Narrated 20–30 s story over 3–4 clips | 3–4 clips | How the Glass Serpent was born |
+| **Lore drop** | 3–4 clips with one line of on-screen text each, music only | 3–4 clips | How the Glass Serpent was born |
 | **Perfect loop** | The end frame matches the first frame, so it rewatches seamlessly | 1 clip | Endless walk down the flooded library hall |
 | **Ambience / study with me** | Long calm scene + ambient audio, posted as "10 hours in…" teaser | 1–2 clips | Rain on the Lantern Market rooftops |
 | **Transformation** | Normal real-world photo → becomes a fantasy world (image-to-video) | 1 clip | Your street turns into the Midnight Lantern Market |

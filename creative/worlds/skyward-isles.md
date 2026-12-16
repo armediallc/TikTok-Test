@@ -49,10 +49,10 @@ Enormous gentle whale covered in moss and wildflowers, with a tiny village and w
 - Clouds rolling past
 - Kites and birds circling
 
-## Audio
-- **Music prompt** (Eleven Music): Uplifting orchestral adventure theme with flute melody, plucked strings and light percussion, 110 BPM, hopeful and soaring
-- **Sound effects** (SFX 2.1): Strong high-altitude wind gusts; Flapping fabric and kite sails; Deep distant whale song
-- **Narrator voice:** Bright, energetic young narrator
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): Uplifting orchestral adventure theme with flute melody, plucked strings and light percussion, 110 BPM, hopeful and soaring
+- **Optional sound accents** (SFX 2.1): Strong high-altitude wind gusts; Flapping fabric and kite sails; Deep distant whale song
 
 ## Ready-to-run prompts
 Image (run with `python generate.py image --preset skyward-isles:image:1`):

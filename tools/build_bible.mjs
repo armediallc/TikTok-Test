@@ -62,6 +62,14 @@ ${w.gloamwood.about}
 
 **Zones:** ${w.gloamwood.zones.join(' → ')}
 
+` : ''}${w.encounters ? `## Characters you run into
+Each one has a still (\`portrait\`) and a video where they react to the viewer (\`meet\`). No dialogue: they act it out.
+![Encounters](../../visuals/encounters.png)
+
+| # | Character | Kind | Where | What happens | Commands |
+|---|---|---|---|---|---|
+${w.encounters.map((e, i) => `| ${i + 1} | **${e.name}** | ${e.kind} (${e.attitude}) | ${e.where} | ${e.interaction} | \`--preset ${w.id}:portrait:${i + 1}\` · \`--preset ${w.id}:meet:${i + 1}\` |`).join('\n')}
+
 ` : ''}${w.creatures ? `## Bestiary
 ${w.creatures.map((c) => `### ${c.name} (${c.type})
 ${c.look}
@@ -75,10 +83,10 @@ ${list(w.motion.camera)}
 **In the scene:**
 ${list(w.motion.subject)}
 
-## Audio
-- **Music prompt** (Eleven Music): ${w.audio.music}
-- **Sound effects** (SFX 2.1): ${w.audio.sfx.join('; ')}
-- **Narrator voice:** ${w.audio.voice}
+## Music
+Videos are music-only (no voice-over). Cut every 2–3 seconds on the beat.
+- **Music mood / prompt** (Eleven Music, or pick a matching song in TikTok): ${w.audio.music}
+- **Optional sound accents** (SFX 2.1): ${w.audio.sfx.join('; ')}
 
 ## Ready-to-run prompts
 Image (run with \`python generate.py image --preset ${w.id}:image:1\`):
@@ -161,9 +169,9 @@ const grid = async (cells, cols, title, out) => {
 const seasonsCells = [];
 for (const season of ['spring', 'summer', 'autumn', 'winter']) for (const time of ['day', 'night']) seasonsCells.push({ file: await shoot(season, time), label: `${season[0].toUpperCase() + season.slice(1)} · ${time}` });
 const timesCells = [];
-for (const time of ['dawn', 'day', 'golden-hour', 'dusk', 'night', 'full-moon']) timesCells.push({ file: await shoot('summer', time), label: time.replace('-', ' ') });
+for (const time of ['sunrise', 'dawn', 'day', 'golden-hour', 'sunset', 'dusk', 'night', 'full-moon']) timesCells.push({ file: await shoot('summer', time), label: time.replace('-', ' ') });
 await grid(seasonsCells, 4, 'Glimmerwick through the seasons', 'visuals/glimmerwick-seasons.png');
-await grid(timesCells, 6, 'Glimmerwick from dawn to full moon', 'visuals/glimmerwick-times.png');
+await grid(timesCells, 4, 'Glimmerwick from sunrise to full moon', 'visuals/glimmerwick-times.png');
 console.log('visuals/glimmerwick-seasons.png, visuals/glimmerwick-times.png');
 
 // Game map + HUD overlays (transparent PNGs to drop into CapCut)
@@ -184,7 +192,60 @@ writeFileSync(prev, `<body style="margin:0;background:#000;display:flex;gap:20px
 await game.setViewportSize({ width: 2260, height: 1000 }); await game.goto(pathToFileURL(prev).href);
 await game.screenshot({ path: 'visuals/hud-preview.png', fullPage: true });
 console.log(`visuals/glimmerwick-map.png, ${hudNames.length} HUD overlays`);
-rmSync(tmp, { recursive: true, force: true });
+
+// Encounter roster sheet
+const ICON = {
+  knight: '<path d="M30 70 V40 Q50 10 70 40 V70 Z" fill="#c9d2ff"/><rect x="34" y="44" width="32" height="6" fill="#12061F"/><path d="M50 12 q14 -10 22 4" stroke="#1FE08F" stroke-width="6" fill="none"/>',
+  squire: '<path d="M32 72 V46 Q50 22 68 46 V72 Z" fill="#b0b8d8"/><rect x="36" y="50" width="28" height="5" fill="#12061F"/><rect x="46" y="74" width="8" height="18" fill="#a0703a"/>',
+  wizard: '<path d="M20 78 L50 8 L80 78 Z" fill="#5A2BD8"/><ellipse cx="50" cy="78" rx="36" ry="8" fill="#5A2BD8"/><path d="M50 34 l4 9 10 1 -8 6 3 10 -9 -6 -9 6 3 -10 -8 -6 10 -1z" fill="#FFD166"/>',
+  fairy: '<ellipse cx="32" cy="42" rx="20" ry="28" fill="#33E6FF" opacity=".75"/><ellipse cx="68" cy="42" rx="20" ry="28" fill="#FF9AE0" opacity=".75"/><circle cx="50" cy="38" r="9" fill="#ffe0c0"/><path d="M42 48 L58 48 L54 78 L46 78 Z" fill="#8CFF3D"/>',
+  goblin: '<path d="M10 40 L34 46 L30 56 Z M90 40 L66 46 L70 56 Z" fill="#39b54a"/><circle cx="50" cy="52" r="26" fill="#39b54a"/><circle cx="40" cy="46" r="7" fill="#FF8C1A"/><circle cx="60" cy="46" r="7" fill="#FF8C1A"/><path d="M36 62 h28 l-4 6 -4 -5 -4 5 -4 -5 -4 5 -4 -5z" fill="#fff"/>',
+  'goblin king': '<path d="M30 30 L36 8 L44 26 L50 4 L56 26 L64 8 L70 30 Z" fill="#E8C14A"/><circle cx="50" cy="58" r="28" fill="#2f5bd8"/><circle cx="39" cy="52" r="7" fill="#FFE14D"/><circle cx="61" cy="52" r="7" fill="#FFE14D"/><path d="M34 68 h32 l-5 9 -5 -7 -6 7 -5 -7 -6 7z" fill="#fff"/>',
+  troll: '<circle cx="50" cy="54" r="32" fill="#6a7a6a"/><circle cx="40" cy="48" r="4" fill="#FFE14D"/><circle cx="60" cy="48" r="4" fill="#FFE14D"/><path d="M36 70 l4 -12 4 12 Z M56 70 l4 -12 4 12 Z" fill="#fff"/><circle cx="34" cy="24" r="8" fill="#FF2E9A"/><circle cx="64" cy="22" r="6" fill="#1FE08F"/>',
+  'mushroom folk': '<path d="M12 50 Q50 0 88 50 Z" fill="#8A2BE2"/><circle cx="34" cy="36" r="5" fill="#fff"/><circle cx="58" cy="28" r="6" fill="#fff"/><rect x="38" y="50" width="24" height="32" rx="8" fill="#f2e6d0"/>',
+  'mushroom spirit': '<path d="M8 52 Q50 -6 92 52 Z" fill="url(#td)"/><rect x="36" y="52" width="28" height="32" rx="9" fill="#f2e6d0"/><path d="M42 64 q8 6 16 0" stroke="#5a3a2a" stroke-width="3" fill="none"/>',
+  'sun spirit': '<g fill="#FF8C1A">' + Array.from({ length: 12 }, (_, i) => `<path transform="rotate(${i * 30} 50 50)" d="M44 14 L50 0 L56 14 Z"/>`).join('') + '</g><circle cx="50" cy="50" r="30" fill="#FFD166"/><path d="M38 46 h8 M54 46 h8" stroke="#5a2a0a" stroke-width="4"/><path d="M36 62 q14 -8 28 0" stroke="#5a2a0a" stroke-width="4" fill="none"/>',
+  gnome: '<path d="M30 52 L50 4 L70 52 Z" fill="#2f5bd8"/><circle cx="50" cy="58" r="12" fill="#ffc0a0"/><path d="M34 62 Q50 100 66 62 Z" fill="#fff"/>',
+  'knight-wizard': '<path d="M30 74 V42 Q50 12 70 42 V74 Z" fill="#1a1a3a"/><rect x="34" y="46" width="32" height="5" fill="#33E6FF"/><path d="M78 6 L84 30 L72 30 Z" fill="#33E6FF"/><circle cx="20" cy="18" r="3" fill="#fff"/><circle cx="84" cy="62" r="3" fill="#fff"/>',
+  wizardess: '',
+};
+const kindIcon = (k) => ICON[k] || ICON.wizard;
+const encWorld = worlds.find((w) => w.encounters);
+if (encWorld) {
+  const cards = encWorld.encounters.map((e, i) => `<div class="card"><div class="badge">${i + 1}</div>
+    <svg viewBox="0 0 100 100" width="150" height="150"><defs><linearGradient id="td" x1="0" x2="1"><stop offset="0" stop-color="#FF2E9A"/><stop offset=".3" stop-color="#FF8C1A"/><stop offset=".55" stop-color="#FFE14D"/><stop offset=".8" stop-color="#2EE6D6"/><stop offset="1" stop-color="#8A2BE2"/></linearGradient></defs>${kindIcon(e.kind)}</svg>
+    <div class="nm">${e.name}</div><div class="kd">${e.kind} · ${e.attitude}</div><div class="wh">📍 ${e.where}</div><div class="ac">${e.interaction}</div>
+    <div class="cmd">meet:${i + 1}</div></div>`).join('');
+  const f = join(tmp, 'enc.html');
+  writeFileSync(f, `<body style="margin:0;padding:34px;background:radial-gradient(circle at 30% 10%,#3a1680,#080B1C 60%);color:#fff;font-family:Helvetica,Arial,sans-serif">
+  <style>.g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{position:relative;padding:22px 20px 18px;border-radius:22px;background:linear-gradient(160deg,rgba(90,43,216,.55),rgba(8,11,28,.85));border:2px solid rgba(51,230,255,.45);box-shadow:0 0 26px rgba(138,43,226,.45);text-align:center}
+  .card svg{filter:drop-shadow(0 0 14px rgba(255,46,154,.55))}.badge{position:absolute;left:14px;top:12px;font-weight:800;color:#080B1C;background:#39FF14;border-radius:50%;width:34px;height:34px;line-height:34px}
+  .nm{font:700 27px Georgia,serif;margin-top:8px}.kd{color:#33E6FF;font-size:17px;letter-spacing:.08em;text-transform:uppercase;margin:6px 0}.wh{font-size:17px;opacity:.85}.ac{font-size:17px;line-height:1.35;margin-top:10px;opacity:.95}
+  .cmd{display:inline-block;margin-top:12px;font:15px Menlo,Consolas,monospace;padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.12)}</style>
+  <h1 style="font:700 50px Georgia,serif;margin:0 0 6px">Who you meet in Glimmerwick</h1>
+  <p style="font-size:22px;opacity:.8;margin:0 0 26px">Make a still with <b>--preset glimmerwick:portrait:N</b> and the reaction video with <b>--preset glimmerwick:meet:N</b>. No dialogue: they act it out to the music.</p>
+  <div class="g">${cards}</div></body>`);
+  await page.setViewportSize({ width: 1800, height: 1000 }); await page.goto(pathToFileURL(f).href);
+  await page.screenshot({ path: 'visuals/encounters.png', fullPage: true });
+  await page.setViewportSize({ width: 1080, height: 1920 }); await page.goto(pathToFileURL(resolve('tools/render_cards.html')).href);
+  console.log('visuals/encounters.png');
+}
+
+// Colour schemes sheet (with the village shown in each)
+if (data.color_schemes) {
+  const timeFor = { 'dream-cgi': 'full-moon', 'tie-dye': 'sunset', sunset: 'sunset', sunrise: 'sunrise', 'night-glow': 'night' };
+  const cols = [];
+  for (const [id, sc] of Object.entries(data.color_schemes)) cols.push({ id, sc, file: await shoot('summer', timeFor[id] || 'day') });
+  const f = join(tmp, 'schemes.html');
+  writeFileSync(f, `<body style="margin:0;padding:30px;background:#080B1C;color:#fff;font-family:Helvetica,Arial,sans-serif"><h1 style="font:700 46px Georgia,serif;margin:0 0 22px">Colour schemes</h1>
+  <div style="display:grid;grid-template-columns:repeat(${cols.length},1fr);gap:20px">${cols.map((c) => `<div><img src="${pathToFileURL(c.file).href}" style="width:100%;border-radius:14px;display:block">
+  <div style="font:700 26px Georgia,serif;margin:12px 0 4px">${c.sc.label}</div><div style="font-size:16px;opacity:.75;margin-bottom:10px">${c.sc.use}</div>
+  ${c.sc.colors.map((x) => `<div style="display:flex;align-items:center;gap:10px;margin:6px 0"><span style="width:44px;height:30px;border-radius:7px;background:${x.hex};border:1px solid rgba(255,255,255,.3)"></span><span style="font-size:16px">${x.name} <span style="opacity:.6;font-family:Menlo,Consolas,monospace">${x.hex}</span></span></div>`).join('')}</div>`).join('')}</div></body>`);
+  await page.setViewportSize({ width: 2000, height: 1000 }); await page.goto(pathToFileURL(f).href);
+  await page.screenshot({ path: 'visuals/color-schemes.png', fullPage: true });
+  await page.setViewportSize({ width: 1080, height: 1920 }); await page.goto(pathToFileURL(resolve('tools/render_cards.html')).href);
+  console.log('visuals/color-schemes.png');
+}
 
 // contact sheet + palette sheet
 const thumbs = worlds.map((w) => `<img src="${pathToFileURL(resolve(`visuals/${w.id}.png`)).href}">`).join('');
@@ -203,4 +264,5 @@ await page.setContent(`<body style="margin:0;background:#141414;color:#eee;font-
   <h1 style="font:700 40px Georgia,serif;margin:0 0 28px">World palettes</h1>${rows}</body>`);
 await page.screenshot({ path: 'visuals/palettes.png', fullPage: true });
 await browser.close();
+rmSync(tmp, { recursive: true, force: true });
 console.log('done');
