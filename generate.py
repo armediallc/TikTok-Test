@@ -157,11 +157,12 @@ def main() -> None:
     parser.add_argument("prompt", nargs="?", help="What to generate (max 1000 characters)")
     parser.add_argument("--preset", help="Preset prompt like glimmerwick:image:1 (see `list`)")
     parser.add_argument("--season", help="spring, summer, autumn, winter")
-    parser.add_argument("--time", help="sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon")
+    parser.add_argument("--time", help="sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon, blood-moon")
     parser.add_argument("--shot", help="Gameplay camera: fps, combat, ots, bodycam, drone")
-    parser.add_argument("--style", help="painterly, live-action or game-cinematic (default depends on the world)")
+    parser.add_argument("--style", help="retro-game (default), dream-cgi, painterly or live-action")
     parser.add_argument("--no-style", action="store_true", help="Don't append a style to the prompt")
     parser.add_argument("--ref", action="append", help="Reference image to keep the same place/character (up to 3)")
+    parser.add_argument("--no-mockup", action="store_true", help="Don't use the preset's mockup image as a layout reference")
     parser.add_argument("--turbo", action="store_true", help="Cheaper image model (2 credits); needs --ref")
     parser.add_argument("--seasons", default="all", help="For variants: comma list or 'all'")
     parser.add_argument("--times", default="day", help="For variants: comma list or 'all'")
@@ -186,6 +187,11 @@ def main() -> None:
     if args.preset:
         base, world = resolve_preset(bible, args.preset, args.kind)
         name = args.name or args.preset.replace(":", "-")
+        # Landscape presets come with a mockup: send it as @ref1 so Runway keeps that layout.
+        mockup = world.get("mockups", {}).get(":".join(args.preset.split(":")[1:]))
+        if mockup and args.kind in ("image", "variants") and not args.ref and not args.no_mockup:
+            args.ref = [str(ROOT / mockup)]
+            print(f"Using mockup {mockup} as the layout reference (add --no-mockup to skip).")
     elif args.prompt:
         base, name = args.prompt, args.name or args.kind
     elif args.kind == "restyle" and (args.season or args.time):

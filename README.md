@@ -10,7 +10,8 @@ Vertical (9:16) fantasy images and videos for TikTok, made with the Runway API.
 | Folder / file | What it is |
 |---|---|
 | [`creative/`](creative/README.md) | **The creative bible.** The Glimmerwick village home base plus 8 original worlds: themes, colours, characters, enemies, movement, audio, video ideas and book/game inspiration |
-| [`creative/dream-tour-style.md`](creative/dream-tour-style.md) | **Start here:** the 90s psychedelic CGI style and the first video, shot by shot |
+| [`creative/season-1.md`](creative/season-1.md) | **The story:** Season 1, The Six Moon Gems, with Episode 1 shot by shot |
+| [`creative/dream-tour-style.md`](creative/dream-tour-style.md) | The look: 90s dark fantasy game style (matte, gems, glowing eyes) |
 | [`creative/village-and-gameplay.md`](creative/village-and-gameplay.md) | The village: seasons, times of day, characters you meet, building tours |
 | [`visuals/`](visuals/) | Moodboards (1080×1920), season grids, game map, and [`hud/`](visuals/hud) overlays for CapCut |
 | `generate.py` | The program that sends prompts to Runway and saves the results in `outputs/` |
@@ -78,10 +79,11 @@ The [village guide](creative/village-and-gameplay.md) walks through these step b
 | Option | Meaning |
 |---|---|
 | `--preset world:kind:n` | Use a ready-made prompt from the creative bible |
-| `--season` / `--time` | spring, summer, autumn, winter / sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon |
-| `--shot` | Camera: glide, face (the Dream Tour moves), fps, combat, ots, bodycam, drone |
+| `--season` / `--time` | spring, summer, autumn, winter / sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon, blood-moon |
+| `--shot` | Camera: glide, face (the main moves), fps, combat, ots, bodycam, drone |
 | `--ref master.png` | Keep the same place or character as a reference image (up to 3) |
-| `--style` | dream-cgi (default: 90s psychedelic CGI), painterly or live-action |
+| `--style` | retro-game (default: 90s dark fantasy game), dream-cgi, painterly or live-action |
+| `--no-mockup` | Landscape presets send their mockup as a layout reference; this turns that off |
 | `--dry-run` | Show the final prompt and credit cost without spending anything |
 | `--duration 5` | Video length, 2–10 seconds (12 credits per second) |
 | `--image file.png` | Start the video from your own image |

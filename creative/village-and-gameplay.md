@@ -1,6 +1,6 @@
 # Glimmerwick: village, seasons and gameplay-style videos
 
-The channel's home base is **Glimmerwick**, a moss-roofed fae village beneath **Starhold Castle**, at the edge of Moonmoss Hollow. Everything is in the [90s psychedelic CGI style](dream-tour-style.md).
+The channel's home base is **Glimmerwick**, a moss-roofed fae village beneath **Starhold Castle**, at the edge of Moonmoss Hollow. Everything is in the [90s dark fantasy game style](dream-tour-style.md). Season 1's story is in [season-1.md](season-1.md).
 The Lantern Market lands in its square on full moons, and past the Wardgate lies the **Gloamwood**, full of evil fairies, goblins and worse.
 Full details: [Glimmerwick world page](worlds/glimmerwick.md) · map below.
 
@@ -10,7 +10,7 @@ Full details: [Glimmerwick world page](worlds/glimmerwick.md) · map below.
 ![Seasons](../visuals/glimmerwick-seasons.png)
 ![Times of day](../visuals/glimmerwick-times.png)
 
-**Times of day:** `sunrise` · `dawn` · `day` · `golden-hour` · `sunset` · `dusk` · `night` · `full-moon`
+**Times of day:** `sunrise` · `dawn` · `day` · `golden-hour` · `sunset` · `dusk` · `night` · `full-moon` · `blood-moon`
 
 Sunrise and sunset get their own psychedelic colour schemes (tie-dye swirl skies). Full-moon nights get a swirling galaxy sky.
 **Seasons:** `spring` · `summer` · `autumn` · `winter`
@@ -84,7 +84,7 @@ Full table: [world page](worlds/glimmerwick.md#characters-you-run-into).
 | `bodycam` | Chest-mounted action cam, slight shake | Found-footage horror moments |
 | `drone` | Smooth aerial | Establishing shots, seasons |
 
-Everything uses the **90s psychedelic CGI** style by default ([style guide](dream-tour-style.md)). `--style painterly` and `--style live-action` are still available for experiments.
+Everything uses the **90s dark fantasy game** style (`retro-game`) by default ([style guide](dream-tour-style.md)). `--style painterly` and `--style live-action` are still available for experiments.
 
 ### Making it feel like real gameplay
 - **Keep the player consistent:** generate one image of *The Wanderer* (prompt on the world page) and pass it as `--ref` for over-the-shoulder shots.

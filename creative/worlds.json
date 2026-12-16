@@ -11,7 +11,7 @@
         "whimsical",
         "a little creepy"
       ],
-      "anchor": "the fae village of Glimmerwick: crooked timber cottages with glowing yellow windows and round violet-glass panes around a giant hollow oak with a glowing jade door, cobbled paths, giant spotted mushrooms, and a medieval castle with tall blue towers and violet banners on the hill above",
+      "anchor": "the fae village of Glimmerwick: crooked timber cottages with glowing yellow windows around a giant hollow oak with a glowing jade door, cobbled paths, giant spotted mushrooms, and a medieval castle with tall blue towers on the hill above",
       "palette": [
         {
           "name": "Deep Night",
@@ -217,8 +217,8 @@
       ],
       "player": {
         "name": "The Wanderer",
-        "look": "The player character: a hooded adventurer in a dark green cloak, leather gloves, a jade lantern on the belt and a short sword with glowing violet runes.",
-        "prompt": "a hooded adventurer in a dark green cloak and leather gloves, a glowing jade lantern on the belt and a short sword with glowing violet runes"
+        "look": "You, seen only through your own eyes: a gloved hand carrying an old iron lantern with a faint jade flame and six empty gem slots (one for each Moon Gem).",
+        "prompt": "a gloved hand holding an old iron lantern with a faint jade flame and six gem-shaped slots"
       },
       "characters": [
         {
@@ -264,8 +264,15 @@
           "The Wardgate: a rune-carved stone arch glowing violet at the edge of a magical village, beyond it a dark twisted forest full of violet fog and sickly green lights",
           "Inside a cosy crooked fantasy tavern with low wooden beams, a hearth burning with green fire, cloaked patrons, tiny glowing spirits asleep in teacups on the shelves",
           "A pack of knee-high goblins with mossy grey-green skin and glowing yellow-green eyes, bark and bone armour, crouching in dark ferns, ready to ambush",
-          "A medieval castle with blue towers and glowing yellow windows beneath a swirling spiral galaxy sky full of sparkling stars, rainbow candy-cone trees and topiary bushes beside a winding path",
-          "A path of glowing cyan crackled stone leading through a dark violet forest under a violet lightning storm sky with bats, glowing mushrooms along the path"
+          "Starhold Castle, a medieval castle with tall blue towers and glowing yellow windows on a jagged hill beneath a huge blood-red moon, a stone path lined with fire braziers and gemstones leading to its glowing gate",
+          "A narrow path of embedded glowing gemstones, ruby, emerald, amethyst and sapphire, winding through a dark gnarled forest, glowing eyes watching from between the twisted trees, mist on the ground",
+          "Lava Falls: a waterfall of glowing lava pouring down black jagged cliffs into a glowing turquoise lake, steam rising, clusters of faceted gemstones on the shore, gnarled dead trees, floating rocks, glowing eyes in the cliffs, a pale moon above",
+          "The Goo-Vat Cellar: a stone alchemist's cellar with rows of wooden vats overflowing with glowing green, violet, cyan and orange goo, copper pipes, shelves of glowing potion bottles and gems, hanging cages with glowing jars, a giant glass flask of bubbling green goo at the end",
+          "Blood Moon Bridge: a long stone bridge lined with orange and blue fire braziers and gemstones, crossing a canyon over a river of lava, cracked glowing cliffs, toward a dark blue castle with lit windows, a huge blood-red moon above",
+          "Crystal Cave: a dark cavern with a glowing turquoise lake, giant jagged crystals in violet, cyan, pink and green, faceted gemstones along the shore, stalactites, a waterfall of pale blue light, mist",
+          "Goo River Swamp: a winding river of glowing toxic-green goo through a dark swamp of giant spotted glowing mushrooms and gnarled twisted trees, hanging moss, fireflies, gemstones by the banks, a huge pale moon in drifting clouds",
+          "Extreme close-up of a pair of glowing yellow slit-pupil eyes opening in black jagged rock, faceted gemstones glinting around them, darkness",
+          "Close-up of an old iron lantern with a faint jade flame and six empty gem-shaped slots around its frame, held by a gloved hand, a blood-red moon behind"
         ],
         "video": [
           "Slow drone shot gliding over {anchor}",
@@ -274,9 +281,16 @@
           "Walking slowly along a dark twisted forest path in violet fog, a goblin with glowing eyes bursts out of the bushes and charges toward the camera",
           "A swarm of evil fairies with torn black-violet wings and sickly green glow streams out of the dark trees toward the camera, giggling",
           "A corrupted fae queen with a crown of black thorns rises above a throne of thorns, violet fog swirling, black thorns bursting from the ground toward the camera",
-          "Slow floating glide along a path of glowing cyan crackled stone through a dark violet forest, a violet lightning storm sky with flying bats overhead, glowing mushrooms lining the path, a little wizard in a starry robe walking ahead",
-          "Slow glide up a winding path toward a medieval castle with blue towers and glowing yellow windows, beneath a swirling spiral galaxy sky full of sparkling stars, rainbow candy-cone trees and round topiary bushes beside the path",
-          "Slow glide through a psychedelic grove of giant tie-dye mushrooms, kaleidoscope patterns rippling across the sky, lava-lamp blobs floating upward, sparkling stars"
+          "Slow floating glide along a narrow path of embedded glowing gemstones through a dark gnarled forest, pairs of glowing eyes blink between the twisted trees as the camera passes, low mist, bats overhead",
+          "Slow glide up a stone path lined with fire braziers and gemstones toward Starhold Castle, a medieval castle with tall blue towers and glowing yellow windows, beneath a huge blood-red moon and drifting clouds",
+          "Slow glide through a psychedelic grove of giant tie-dye mushrooms, kaleidoscope patterns rippling across the sky, lava-lamp blobs floating upward, sparkling stars",
+          "Slow glide across a glowing turquoise lake toward a waterfall of lava pouring down black jagged cliffs, steam rising, embers drifting up, gemstones glinting on the shore, a pair of glowing eyes opens in the cliff",
+          "Slow glide down a stone alchemist's cellar between bubbling vats of glowing goo, drips falling, potion bottles glowing on the shelves, toward a giant glass flask of bubbling green goo, glowing eyes peering from the dark arches",
+          "Slow glide along a stone bridge lined with orange and blue fire braziers over a river of lava toward a dark castle gate, a huge blood-red moon above, embers rising, glowing eyes in the canyon walls",
+          "Slow glide over a glowing turquoise cave lake between giant jagged glowing crystals toward a waterfall of pale blue light, sparkles drifting, two glowing eyes slowly open behind the crystals",
+          "Slow glide along a winding river of glowing toxic-green goo between giant glowing mushrooms and twisted trees, bubbles popping, fireflies, glowing eyes blinking in the trees, a huge pale moon above",
+          "Extreme close-up of a pair of glowing yellow slit-pupil eyes slowly opening in black jagged rock, then blinking, gemstones glinting around them, darkness",
+          "Close-up of an old iron lantern held by a gloved hand, six empty gem-shaped slots around its frame, its faint jade flame flickers as a blood-red moon rises behind"
         ]
       },
       "scene": {
@@ -348,58 +362,58 @@
           "attitude": "mysterious",
           "where": "Crossroads outside the village",
           "look": "Young hooded sorceress with jade-green eyes, violet runes glowing on her hands, a crow on her shoulder.",
-          "interaction": "Appears in a burst of stars, circles you, offers either a glowing jade or violet orb.",
+          "interaction": "Appears in a burst of stars at the crossroads and hands you an old iron lantern with six empty gem slots.",
           "image": "a young hooded sorceress with glowing jade-green eyes, violet runes glowing on her hands, a crow on her shoulder, standing at a misty forest crossroads",
-          "video": "A hooded sorceress appears in a burst of sparkling stars at a misty crossroads, circles around the camera, then holds out a glowing jade orb in one hand and a violet orb in the other"
+          "video": "A hooded sorceress appears in a burst of sparkling stars at a misty crossroads under a blood-red moon, circles the camera, then holds out an old iron lantern with six empty gem slots"
         },
         {
           "name": "Elowen Brightwing",
           "kind": "fairy",
           "attitude": "guide",
-          "where": "Firefly Bridge at night",
+          "where": "The Crystal Cave",
           "look": "Hand-sized fairy with iridescent violet-and-jade wings, a dress of petals and a trail of sparkling stars wherever she flies.",
           "interaction": "Zips up to the lens, waves you to follow, and leaves a trail of stars down the path.",
-          "image": "a hand-sized fairy with iridescent violet and jade wings and a dress of petals, leaving a trail of sparkling stars, hovering over a mossy stone bridge at night",
-          "video": "A tiny glowing fairy with violet and jade wings zips up close to the camera, waves for the viewer to follow, then flies away down a forest path leaving a trail of sparkling stars"
+          "image": "a hand-sized fairy with iridescent violet and jade wings and a dress of petals, leaving a trail of sparkling stars, hovering over a glowing turquoise lake in a crystal cave",
+          "video": "A tiny glowing fairy with violet and jade wings zips up close to the camera in a crystal cave, waves for the viewer to follow, then flies off over a glowing lake leaving a trail of sparkling stars"
         },
         {
           "name": "Nettle",
           "kind": "fairy",
           "attitude": "trickster",
-          "where": "Village market",
-          "look": "Spiky-haired fairy with moth-brown wings and a stolen gold coin as big as her head.",
-          "interaction": "Snatches a coin from your hand and blows a raspberry before vanishing.",
-          "image": "a mischievous spiky-haired fairy with moth-brown wings hugging a stolen gold coin as big as her head, in a lantern-lit market",
-          "video": "A mischievous fairy darts in from the side and snatches a gold coin from a gloved hand at the bottom of the frame, sticks out her tongue at the camera and zips away"
+          "where": "The Goo-Vat Cellar",
+          "look": "Spiky-haired fairy with moth-brown wings and a stolen emerald as big as her head.",
+          "interaction": "Drops the emerald into one of the bubbling vats, blows a raspberry and vanishes.",
+          "image": "a mischievous spiky-haired fairy with moth-brown wings hugging a stolen glowing emerald as big as her head, above bubbling vats of glowing goo in a stone cellar",
+          "video": "A mischievous fairy hovers above bubbling vats of glowing goo, drops a glowing emerald into one of them with a splash, sticks out her tongue at the camera and zips away"
         },
         {
           "name": "Snag & Grub",
           "kind": "goblin",
           "attitude": "hostile (can be bribed)",
-          "where": "The lantern road beyond the Wardgate",
+          "where": "The Lava Falls shore",
           "look": "Two goblins with mossy green skin and glowing yellow eyes; Snag is skinny with a rusty sword, Grub is round with a frying-pan shield.",
           "interaction": "Leap out of the ferns, demand a toll, argue with each other, then charge.",
-          "image": "two goblins with mossy green skin and glowing yellow eyes on a dark forest road, a skinny one with a rusty sword and a round one holding a frying pan as a shield",
-          "video": "Two goblins leap out of dark ferns onto the forest road in front of the camera, one points a rusty sword at the camera, they bicker, then both charge toward the camera"
+          "image": "two goblins with mossy green skin and glowing yellow eyes on a black rocky shore lit by a glowing lava waterfall, a skinny one with a rusty sword and a round one holding a frying pan, guarding a glowing ruby",
+          "video": "Two goblins leap out from behind black rocks on a shore lit by a lava waterfall, one points a rusty sword at the camera, the round one hugs a glowing ruby, they bicker, then both charge toward the camera"
         },
         {
           "name": "Old Mossbottom",
           "kind": "troll",
           "attitude": "riddle-keeper",
-          "where": "The stone bridge in the Gloamwood",
+          "where": "Blood Moon Bridge",
           "look": "Huge, slow troll with mossy stone skin, mushrooms growing on his shoulders, tiny kind eyes and a lantern hanging from one tusk.",
           "interaction": "Rises from under the bridge, leans down close to the camera and asks a riddle.",
-          "image": "a huge gentle troll with mossy stone skin, mushrooms growing on his shoulders, small kind eyes and a lantern hanging from one tusk, rising from under a forest bridge",
-          "video": "A huge mossy troll slowly rises from under a stone bridge, mushrooms on his shoulders, leans down close to the camera and squints thoughtfully"
+          "image": "a huge gentle troll with mossy stone skin, mushrooms growing on his shoulders, small kind eyes and a lantern hanging from one tusk, rising from under a stone bridge over a lava river, a blood-red moon above",
+          "video": "A huge mossy troll slowly rises from under a stone bridge over a lava river, mushrooms on his shoulders, leans down close to the camera and squints thoughtfully, a blood-red moon behind him"
         },
         {
           "name": "Elder Cap Morel",
           "kind": "mushroom folk",
           "attitude": "friendly",
-          "where": "Mushroom grove at the edge of the Gloamwood",
+          "where": "Goo River Swamp",
           "look": "Knee-high mushroom elder with a wide violet spotted cap, a moss beard, a twig cane and glowing jade gills.",
           "interaction": "Bows, then puffs a cloud of glowing spores that shows you a vision of the Thorn Queen.",
-          "image": "a knee-high mushroom elder with a wide violet spotted cap, a moss beard, a twig walking cane and softly glowing jade-green gills, in a glowing mushroom grove",
+          "image": "a knee-high mushroom elder with a wide violet spotted cap, a moss beard, a twig walking cane and softly glowing jade-green gills, beside a glowing green goo river in a dark swamp",
           "video": "A small mushroom elder with a violet cap bows to the camera, then puffs a cloud of glowing jade spores toward the camera that sparkle like stars"
         },
         {
@@ -413,44 +427,44 @@
           "video": "On a castle tower at sunrise, a knight in starlit black armour turns toward the camera as shooting stars streak across the violet and pink sky behind, the cloak rippling with moving stars"
         },
         {
-          "name": "Old Sol Groovington",
-          "kind": "sun spirit",
-          "attitude": "watchful",
-          "where": "Above the village rooftops at sunrise",
-          "look": "A colossal sun with a sleepy, grumpy face, flaming tie-dye rays, a long curly moustache and puffs of rainbow steam from his nose.",
-          "interaction": "Slowly opens his heavy eyelids and looks down at you as you walk the cobbled street.",
-          "image": "a colossal sun with a sleepy grumpy face, flaming tie-dye rays, a long curly moustache and puffs of rainbow steam, hovering over crooked medieval village rooftops",
-          "video": "A colossal sun with a grumpy face hovers over medieval village rooftops, slowly opens his heavy eyelids and looks down at the camera as it glides up the cobbled street, rainbow steam puffing from his nose"
+          "name": "Morrow the Moonmoth",
+          "kind": "moth spirit",
+          "attitude": "omen",
+          "where": "Above the village rooftops under the red moon",
+          "look": "A colossal moth with dusty violet wings covered in glowing eye-spots, feathery antennae and a soft silver glow, the size of a house.",
+          "interaction": "Lands on a rooftop and slowly opens its wings; every eye-spot blinks at you at once.",
+          "image": "a colossal moth spirit with dusty violet wings covered in glowing eye-spots and feathery antennae, perched on crooked village rooftops under a blood-red moon",
+          "video": "A colossal moth with dusty violet wings lands on crooked village rooftops under a blood-red moon and slowly opens its wings toward the camera, every glowing eye-spot on its wings blinking at once"
         },
         {
-          "name": "Bramblecap",
-          "kind": "gnome",
-          "attitude": "startled",
-          "where": "Glowing stepping-stone path",
-          "look": "Tiny bearded gnome in a tall blue star-speckled hat, sitting on a giant black-and-white spotted mushroom, huge surprised eyes.",
-          "interaction": "Jumps in surprise as you float past and his hat flops over.",
-          "image": "a tiny white-bearded gnome in a tall blue star-speckled hat sitting on a giant black and white spotted mushroom, huge surprised eyes, glowing flowers and lava stepping-stones around him",
-          "video": "The camera glides along a path of glowing lava stepping-stones past a tiny bearded gnome on a giant spotted mushroom, he jumps in surprise and his tall star-speckled hat flops over"
+          "name": "Cobble",
+          "kind": "gem golem",
+          "attitude": "shy",
+          "where": "The Moon-Gem path",
+          "look": "Knee-high golem made of mossy stones studded with raw gemstones, one big glowing sapphire eye.",
+          "interaction": "Looks like a pile of rocks until you pass, then one sapphire eye opens and follows you.",
+          "image": "a knee-high golem made of mossy stones studded with raw glowing gemstones, one big glowing sapphire eye, sitting beside a path of glowing gems in a dark forest",
+          "video": "The camera glides past what looks like a pile of mossy gem-studded rocks beside a glowing path, one big sapphire eye opens and slowly turns to follow the camera"
         },
         {
-          "name": "Grizzlewart",
-          "kind": "goblin",
+          "name": "Glub",
+          "kind": "goo creature",
           "attitude": "mischievous",
-          "where": "The Potion Shop",
-          "look": "Big-eared green goblin with bumpy skin, giant orange eyes and a toothy grin, stirring a cauldron of bubbling toxic-green goo.",
-          "interaction": "Lifts a dripping ladle of glowing goo toward the camera and grins.",
-          "image": "a big-eared green goblin with bumpy textured skin, huge orange eyes and a toothy grin, stirring a cauldron of bubbling glowing toxic-green goo in a cluttered candlelit potion shop",
-          "video": "Slow push-in on a grinning green goblin in a cluttered candlelit potion shop as he lifts a dripping ladle of glowing toxic-green goo toward the camera, bubbles popping"
+          "where": "The Goo-Vat Cellar",
+          "look": "A wobbling blob of glowing green goo that rises out of a vat, with floating potion bottles and a gem visible inside its body and two eyes on wobbly stalks.",
+          "interaction": "Rises from a vat, swallows the emerald, and burps a ring of bubbles at you.",
+          "image": "a blob of glowing translucent green goo rising out of a wooden vat, two eyes on wobbly stalks, potion bottles and a glowing emerald floating inside its body, in a stone alchemist's cellar",
+          "video": "A blob of glowing green goo rises out of a bubbling wooden vat, two eyes on stalks turn toward the camera, it swallows a glowing emerald and burps a ring of bubbles at the camera"
         },
         {
-          "name": "King Gobbledrum",
-          "kind": "goblin king",
-          "attitude": "boss",
-          "where": "The Treasure Hall under Starhold",
-          "look": "Enormous blue goblin face with glowing yellow eyes, jagged fangs and a tall spiky gold crown, on a throne surrounded by gold, fire and skulls.",
-          "interaction": "Narrows his eyes, then opens a huge fanged mouth toward the camera.",
-          "image": "an enormous blue goblin king face with glowing yellow eyes, jagged fangs and a tall spiky gold crown, in a stone treasure hall full of gold coins, torches and fire",
-          "video": "Slow push-in toward an enormous blue goblin king with a spiky gold crown in a fiery treasure hall, his glowing yellow eyes narrow and he slowly opens his huge fanged mouth toward the camera"
+          "name": "The Thorn Queen",
+          "kind": "corrupted fae queen",
+          "attitude": "final boss",
+          "where": "Starhold throne room under the blood moon",
+          "look": "Tall corrupted fae queen with a crown of black thorns, a gown of dead roses dissolving into violet fog, wings like cracked stained glass, and the glowing red eyes that have watched you all season.",
+          "interaction": "The glowing eyes in the dark become her face; she rises over her throne and reaches a thorny hand for the lantern.",
+          "image": "a tall corrupted fae queen with a crown of black thorns and glowing red eyes, a gown of dead roses dissolving into violet fog, wings like cracked violet stained glass, floating above a throne of thorns under a blood-red moon",
+          "video": "In darkness two glowing red eyes open, then a corrupted fae queen with a crown of black thorns rises above a throne of thorns under a blood-red moon and slowly reaches a thorny hand toward the camera"
         },
         {
           "name": "Mama Shroomadelic",
@@ -462,7 +476,15 @@
           "image": "a giant smiling mushroom spirit with a swirling rainbow tie-dye cap, a crown of daisies and peaceful half-closed eyes, glowing star-like spores floating around her",
           "video": "A giant smiling tie-dye mushroom spirit sways gently and exhales a cloud of rainbow sparkles that swirls into a hypnotic spiral in front of the camera"
         }
-      ]
+      ],
+      "mockups": {
+        "image:6": "visuals/mockups/03-blood-moon-bridge.png",
+        "image:8": "visuals/mockups/01-lava-falls.png",
+        "image:9": "visuals/mockups/02-goo-vat-cellar.png",
+        "image:10": "visuals/mockups/03-blood-moon-bridge.png",
+        "image:11": "visuals/mockups/04-crystal-cave.png",
+        "image:12": "visuals/mockups/05-goo-river-swamp.png"
+      }
     },
     {
       "id": "emberfall",
@@ -1488,9 +1510,7 @@
     }
   ],
   "focus": [
-    "glimmerwick",
-    "moonmoss",
-    "lantern-market"
+    "glimmerwick"
   ],
   "channel_palette": [
     {
@@ -1525,11 +1545,12 @@
     }
   ],
   "styles": {
-    "dream-cgi": "retro 1990s CGI 3D render like a vintage fantasy PC game, glossy bump-mapped textures, psychedelic neon violet, cyan, toxic green and lava orange, deep blue-black shadows, surreal trippy glow",
+    "dream-cgi": "retro 1990s CGI 3D render like a vintage fantasy PC game, bump-mapped textures, psychedelic neon violet, cyan, toxic green and lava orange, deep blue-black shadows, surreal trippy glow",
     "painterly": "cinematic fantasy concept art, vibrant saturated colours, high contrast, glowing light against deep shadows, painterly, subtle film grain",
-    "live-action": "photorealistic live-action footage, cinema camera, realistic textures, practical lighting, vivid violet and neon green glow, high contrast"
+    "live-action": "photorealistic live-action footage, cinema camera, realistic textures, practical lighting, vivid violet and neon green glow, high contrast",
+    "retro-game": "late-90s PS1-era pre-rendered fantasy game graphics, matte, no reflections, chunky low-res dithered textures, faceted glowing gems, jagged gnarled shapes, dark eerie mood, neon violet, toxic green, lava orange, cyan glow, black shadows"
   },
-  "default_style": "dream-cgi",
+  "default_style": "retro-game",
   "times": {
     "sunrise": "at sunrise, a swirling sky melting from violet to hot pink to tangerine, a glowing sun with rays cresting the hills, rainbow lens flares, mist",
     "dawn": "at dawn, soft pink and lilac light, low mist, dew sparkling",
@@ -1538,7 +1559,8 @@
     "sunset": "at sunset, a psychedelic tie-dye sky swirling orange, hot pink and magenta into deep violet, towers silhouetted, sparkling CGI stars appearing",
     "dusk": "at dusk, deep violet sky, first windows and lanterns glowing jade and amber",
     "night": "at night, lit only by glowing jade mushrooms, violet lanterns and warm windows, stars overhead",
-    "full-moon": "on a full-moon night, a swirling spiral galaxy sky full of sparkling stars, a huge glowing moon, floating lanterns, intense violet and neon green glow"
+    "full-moon": "on a full-moon night, a swirling spiral galaxy sky full of sparkling stars, a huge glowing moon, floating lanterns, intense violet and neon green glow",
+    "blood-moon": "under a huge blood-red moon, drifting moonlit clouds, red glow on every edge, mist, eerie and silent"
   },
   "seasons": {
     "spring": "in spring, violet wisteria and blossom trees in bloom, fresh green grass, petals drifting",

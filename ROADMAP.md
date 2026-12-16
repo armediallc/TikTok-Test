@@ -25,15 +25,17 @@ This page covers what still needs editing, the official storyline, how the chann
 ## 2. What needs editing or finalizing
 
 ### Must do before the first real video
-- [ ] **Style prompt** in `creative/worlds.json`: replace the `dream-cgi` style text with the new retro-game wording (section 6). Remove words like "glossy".
-- [ ] **Add the 5 landscapes** as prompts in `worlds.json`: Lava Falls, Goo-Vat Cellar, Blood Moon Bridge, Crystal Cave, Goo River Swamp. Use the mockups in `visuals/mockups/` as `--ref` layout guides.
-- [ ] **Retire or redesign 4 characters that are too close to the reference video**:
-  - Old Sol Groovington (sun face over rooftops)
-  - Bramblecap (gnome on glowing stones)
-  - Grizzlewart (goblin with goo cauldron)
-  - King Gobbledrum (blue fanged goblin king)
-- [ ] **Rewrite `creative/dream-tour-style.md`**: its "Dream Tour #1" follows the reference shot for shot. Replace it with Episode 1 below.
-- [ ] **Rewrite `creative/channel-plan.md`**: it still plans Moonmoss and Lantern Market. Replace it with the Season 1 schedule below.
+- [x] **Style prompt**: the new `retro-game` style is now the default in `creative/worlds.json` (section 6). "Glossy" is gone.
+- [x] **Added the 5 landscapes**: `glimmerwick:image:8–12` and `video:10–14`, plus an eyes close-up (`image:13`, `video:15`) and the lantern (`image:14`, `video:16`). Landscape stills use their mockup as a layout guide automatically. A new `--time blood-moon` option was added too.
+- [x] **Replaced the 4 characters that were too close to the reference video**:
+  - Old Sol Groovington → **Morrow the Moonmoth** (`meet:12`)
+  - Bramblecap → **Cobble**, a gem golem (`meet:13`)
+  - Grizzlewart → **Glub**, a goo creature (`meet:14`)
+  - King Gobbledrum → **The Thorn Queen** (`meet:15`), kept as the villain
+
+  The two landscape shots that also mirrored it, the galaxy castle and the cyan lightning path, now show Starhold under the blood moon and the Moon-Gem path.
+- [x] **Rewrote `creative/dream-tour-style.md`** as the 90s dark fantasy game style guide. **Episode 1 is shot by shot in [`creative/season-1.md`](creative/season-1.md).**
+- [x] **Rewrote `creative/channel-plan.md`** as the Season 1 posting schedule (episodes, teasers, wallpapers).
 - [ ] **Pick the music source** (section 4).
 - [ ] **Choose the channel name and handle**, and check they're free on TikTok, YouTube and Instagram.
 
@@ -174,5 +176,6 @@ Teasers under a minute earn $0 from it. Their job is to grow followers.
 ## Open questions for you
 1. Channel name and handle?
 2. Music: your own, licensed, or AI-made with commercial rights?
-3. Who appears in the episodes' final shots: keep the Thorn Queen as the villain, or design a new one?
-4. Budget per month for Runway credits?
+3. Budget per month for Runway credits?
+
+*Decided: the Thorn Queen stays as the Season 1 villain.*

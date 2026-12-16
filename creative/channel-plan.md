@@ -1,102 +1,50 @@
-# Channel plan: Violet & Neon Jade
+# Channel plan: Season 1
 
-> **Style update:** everything is now made in the [90s psychedelic CGI style](dream-tour-style.md), music only. The generator applies it automatically.
+One world (**Glimmerwick**), one story (**[The Six Moon Gems](season-1.md)**), one look (**[90s dark fantasy game](dream-tour-style.md)**). Music only.
 
-![Channel look](../visuals/channel-look.png)
+## Two formats
+| Format | Length | Purpose | How often |
+|---|---|---|---|
+| **Episode** | 60–75 s | Story, watch time, and eligibility for TikTok Creator Rewards (videos over 1 minute) | 2 a week (Tue, Fri) |
+| **Teaser** | 10–20 s | Reach and new followers; sends people to the episodes | 3–4 a week, cut from the episode's clips |
+| **Wallpaper carousel** | photos | Saves and shares; feeds the wallpaper pack | 1 a week (Sun) |
 
-## Direction
-> **Update:** the channel's home base is now **[Glimmerwick Village](village-and-gameplay.md)**, which sits between these two worlds. This week-1 plan still works as is, and the village guide adds seasons, building tours and a gameplay episode series.
+Teasers reuse the clips you already paid for, so they cost almost nothing extra.
 
-Purple-and-green videos do best for us: **vibrant colour, strong contrast**. So the channel focuses on two worlds that share that look:
+## Schedule
+| Week | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|---|---|---|---|---|---|---|---|
+| 0 | | | Make Ep 1 stills | Approve the look | Make Ep 1 clips | Edit Ep 1 | |
+| 1 | Teaser (Ep 1 hook) | **Ep 1** | Teaser (Moonmoth) | Teaser (lantern) | **Ep 2** | Teaser (Lava Falls) | Wallpapers: Lava Falls |
+| 2 | Teaser | **Ep 3** | Teaser | Teaser | **Ep 4** (riddle) | Teaser | Wallpapers: Goo-Vat Cellar |
+| 3 | Teaser (riddle answer) | **Ep 5** | Teaser | Teaser | **Ep 6** | Teaser | Wallpapers: Crystal Cave |
+| 4 | Teaser | **Ep 7** | Teaser | Teaser | **Ep 8, finale** | Behind the scenes / recap | Season 1 wallpaper pack |
 
-| Focus world | Why it fits | Page |
-|---|---|---|
-| ★ **Moonmoss Hollow** | Neon-jade bioluminescence and violet spores in a near-black forest | [moonmoss](worlds/moonmoss.md) |
-| ★ **The Midnight Lantern Market** | Electric-plum night with jade and amber lanterns | [lantern-market](worlds/lantern-market.md) |
+Make each episode **a week ahead** of when it posts.
 
-They connect in the lore: **the Market appears at the edge of Moonmoss Hollow on full-moon nights**, so characters can cross between the two.
-The other six worlds stay in the repo as one-off specials (for example, Frostwake's green aurora fits the palette too).
+## Teaser recipes
+1. **The hook alone:** the first 3–6 s of an episode, plus one creepy line (*"the eyes follow you"*).
+2. **One landscape loop:** a single glide, looped 2–3×, with *"would you walk through here?"*
+3. **The gem moment:** the lantern counter going up, with *"5 more to go"*.
+4. **The choice:** two shots plus *"which way? 👇"*. The comments decide the next episode.
 
-## Signature look rules
-1. **Mostly dark frames.** Deep Night `#12061F` covers most of the frame, so the colours glow against it.
-2. **Violet + jade in every shot.** Electric Violet `#8A3FFC` is the main colour, Neon Jade `#1FE08F` the second.
-3. **One tiny warm accent.** A little Lantern Amber `#FFB347` (a lantern, a coin) adds contrast. Keep it under 5% of the frame.
-4. **Glow comes from things in the scene** (mushrooms, lanterns, eyes, spells), not from a flat-lit sky.
-5. Add these words to custom prompts: *"vivid purple and neon green, high contrast, glowing against deep shadows"*.
+## Captions and text
+- **One line of on-screen text** in the top third, below the tabs.
+- **Caption:** a question plus 3–5 hashtags, e.g. *"Ep 2: pay the goblins or sneak past? 👇 #90scgi #dreamcore #fantasyart #aiart #retrogaming"*.
+- Always turn on the **AI-generated content** label.
+- Pin a playlist named **"Season 1: The Six Moon Gems"**.
 
-## Recurring cast
-| Character | World | Use them for |
-|---|---|---|
-| **The Glimmerkin** (mascots) | Moonmoss | Cute, shareable, recurring "they're back" moments |
-| **Briar Vex**, the Thornwitch | Moonmoss | Dramatic reveals, spell moments |
-| **Wren Thistlewick**, moth courier | Moonmoss | Delivers "letters" (viewer comments) between worlds |
-| **The Lamplighter** | Lantern Market | Mysterious lore, "don't follow the Lamplighter" |
-| **Jinx Marrow**, charm-seller | Lantern Market | Comment-bait ("which charm would you buy?") |
-| **Tock**, the paper fox | Lantern Market | ASMR, satisfying folding loops |
+## Music
+Use music you have the rights to: your own tracks, licensed tracks, TikTok's Commercial Music Library, or AI music from a plan that includes commercial rights. Popular songs can get videos muted and rule out brand deals. *(Decision still open, see [ROADMAP](../ROADMAP.md).)*
 
----
+## Budget
+- **Episode 1:** ~750 credits as planned, ~1,300 with retries.
+- **Later episodes:** they reuse the eyes and lantern clips, so they come in a bit lower.
+- **Season 1:** roughly 8,000–12,000 credits.
+- Check your price per credit in the Runway billing page before you buy.
 
-## Week 1 schedule
-Credits: still = 8 · 5-second video = 60. **Week total ≈ 520 credits** (7 videos: 8 clips + 5 stills).
-Tip: run each video preset as an **image first** (8 credits) to check the look, then animate the best still with `--image`.
-
-### Day 1: POV, *"You found the door"* (Moonmoss)
-- **Clip:** `python generate.py video --preset moonmoss:video:4` (5 s)
-- **On-screen text:** "POV: you found the door in the hollow tree 🌙" → last frame: "Would you go in?"
-- **Audio:** music-box lullaby (Moonmoss music prompt) + a creaking door and sparkle SFX on the open.
-- **Caption:** *The door only opens on a full moon. Would you step through? #fantasy #aiart #worldbuilding #fantasyart #magic*
-- **Credits:** 60
-
-### Day 2: Character reveal, *The Thornwitch*
-- **Clips:** `python generate.py image --preset moonmoss:image:4` (8) → animate it: `python generate.py video "slow push-in as glowing green vines curl from her fingertips and violet flowers bloom across her cloak" --image outputs\<the still>.png` (60)
-- **On-screen text:** "She guards the hollow." → "Don't pick her flowers."
-- **Audio:** low choir hum + rustling vines + one sharp chime as her eyes glow.
-- **Caption:** *Meet Briar Vex, the Thornwitch of Moonmoss Hollow 🌿💜 #fantasycharacter #witch #aiart*
-- **Credits:** 68
-
-### Day 3: Perfect loop, *Lanterns rising* (Lantern Market)
-- **Clip:** `python generate.py video --preset lantern-market:video:4` (5 s)
-- **On-screen text:** none (pure satisfying loop), or "ten seconds of peace 🏮"
-- **Audio:** soft accordion waltz + market murmur ambience.
-- **Caption:** *The Midnight Lantern Market opens for one hour only ✨ #satisfying #aiart #fantasyaesthetic*
-- **Edit tip:** loop the clip 2–3× in the editor so it rewatches seamlessly.
-- **Credits:** 60
-
-### Day 4: ASMR, *Tock the paper fox*
-- **Clip:** `python generate.py video --preset lantern-market:video:6` (5 s)
-- **On-screen text:** "the paper fox woke up 🦊"
-- **Audio:** crisp paper-folding SFX, very quiet music.
-- **Caption:** *Tock folds himself into existence every night at midnight #asmr #origami #aiart #cute*
-- **Credits:** 60
-
-### Day 5: Comment bait, *Forest or Market?*
-- **Clips:** `moonmoss:video:1` (60) + `lantern-market:video:1` (60), about 4 s each, back to back.
-- **On-screen text:** "Choose one to live in forever 👇" → "🌿 Moonmoss Hollow" → "🏮 Lantern Market"
-- **Audio:** a beat drop on the cut between the worlds.
-- **Caption:** *Which one are you choosing? Comment 🌿 or 🏮 #fantasy #wouldyourather #aiart*
-- **Credits:** 120
-
-### Day 6: Lore drop, *The Lamplighter*
-- **Clips:** `lantern-market:image:4` still (8) + `python generate.py video --preset lantern-market:video:5` (60) + `moonmoss:video:6` Glimmerkin scattering (60)
-- **On-screen text** (one line per clip, music only):
-  1. "Every full moon, the Lamplighter walks the Market."
-  2. "Every lantern it passes comes alive."
-  3. "The Glimmerkin always hide. 👀"
-- **Audio:** your song; optional quiet whoosh as lanterns ignite.
-- **Caption:** *Part 1 of the Lamplighter lore 🏮 follow for part 2 #lore #fantasystory #aiart*
-- **Credits:** 128
-
-### Day 7: Wallpaper drop
-- **Stills:** `moonmoss:image:5` (Glimmerkin), `lantern-market:image:5` (Jinx), `moonmoss:image:1`. About 8 each.
-- **Format:** a TikTok photo carousel (swipeable photos).
-- **On-screen text:** "phone wallpapers from Moonmoss Hollow 💜💚 save your favourite"
-- **Caption:** *Free fantasy wallpapers, which one are you using? #wallpaper #phonewallpaper #fantasyart #aiart*
-- **Credits:** 24
-
----
-
-## What to track after week 1
-- **Watch time and rewatches** (loops should score highest).
-- **Comments**: which characters people mention by name. Make more of those.
-- **Saves**: the wallpapers and loops usually get the most.
-Then double down: if the Glimmerkin win, give them their own weekly series.
+## What to track every week
+- **Average watch time and % watched to the end** on episodes. This is the number that matters most.
+- **Which teaser type** brings the most profile visits.
+- **Comments:** which guardians and landscapes people name. Make more of those.
+- **Saves:** which wallpapers people save. Put those in the pack.
