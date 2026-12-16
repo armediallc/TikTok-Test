@@ -10,6 +10,64 @@ Glimmerwick is a **world**, not just a video series. The same landscapes, gems a
 
 ---
 
+## Ranking: which ones are real money makers?
+These scores are **judgment calls, not researched data**. Real results depend mostly on how many people see the work.
+
+**The key split:**
+- **Products** (prints, wallpapers, books) only sell when there's traffic.
+- **Services** (Canvas loops, visualizers, commissions) can earn before the channel has followers.
+
+**Key:**
+- **Potential:** realistic monthly income once it's running: $ = under $200, $$ = $200–1,000, $$$ = $1,000+.
+- **Startup cash:** money needed before the first sale.
+- **Longevity:** how long it keeps earning.
+
+### Tier 1: best bets, start now
+| Rank | Idea | Potential | Ease | Startup cash | First $ | Longevity | Score |
+|---|---|---|---|---|---|---|---|
+| 1 | **Spotify Canvas loops + music visualizers** (service) | $$–$$$ | Medium (you have to reach out to musicians) | ~$0; the client's fee covers the credits | 1–3 weeks | High | **8.5** |
+| 2 | **Art prints and posters** (print-on-demand) | $–$$, grows with audience | Easy | ~$20 | 2–6 weeks | High: decor is evergreen | **7.5** |
+| 3 | **Custom commissions** (your pet, band or brand as a guardian) | $$ | Medium: time per order | $0 | 1–4 weeks | Medium-high | **7** |
+| 4 | **Oracle / tarot deck** | $$–$$$ (Kickstarter can be much more) | Hard: ~44 cards and a guidebook | $50–150 for proofs, plus credits | 2–3 months | Very high | **7** |
+| 5 | **YouTube long ambient videos** | $$–$$$ over time | Medium | $0, plus credits for enough varied footage | 3–9 months (YouTube's payout thresholds) | Very high: they earn for years | **6.5** |
+
+### Tier 2: good add-ons
+| Rank | Idea | Potential | Ease | Startup cash | First $ | Longevity | Score |
+|---|---|---|---|---|---|---|---|
+| 6 | Stream backgrounds and overlays | $–$$ | Easy-medium | $0 | 2–6 weeks | Medium-high | 6.5 |
+| 7 | Patreon / memberships | $$, recurring | Easy to set up | $0 | Once you have a few thousand engaged followers | High | 6 |
+| 8 | Phone wallpaper packs | $ | Very easy | $0 | 1–3 weeks | Low-medium: saturated and cheap. Best as a low-price impulse buy or free lead-in. | 6 |
+| 9 | Brand deals | $$–$$$ per deal | Medium | $0 | ~10k followers | Medium | 6 |
+| 10 | Sticker sheets | $ | Easy | $0 | 2–6 weeks | Medium | 5.5 |
+| 11 | Cross-posting to Shorts and Reels | $, but free traffic | Very easy | $0 | Varies | Medium | 5.5 |
+
+### Tier 3: later, once there's an audience
+| Rank | Idea | Potential | Ease | Startup cash | First $ | Longevity | Score |
+|---|---|---|---|---|---|---|---|
+| 12 | T-shirts and merch | $–$$$, all down to fan demand | Easy | $0 | Needs fans | Tied to the brand | 5 |
+| 13 | Kickstarter art book or enamel pins | $$$ one-off | Hard | $500–3,000 for samples, or funded by backers | Needs 10k+ engaged fans | High | 5 now, **8 later** |
+| 14 | Coloring book (Amazon KDP) | $ | Easy-medium | $0 | 1–2 months | Medium. **Crowded with AI books.** | 4.5 |
+| 15 | Video loop packs for VJs | $ | Easy | $0 | 2–6 weeks | Medium | 4.5 |
+| 16 | Printable wall art (digital) | $ | Very easy | $0 | 2–6 weeks | Low. Very saturated. | 4 |
+
+### Tier 4: low priority for money
+| Rank | Idea | Potential | Ease | Startup cash | Why it ranks low |
+|---|---|---|---|---|---|
+| 17 | Children's picture book | $ | Hard | $0–100 | Flooded with AI kids' books and low royalties. Writing and keeping characters consistent page to page is real work. Becomes worth it only if Cobble or Glub get popular. |
+| 18 | Tabletop RPG adventure | $ | Medium-hard | $0 | Small market, and the tabletop community often reacts badly to AI art |
+| 19 | Stock footage | $ | Easy | $0 | Pennies per download |
+| 20 | Small itch.io game | ~$0 | Hard | $0 | Brand and portfolio value only |
+
+### The combination to aim for
+1. **Now:**
+   - **Spotify Canvas / visualizer service:** real money without needing followers, and every job is also TikTok content.
+   - **Prints:** passive and evergreen.
+   - **Wallpaper packs:** cheap impulse buys that bring people into the shop.
+2. **Months 2–4:** start the **YouTube ambient** channel for long-term income, and add **stream backgrounds** and **stickers**.
+3. **When the audience is there:** the **oracle deck**, then **Kickstarter** and **Patreon**.
+
+---
+
 ## The big list
 
 ### A. Digital downloads: no inventory, start right away
