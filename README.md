@@ -2,6 +2,8 @@
 
 Vertical (9:16) fantasy images and videos for TikTok, made with the Runway API.
 
+**Start here: [ROADMAP.md](ROADMAP.md)** covers what's left to finalize, the Season 1 storyline, how it earns, and how to make an episode.
+
 ![Glimmerwick through the seasons](visuals/glimmerwick-seasons.png)
 
 ## What's in this repo
