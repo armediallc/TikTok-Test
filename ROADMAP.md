@@ -102,6 +102,8 @@ Teasers under a minute earn $0 from it. Their job is to grow followers.
 | **B. Qualify** | ~10k followers | Creator Rewards on 60 s+ episodes, brand deals | Apply for Creator Rewards. Pitch AI-art tools, indie games and fantasy brands through TikTok One / Creator Marketplace. |
 | **C. Grow** | Season 2+ | Subscriptions, Patreon, prints | Subscriber-only lore, early episodes, 4K loops, posters of the best frames. Long "ambient world" videos on YouTube. |
 
+**Beyond videos:** prints, wallpapers, stickers, coloring and children's books, an oracle deck, Spotify Canvas loops for musicians and more are planned in **[creative/products-and-income.md](creative/products-and-income.md)**.
+
 **Must-dos for earning:**
 - Turn on TikTok's **AI-generated content label** for every post.
 - **Use music you have the rights to:**

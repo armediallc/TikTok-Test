@@ -7,6 +7,7 @@ Everything you need to plan the videos before spending any credits.
 ## ★ Current direction
 - **Style: [90s dark fantasy game](dream-tour-style.md).** Matte late-90s game graphics, gemstones, fire, water and glowing goo, glowing eyes in the dark. Music only, no talking.
 - **Story: [Season 1, The Six Moon Gems](season-1.md).**
+- **Money beyond videos: [products and other income](products-and-income.md).**
 - **Home base: [Glimmerwick Village](village-and-gameplay.md)** under Starhold Castle: knights, wizards, fairies, goblins, trolls, gem golems, goo creatures and mushroom folk,
   shown in every season and time of day (including sunrise and sunset), with building tours and trips into the Gloamwood.
 - **Look:** vibrant violet, cyan and toxic green against deep night (purple and green perform best), plus sunrise/sunset and tie-dye schemes. Season 1 stays in Glimmerwick only; the other worlds are parked for later seasons.

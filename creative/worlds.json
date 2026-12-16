@@ -1548,7 +1548,9 @@
     "dream-cgi": "retro 1990s CGI 3D render like a vintage fantasy PC game, bump-mapped textures, psychedelic neon violet, cyan, toxic green and lava orange, deep blue-black shadows, surreal trippy glow",
     "painterly": "cinematic fantasy concept art, vibrant saturated colours, high contrast, glowing light against deep shadows, painterly, subtle film grain",
     "live-action": "photorealistic live-action footage, cinema camera, realistic textures, practical lighting, vivid violet and neon green glow, high contrast",
-    "retro-game": "late-90s PS1-era pre-rendered fantasy game graphics, matte, no reflections, chunky low-res dithered textures, faceted glowing gems, jagged gnarled shapes, dark eerie mood, neon violet, toxic green, lava orange, cyan glow, black shadows"
+    "retro-game": "late-90s PS1-era pre-rendered fantasy game graphics, matte, no reflections, chunky low-res dithered textures, faceted glowing gems, jagged gnarled shapes, dark eerie mood, neon violet, toxic green, lava orange, cyan glow, black shadows",
+    "coloring-book": "black and white line art coloring book page, clean bold black outlines, no shading, no colour, no grey, white background, simple clear shapes to colour in",
+    "storybook": "friendly children's picture book illustration with a soft retro 90s game look, gentle warm moonlight, cute rounded characters, glowing gems, cosy and magical, not scary"
   },
   "default_style": "retro-game",
   "times": {

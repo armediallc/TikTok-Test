@@ -10,6 +10,7 @@ Vertical (9:16) fantasy images and videos for TikTok, made with the Runway API.
 | Folder / file | What it is |
 |---|---|
 | [`creative/`](creative/README.md) | **The creative bible.** The Glimmerwick village home base plus 8 original worlds: themes, colours, characters, enemies, movement, audio, video ideas and book/game inspiration |
+| [`creative/products-and-income.md`](creative/products-and-income.md) | **Beyond videos:** prints, wallpapers, stickers, books, decks, services, and what to start first |
 | [`creative/season-1.md`](creative/season-1.md) | **The story:** Season 1, The Six Moon Gems, with Episode 1 shot by shot |
 | [`creative/dream-tour-style.md`](creative/dream-tour-style.md) | The look: 90s dark fantasy game style (matte, gems, glowing eyes) |
 | [`creative/village-and-gameplay.md`](creative/village-and-gameplay.md) | The village: seasons, times of day, characters you meet, building tours |
@@ -82,7 +83,7 @@ The [village guide](creative/village-and-gameplay.md) walks through these step b
 | `--season` / `--time` | spring, summer, autumn, winter / sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon, blood-moon |
 | `--shot` | Camera: glide, face (the main moves), fps, combat, ots, bodycam, drone |
 | `--ref master.png` | Keep the same place or character as a reference image (up to 3) |
-| `--style` | retro-game (default: 90s dark fantasy game), dream-cgi, painterly or live-action |
+| `--style` | retro-game (default: 90s dark fantasy game), coloring-book, storybook, dream-cgi, painterly or live-action |
 | `--no-mockup` | Landscape presets send their mockup as a layout reference; this turns that off |
 | `--dry-run` | Show the final prompt and credit cost without spending anything |
 | `--duration 5` | Video length, 2–10 seconds (12 credits per second) |
