@@ -1,0 +1,501 @@
+{
+  "house_style": "cinematic fantasy concept art, painterly, volumetric light, rich atmosphere, subtle film grain",
+  "worlds": [
+    {
+      "id": "emberfall",
+      "name": "Emberfall",
+      "logline": "A fallen volcanic kingdom where the last embers of a dead god still drift through ruined cathedrals.",
+      "mood": ["melancholy", "epic", "smoldering", "sacred", "ruined grandeur"],
+      "palette": [
+        {"name": "Ash Black", "hex": "#1A1414"},
+        {"name": "Cinder Red", "hex": "#8C2F1B"},
+        {"name": "Molten Orange", "hex": "#E0662B"},
+        {"name": "Ember Gold", "hex": "#F2B544"},
+        {"name": "Bone Ash", "hex": "#D9CFC1"}
+      ],
+      "inspiration": {
+        "books": ["The Broken Earth trilogy — N. K. Jemisin", "The Lord of the Rings — J. R. R. Tolkien (Moria, Mordor)"],
+        "games": ["Elden Ring", "Dark Souls III", "Blasphemous"],
+        "borrow": "Scale and decay: tiny figures against colossal ruined architecture, ash falling as constant atmosphere, gold light cutting through smoke."
+      },
+      "settings": [
+        "Collapsed cathedral with a lava river running down the nave",
+        "Bridge of chained statues spanning a glowing caldera",
+        "Throne room half-buried in cooled black obsidian",
+        "Ash-covered battlefield at golden hour, banners still burning"
+      ],
+      "characters": [
+        {
+          "name": "Sera Ashveil",
+          "role": "The Last Ember-Priestess",
+          "look": "Tall, tattered crimson robes, a cracked white porcelain mask, glowing orange fissures across her hands like cooling lava.",
+          "motion": "Embers lift from her palms; her robe hem crumbles into ash with each step.",
+          "prompt": "a tall priestess in tattered crimson robes and a cracked white porcelain mask, glowing orange fissures across her hands, standing in falling ash"
+        },
+        {
+          "name": "Brannoch",
+          "role": "The Kiln-Born Knight",
+          "look": "Hulking knight whose armour is fused with basalt; a furnace glows through the gaps in his chest plate; a greatsword with a molten edge.",
+          "motion": "Heavy, slow steps that crack the ground; furnace glow pulses with his breathing.",
+          "prompt": "a hulking knight in armour fused with black basalt rock, a furnace glowing through cracks in his chest plate, holding a greatsword with a molten orange edge"
+        }
+      ],
+      "motion": {
+        "camera": ["Slow crane up from ash-covered ground to reveal the ruined cathedral", "Low-angle push-in on a lone figure", "Slow orbit around a burning statue"],
+        "subject": ["Embers drifting upward", "Ash falling like snow", "Cloak snapping in hot wind", "Lava slowly pulsing in floor cracks"]
+      },
+      "audio": {
+        "music": "Slow dark-fantasy choir over low cello drones and distant war drums, a mournful solo female voice, 70 BPM, epic and sorrowful",
+        "sfx": ["Crackling embers with distant rumbling lava", "Heavy armoured footsteps on stone and ash", "A deep bell tolling in a vast ruined hall"],
+        "voice": "Low, weathered narrator; slow and solemn"
+      },
+      "prompts": {
+        "image": [
+          "A colossal ruined gothic cathedral inside a volcano, a river of lava flowing down the nave, a lone hooded figure on the stairs, ash falling, shafts of golden light through broken stained glass",
+          "Portrait of a priestess in tattered crimson robes and a cracked porcelain mask, glowing orange fissures on her hands, embers rising around her, dark background",
+          "A stone bridge lined with chained giant statues over a glowing caldera, smoke and ash, tiny knight crossing, epic scale"
+        ],
+        "video": [
+          "Slow crane shot rising from ash-covered stone steps to reveal a colossal ruined cathedral with a lava river, embers drifting upward, ash falling gently",
+          "Slow push-in on a masked priestess as glowing embers lift from her open palms and her robes ripple in hot wind",
+          "A basalt-armoured knight takes heavy steps toward camera, the ground cracking with glowing lava under each footstep, ash swirling"
+        ]
+      },
+      "scene": {"sky": ["#0f0a0a", "#3a1510", "#8C2F1B", "#E0662B"], "layers": "spires", "layerColors": ["#5a2216", "#3a1612", "#24100e", "#120b0b"], "particles": "embers", "particleColor": "#F2B544", "celestial": "sun", "celestialColor": "#F2B544"}
+    },
+    {
+      "id": "moonmoss",
+      "name": "Moonmoss Hollow",
+      "logline": "A bioluminescent fae forest that only wakes when the moon is full.",
+      "mood": ["whimsical", "mysterious", "gentle", "glowing", "secret"],
+      "palette": [
+        {"name": "Midnight Teal", "hex": "#0B2A33"},
+        {"name": "Deep Moss", "hex": "#1F4D3A"},
+        {"name": "Glow Cyan", "hex": "#5FF2D8"},
+        {"name": "Spore Violet", "hex": "#9B6BFF"},
+        {"name": "Moonpetal", "hex": "#E8F3FF"}
+      ],
+      "inspiration": {
+        "books": ["Uprooted — Naomi Novik", "Stardust — Neil Gaiman", "A Midsummer Night's Dream — William Shakespeare"],
+        "games": ["Ori and the Blind Forest", "Hollow Knight", "The Legend of Zelda: Breath of the Wild (the Lost Woods)"],
+        "borrow": "Glowing flora as the only light source, tiny creatures in huge environments, soft rim light, hand-painted softness."
+      },
+      "settings": [
+        "Ring of giant glowing mushrooms in a misty clearing",
+        "Ancient hollow tree with a round glowing door",
+        "River of fireflies flowing beneath enormous roots",
+        "Moonlit pond reflecting floating violet spores"
+      ],
+      "characters": [
+        {
+          "name": "Wren Thistlewick",
+          "role": "Moth-Winged Courier",
+          "look": "Small fae with translucent moth wings, freckles that glow cyan, a leather satchel stuffed with glowing letters.",
+          "motion": "Flutters in short darting hops; letters leave glowing trails.",
+          "prompt": "a small fae courier with translucent moth wings, softly glowing cyan freckles, carrying a leather satchel of glowing letters"
+        },
+        {
+          "name": "The Old Lantern Stag",
+          "role": "Guardian of the Hollow",
+          "look": "Ancient white stag whose antlers are woven branches holding glowing mushrooms and tiny sleeping spirits.",
+          "motion": "Moves almost imperceptibly; each breath makes the antler-lights pulse.",
+          "prompt": "an ancient white stag with enormous antlers made of woven branches covered in glowing cyan mushrooms, in a dark misty forest"
+        }
+      ],
+      "motion": {
+        "camera": ["Slow forward glide through the forest at ground level", "Rack focus from a glowing mushroom to a figure behind", "Gentle parallax drift past tree trunks"],
+        "subject": ["Fireflies swirling in slow spirals", "Spores floating upward", "Mushrooms pulsing with light", "Wings fluttering in slow motion"]
+      },
+      "audio": {
+        "music": "Delicate celesta and harp lullaby with soft music-box chimes and airy female humming, 80 BPM, magical and mysterious",
+        "sfx": ["Night forest ambience with crickets and soft wind chimes", "Tiny magical sparkle twinkles", "Soft fluttering wings"],
+        "voice": "Whispery, playful storyteller"
+      },
+      "prompts": {
+        "image": [
+          "A ring of giant bioluminescent mushrooms glowing cyan and violet in a misty forest clearing under a full moon, fireflies everywhere",
+          "A tiny fae courier with translucent moth wings and glowing freckles sitting on a mushroom cap reading a glowing letter",
+          "An ancient white stag with antlers of woven branches covered in glowing mushrooms standing in a dark forest pond"
+        ],
+        "video": [
+          "Slow glide at ground level through a bioluminescent forest, mushrooms pulsing with cyan light, fireflies swirling past the camera",
+          "A tiny moth-winged fae lifts off a mushroom cap, wings fluttering in slow motion, leaving a trail of glowing sparks",
+          "An ancient stag slowly raises its head, the glowing mushrooms on its antlers brightening one by one, spores drifting upward"
+        ]
+      },
+      "scene": {"sky": ["#03090c", "#0B2A33", "#123c3f"], "layers": "trees", "layerColors": ["#164341", "#11352f", "#0c2622", "#061512"], "particles": "fireflies", "particleColor": "#5FF2D8", "celestial": "moon", "celestialColor": "#E8F3FF", "accentColor": "#9B6BFF"}
+    },
+    {
+      "id": "drowned-archive",
+      "name": "The Drowned Archive",
+      "logline": "An endless marble library half-swallowed by a quiet tide, where statues remember forgotten spells.",
+      "mood": ["serene", "eerie", "scholarly", "liminal", "dreamlike"],
+      "palette": [
+        {"name": "Tide Slate", "hex": "#22303C"},
+        {"name": "Sea Glass", "hex": "#6FA3A6"},
+        {"name": "Marble", "hex": "#E9E4DA"},
+        {"name": "Verdigris", "hex": "#3F7F6E"},
+        {"name": "Gilt", "hex": "#C9A55A"}
+      ],
+      "inspiration": {
+        "books": ["Piranesi — Susanna Clarke", "A Wizard of Earthsea — Ursula K. Le Guin", "The Name of the Wind — Patrick Rothfuss (the Archives)"],
+        "games": ["Myst", "Monument Valley", "The Witness"],
+        "borrow": "Liminal symmetry, mirror-still water, statues for scale, silence as atmosphere, soft overcast light."
+      },
+      "settings": [
+        "Flooded reading hall whose columns vanish into fog",
+        "Spiral staircase of books descending into clear water",
+        "Gallery of giant statues standing knee-deep in tide pools",
+        "Lighthouse built from stacked, weathered tomes"
+      ],
+      "characters": [
+        {
+          "name": "Ilse Mariner",
+          "role": "Tide-Archivist",
+          "look": "Young scholar with salt-white braids, round sea-glass spectacles, a long coat stitched together from old book pages.",
+          "motion": "Wades calmly; pages on her coat flutter and rearrange themselves.",
+          "prompt": "a young scholar with salt-white braids and round sea-glass spectacles, wearing a long coat stitched from old book pages, wading through clear water"
+        },
+        {
+          "name": "The Speaking Statue",
+          "role": "Keeper of Forgotten Spells",
+          "look": "Weathered marble colossus streaked with green verdigris tears; its eyes glow gold when it speaks.",
+          "motion": "Almost still; dust and water trickle from it as it slowly turns its head.",
+          "prompt": "a colossal weathered marble statue with green verdigris streaks like tears and softly glowing golden eyes, standing knee-deep in still water"
+        }
+      ],
+      "motion": {
+        "camera": ["Locked-off symmetrical wide shot", "Very slow dolly down a flooded corridor", "Tilt down from a statue's face to its reflection"],
+        "subject": ["Gentle ripples spreading across still water", "Pages drifting down like snow", "Dust motes in soft light beams", "Statue eyes slowly igniting"]
+      },
+      "audio": {
+        "music": "Minimal ambient piano with soft reverb, distant choir pads and gentle water textures, 60 BPM, calm and haunting",
+        "sfx": ["Water dripping in a vast echoing hall", "Pages turning and fluttering", "Slow soft footsteps wading through shallow water"],
+        "voice": "Calm, intimate, slightly echoing narrator"
+      },
+      "prompts": {
+        "image": [
+          "An endless flooded marble library hall, tall columns disappearing into fog, still water reflecting bookshelves, soft overcast light, perfect symmetry",
+          "A young scholar with white braids and sea-glass spectacles in a coat made of book pages, standing in shallow water among floating books",
+          "A colossal marble statue with green verdigris tears and glowing gold eyes, knee-deep in a flooded gallery, tiny figure in the foreground"
+        ],
+        "video": [
+          "Very slow dolly down a flooded marble library corridor, ripples spreading across the still water, loose pages drifting down through soft light",
+          "A colossal marble statue slowly turns its head, water trickling from its shoulders, its eyes glowing gold",
+          "A scholar wades forward through shallow water, the book pages on her long coat fluttering and rearranging themselves"
+        ]
+      },
+      "scene": {"sky": ["#9fb7b6", "#6FA3A6", "#3d5a63", "#22303C"], "layers": "columns", "layerColors": ["#8aa5a5", "#5f8186", "#3f5b66", "#22303C"], "particles": "motes", "particleColor": "#E9E4DA", "celestial": "none", "accentColor": "#C9A55A", "water": true}
+    },
+    {
+      "id": "skyward-isles",
+      "name": "The Skyward Isles",
+      "logline": "Floating islands drift above an endless sea of clouds, linked by wind-bridges and gentle sky-whales.",
+      "mood": ["adventurous", "airy", "hopeful", "vast", "sunlit"],
+      "palette": [
+        {"name": "Sky Cerulean", "hex": "#4FA3E0"},
+        {"name": "Cloud White", "hex": "#F5F7FA"},
+        {"name": "Meadow Green", "hex": "#6CBF5A"},
+        {"name": "Sunlit Sand", "hex": "#F2D48F"},
+        {"name": "Kite Red", "hex": "#E0503C"}
+      ],
+      "inspiration": {
+        "books": ["The Stormlight Archive — Brandon Sanderson", "Gulliver's Travels — Jonathan Swift (the flying island)", "The Hobbit — J. R. R. Tolkien (the sense of setting out)"],
+        "games": ["The Legend of Zelda: Tears of the Kingdom", "Final Fantasy series (airships)", "Sky: Children of the Light"],
+        "borrow": "Wind as a character, huge open skies, waterfalls pouring off islands into clouds, gliding first-person views."
+      },
+      "settings": [
+        "Grassy island with a waterfall spilling into the clouds",
+        "Rope-and-sail wind-bridge between two islands",
+        "Village built on the back of a mossy sky-whale",
+        "Kite festival above the cloud sea at sunrise"
+      ],
+      "characters": [
+        {
+          "name": "Pip Galewright",
+          "role": "Kite Engineer",
+          "look": "Freckled teen with brass goggles, a long patched red scarf and folding mechanical kite-wings on their back.",
+          "motion": "Runs, leaps off edges and glides; scarf always streaming in the wind.",
+          "prompt": "a freckled teenage inventor with brass goggles, a long patched red scarf and folding mechanical kite wings on their back"
+        },
+        {
+          "name": "Old Aumbra",
+          "role": "The Sky-Whale",
+          "look": "Enormous gentle whale covered in moss and wildflowers, with a tiny village and windmills on its back.",
+          "motion": "Slow, graceful swimming through clouds; fins leave cloud wakes.",
+          "prompt": "an enormous gentle whale floating through the sky, its back covered in moss, wildflowers and a tiny village with windmills"
+        }
+      ],
+      "motion": {
+        "camera": ["FPV fly-through between islands", "Slow wide pan revealing the cloud sea", "Follow shot behind a glider"],
+        "subject": ["Scarves and grass rippling in wind", "Waterfalls falling into clouds", "Clouds rolling past", "Kites and birds circling"]
+      },
+      "audio": {
+        "music": "Uplifting orchestral adventure theme with flute melody, plucked strings and light percussion, 110 BPM, hopeful and soaring",
+        "sfx": ["Strong high-altitude wind gusts", "Flapping fabric and kite sails", "Deep distant whale song"],
+        "voice": "Bright, energetic young narrator"
+      },
+      "prompts": {
+        "image": [
+          "Floating grassy islands above an endless sea of clouds, waterfalls pouring off their edges, bright blue sky, sunlit, epic scale",
+          "A teenage inventor with brass goggles and a red scarf gliding on mechanical kite wings between floating islands",
+          "An enormous mossy whale swimming through clouds with a tiny village and windmills on its back, golden morning light"
+        ],
+        "video": [
+          "Fast FPV flight weaving between floating islands, waterfalls falling into the clouds below, birds scattering",
+          "A young inventor leaps off a cliff edge and opens mechanical kite wings, red scarf streaming, gliding over the cloud sea",
+          "A colossal mossy sky-whale glides slowly past the camera, clouds trailing from its fins, windmills turning on its back"
+        ]
+      },
+      "scene": {"sky": ["#2a78bd", "#4FA3E0", "#a9d6f2", "#F5F7FA"], "layers": "islands", "layerColors": ["#9cc3a0", "#6CBF5A", "#4c9a43", "#3a7a35"], "particles": "birds", "particleColor": "#2b4560", "celestial": "sun", "celestialColor": "#FFF6D6", "accentColor": "#E0503C"}
+    },
+    {
+      "id": "saltglass-dunes",
+      "name": "Saltglass Dunes",
+      "logline": "A desert of glass sand where pilgrims follow star-maps etched into the dunes each night.",
+      "mood": ["meditative", "lonely", "sacred", "shimmering", "vast"],
+      "palette": [
+        {"name": "Dusk Indigo", "hex": "#2B2350"},
+        {"name": "Shadow Plum", "hex": "#5B3A5E"},
+        {"name": "Rose Dune", "hex": "#D98C7A"},
+        {"name": "Glass Gold", "hex": "#F0C27B"},
+        {"name": "Pale Salt", "hex": "#F6EEE3"}
+      ],
+      "inspiration": {
+        "books": ["Dune — Frank Herbert", "The Alchemist — Paulo Coelho", "One Thousand and One Nights"],
+        "games": ["Journey", "Sable", "Prince of Persia: The Sands of Time"],
+        "borrow": "A lone traveller's silhouette, flowing cloth, wind-carved ripples, huge sunset gradients, glyphs glowing in sand."
+      },
+      "settings": [
+        "Endless dunes of glittering glass sand at sunset",
+        "Half-buried colossal statue head with glowing glyphs",
+        "Night desert where constellations reflect in the sand",
+        "Caravan of wind-sails crossing a salt flat"
+      ],
+      "characters": [
+        {
+          "name": "Kael Vey",
+          "role": "Star-Reader Pilgrim",
+          "look": "Wrapped in layered sand-coloured cloth with a long trailing veil, carrying a brass astrolabe; glyphs glow gold on their hands.",
+          "motion": "Walks steadily into the wind; cloth streams behind like a banner.",
+          "prompt": "a lone pilgrim wrapped in layered sand-coloured cloth with a long trailing veil, holding a brass astrolabe, glowing golden glyphs on their hands"
+        },
+        {
+          "name": "The Glass Serpent",
+          "role": "Dune Leviathan",
+          "look": "Colossal translucent serpent of fused sand-glass that splits sunlight into rainbows.",
+          "motion": "Arcs out of the dunes like a whale breaching, then slides back under.",
+          "prompt": "a colossal translucent serpent made of glass breaching from desert dunes, refracting sunlight into rainbows"
+        }
+      ],
+      "motion": {
+        "camera": ["Extreme wide shot with a tiny figure walking", "Slow lateral tracking along a dune ridge", "Time-lapse of the sky shifting from sunset to stars"],
+        "subject": ["Sand blowing off dune crests", "Cloth streaming in the wind", "Glyphs igniting one by one", "Heat shimmer on the horizon"]
+      },
+      "audio": {
+        "music": "Meditative desert ambience with oud, low duduk melody, frame drum and airy pads, 75 BPM, spiritual and vast",
+        "sfx": ["Desert wind hissing across sand", "Fine glass sand trickling", "Low resonant hum of glowing glyphs"],
+        "voice": "Warm, slow, reverent narrator"
+      },
+      "prompts": {
+        "image": [
+          "Endless dunes of glittering glass sand at sunset, a lone cloaked pilgrim on the ridge, long shadows, rose and gold sky",
+          "A colossal half-buried stone statue head in the desert with glowing golden glyphs, tiny traveller beside it, dusk",
+          "A translucent glass serpent breaching from the dunes, refracting sunlight into rainbows, sand spraying"
+        ],
+        "video": [
+          "Extreme wide shot of a lone cloaked pilgrim walking along a dune ridge at sunset, cloth streaming in the wind, sand blowing off the crest",
+          "Golden glyphs ignite one by one across a half-buried colossal statue as the sun sets, slow push-in",
+          "A giant glass serpent arcs out of the dunes and dives back in, scattering rainbow light and sand"
+        ]
+      },
+      "scene": {"sky": ["#2B2350", "#5B3A5E", "#D98C7A", "#F0C27B"], "layers": "dunes", "layerColors": ["#b9757a", "#8f5468", "#5B3A5E", "#2e2142"], "particles": "stars", "particleColor": "#F6EEE3", "celestial": "sun", "celestialColor": "#F6D79A"}
+    },
+    {
+      "id": "frostwake",
+      "name": "Frostwake Reach",
+      "logline": "A frozen northern sea where rune-carved glaciers sing beneath the aurora.",
+      "mood": ["stoic", "ancient", "cold", "awe-struck", "mythic"],
+      "palette": [
+        {"name": "Polar Night", "hex": "#0E1A2B"},
+        {"name": "Iron Grey", "hex": "#5A6470"},
+        {"name": "Glacier Blue", "hex": "#8CC8E8"},
+        {"name": "Aurora Green", "hex": "#5BE3A1"},
+        {"name": "Rune Ice", "hex": "#E6F4FA"}
+      ],
+      "inspiration": {
+        "books": ["Norse Mythology — Neil Gaiman", "The Bear and the Nightingale — Katherine Arden", "Northern Lights — Philip Pullman"],
+        "games": ["God of War (2018)", "The Elder Scrolls V: Skyrim", "Valheim"],
+        "borrow": "Runes, myth and weather; huge silent landscapes, glowing carvings in ice, breath visible in cold air."
+      },
+      "settings": [
+        "Glacier wall carved with enormous glowing runes",
+        "Frozen sea with a longship locked in ice under the aurora",
+        "Ice cave lit blue from within",
+        "Stone circle on a snowy cliff above the ocean"
+      ],
+      "characters": [
+        {
+          "name": "Ylva Runeborn",
+          "role": "Ice-Singer",
+          "look": "Braided silver hair, heavy white fur mantle, pale blue rune tattoos that glow when she sings.",
+          "motion": "Sings with breath visible; runes in the ice light up in response.",
+          "prompt": "a northern warrior-singer with long braided silver hair, a heavy white fur mantle and glowing pale blue rune tattoos on her face and arms"
+        },
+        {
+          "name": "Hrimvald",
+          "role": "The Glacier Giant",
+          "look": "Mountain-sized giant of blue ice and black stone, snow on his shoulders, runes running down his arms.",
+          "motion": "Rises slowly from the glacier, ice cracking and falling away.",
+          "prompt": "a mountain-sized giant made of blue glacier ice and black stone, snow on his shoulders, glowing runes running down his arms"
+        }
+      ],
+      "motion": {
+        "camera": ["Slow drone pull-back revealing the glacier's scale", "Low push-in across snow", "Static wide while the aurora moves"],
+        "subject": ["Snow blowing sideways", "Aurora rippling across the sky", "Ice cracking and breaking away", "Runes pulsing with light"]
+      },
+      "audio": {
+        "music": "Nordic folk score with deep throat singing, tagelharpa drones, frame drums and a lone female vocal, 65 BPM, ancient and powerful",
+        "sfx": ["Howling arctic wind", "Deep groaning and cracking glacier ice", "Crunching footsteps in fresh snow"],
+        "voice": "Deep, resonant, saga-telling narrator"
+      },
+      "prompts": {
+        "image": [
+          "A towering glacier wall carved with enormous glowing blue runes, a frozen sea below, green aurora overhead, tiny figure for scale",
+          "A silver-haired northern singer in a white fur mantle with glowing blue rune tattoos, breath visible in the cold, aurora behind her",
+          "A mountain-sized ice giant rising out of a glacier, snow and ice falling from his shoulders, under a night sky with aurora"
+        ],
+        "video": [
+          "Static wide shot of a frozen sea at night, the green aurora rippling across the sky, snow drifting sideways",
+          "A silver-haired singer sings into the cold air, breath visible, and the giant runes carved in the glacier behind her light up one by one",
+          "A colossal ice giant slowly rises from the glacier, huge slabs of ice cracking and falling away, snow swirling"
+        ]
+      },
+      "scene": {"sky": ["#050b16", "#0E1A2B", "#1c3350"], "layers": "ice", "layerColors": ["#46617a", "#5f86a3", "#8CC8E8", "#cfe6f2"], "particles": "snow", "particleColor": "#E6F4FA", "celestial": "moon", "celestialColor": "#E6F4FA", "aurora": ["#5BE3A1", "#7b8cff"], "panel": "#0E1A2B"}
+    },
+    {
+      "id": "lantern-market",
+      "name": "The Midnight Lantern Market",
+      "logline": "A travelling night bazaar that appears for one hour, selling bottled dreams and paper spells.",
+      "mood": ["cosy", "magical", "festive", "mysterious", "warm"],
+      "palette": [
+        {"name": "Velvet Night", "hex": "#1B1033"},
+        {"name": "Plum Silk", "hex": "#5A2A6E"},
+        {"name": "Jade Charm", "hex": "#2FA37C"},
+        {"name": "Lantern Amber", "hex": "#FFB347"},
+        {"name": "Paper Cream", "hex": "#FFF1D6"}
+      ],
+      "inspiration": {
+        "books": ["The Night Circus — Erin Morgenstern", "Neverwhere — Neil Gaiman (the Floating Market)", "Howl's Moving Castle — Diana Wynne Jones"],
+        "games": ["Spiritfarer", "Ni no Kuni", "Genshin Impact (festival events)"],
+        "borrow": "Warm pools of lantern light in deep night, cluttered magical stalls, curiosity and small wonders, paper craft."
+      },
+      "settings": [
+        "Winding alley of stalls under hundreds of floating lanterns",
+        "Dream-bottle stall with glowing jars of swirling scenes",
+        "Rooftop tea house overlooking the market",
+        "Paper-spell workshop with origami creatures coming alive"
+      ],
+      "characters": [
+        {
+          "name": "Madame Oriel",
+          "role": "Dream-Bottler",
+          "look": "Elegant merchant in a plum velvet coat hung with dozens of tiny glowing bottles, half-moon spectacles, a mischievous smile.",
+          "motion": "Uncorks bottles that release swirling miniature scenes of light.",
+          "prompt": "an elegant merchant woman in a plum velvet coat hung with dozens of tiny glowing bottles, half-moon spectacles, mischievous smile, lantern light"
+        },
+        {
+          "name": "Tock",
+          "role": "The Paper Fox",
+          "look": "Cream origami fox with jade-ink markings that can fold itself into new shapes.",
+          "motion": "Trots, then folds and unfolds into a bird, a lantern, back into a fox.",
+          "prompt": "a small origami fox made of cream paper with jade ink markings, glowing softly, on a wooden market counter"
+        }
+      ],
+      "motion": {
+        "camera": ["Slow walk-through POV down the market alley", "Tilt up from a stall to the lantern-filled sky", "Close-up macro on hands and objects"],
+        "subject": ["Lanterns rising and bobbing", "Steam curling from tea", "Paper folding and unfolding", "Light swirling inside bottles"]
+      },
+      "audio": {
+        "music": "Whimsical waltz with accordion, pizzicato strings, glockenspiel and soft clarinet, 90 BPM, cosy and enchanting",
+        "sfx": ["Murmuring night-market crowd and distant laughter", "Clinking glass bottles and a cork popping", "Crisp paper folding"],
+        "voice": "Charming, theatrical shopkeeper voice"
+      },
+      "prompts": {
+        "image": [
+          "A winding night-market alley filled with magical stalls under hundreds of floating amber paper lanterns, cosy and mysterious, deep purple night",
+          "An elegant merchant in a plum velvet coat covered in tiny glowing bottles, each holding a swirling miniature dream",
+          "A small glowing origami fox sitting on a cluttered wooden counter between potion bottles and paper charms"
+        ],
+        "video": [
+          "Slow walking POV through a magical night market, floating lanterns bobbing overhead, steam rising from stalls, warm light",
+          "A merchant uncorks a tiny glowing bottle and a swirling miniature galaxy of light spills out into the air",
+          "A paper origami fox folds itself into a paper bird, flutters upward, then unfolds back into a fox"
+        ]
+      },
+      "scene": {"sky": ["#0d0820", "#1B1033", "#3a1c52", "#5A2A6E"], "layers": "rooftops", "layerColors": ["#3b1f4f", "#2a163d", "#1c0f2b", "#110a1c"], "particles": "lanterns", "particleColor": "#FFB347", "celestial": "moon", "celestialColor": "#FFF1D6", "accentColor": "#FFB347"}
+    },
+    {
+      "id": "inkbrush",
+      "name": "Inkbrush Spirit Realm",
+      "logline": "A world painted in living ink, where spirits step out of old scrolls.",
+      "mood": ["serene", "poetic", "minimal", "flowing", "mystical"],
+      "palette": [
+        {"name": "Rice Paper", "hex": "#F3EBDD"},
+        {"name": "Mist Grey", "hex": "#A7A9A6"},
+        {"name": "Sumi Black", "hex": "#1C1C1C"},
+        {"name": "Vermilion", "hex": "#D2422E"},
+        {"name": "Plum Blossom", "hex": "#E6A1B3"}
+      ],
+      "inspiration": {
+        "books": ["Journey to the West — Wu Cheng'en", "Tales of Moonlight and Rain — Ueda Akinari", "The Grace of Kings — Ken Liu"],
+        "games": ["Ōkami", "Ghost of Tsushima", "Gris"],
+        "borrow": "Ink-wash brushwork, generous empty space, one strong accent colour, motion that looks like a brush stroke."
+      },
+      "settings": [
+        "Misty ink-wash mountains with a vermilion sun",
+        "Scroll unrolling in a temple, its painting spilling into reality",
+        "Plum-blossom bridge over a river of flowing ink",
+        "Bamboo forest drawn in quick black strokes"
+      ],
+      "characters": [
+        {
+          "name": "Hana Kuroiro",
+          "role": "Ink Wanderer",
+          "look": "Wandering painter in a flowing black-and-white robe, a straw hat with a vermilion ribbon and a giant calligraphy brush on her back.",
+          "motion": "Each brush stroke she paints in the air becomes real.",
+          "prompt": "a wandering painter in a flowing black and white robe and straw hat with a vermilion ribbon, a giant calligraphy brush on her back, ink-wash style"
+        },
+        {
+          "name": "Kitsune of Nine Brushes",
+          "role": "Fox Spirit",
+          "look": "White fox spirit with nine tails that end in dripping ink brushes, vermilion markings around the eyes.",
+          "motion": "Its tails leave ink trails that bloom into blossoms.",
+          "prompt": "a white fox spirit with nine tails ending in dripping ink brushes, vermilion markings around its eyes, sumi-e ink painting style"
+        }
+      ],
+      "motion": {
+        "camera": ["Slow horizontal scroll, like unrolling a painting", "Static frame where ink bleeds and spreads", "Gentle push-in through layered mist"],
+        "subject": ["Ink blooming in water", "Blossom petals drifting", "Brush strokes drawing themselves", "Mist flowing between peaks"]
+      },
+      "audio": {
+        "music": "Sparse ink-wash ambience with shakuhachi flute, koto plucks and soft taiko, 70 BPM, tranquil and mystical",
+        "sfx": ["A brush stroking across paper", "Gentle mountain stream", "Wind through bamboo"],
+        "voice": "Soft, poetic, unhurried narrator"
+      },
+      "prompts": {
+        "image": [
+          "Misty mountains painted in black ink wash on cream rice paper, a large vermilion sun, a tiny figure on a bridge, lots of empty space",
+          "A wandering painter in a black and white robe and straw hat with a vermilion ribbon, giant calligraphy brush, sumi-e ink style",
+          "A white nine-tailed fox spirit whose tails end in ink brushes, plum blossoms drifting, ink-wash painting on rice paper"
+        ],
+        "video": [
+          "Slow horizontal pan across an ink-wash landscape as if unrolling a scroll, mist drifting between mountain peaks, petals floating",
+          "A painter sweeps a giant brush through the air and the black ink stroke becomes a real flowing river",
+          "A nine-tailed fox spirit leaps across the frame, its tails leaving ink trails that bloom into plum blossoms"
+        ]
+      },
+      "scene": {"sky": ["#f6efe3", "#F3EBDD", "#e9dfcd"], "layers": "inkmountains", "layerColors": ["#c9c6bf", "#A7A9A6", "#5e5e5b", "#1C1C1C"], "particles": "petals", "particleColor": "#E6A1B3", "celestial": "sun", "celestialColor": "#D2422E", "paper": true}
+    }
+  ]
+}

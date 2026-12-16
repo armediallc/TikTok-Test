@@ -1,29 +1,71 @@
-# Runway starter (Python)
+# TikTok-Test: fantasy worlds with Runway
 
-A small command-line app that generates images and videos with the Runway API.
+Vertical (9:16) fantasy images and videos for TikTok, made with the Runway API.
 
-## Setup
+![The eight worlds](visuals/overview.png)
 
-1. In the Runway Developer Portal, add credits to your project and create an API key.
-2. Install and configure:
+## What's in this repo
+| Folder / file | What it is |
+|---|---|
+| [`creative/`](creative/README.md) | **The creative bible.** 8 original worlds with themes, colours, characters, movement, audio, video ideas and book/game inspiration |
+| [`visuals/`](visuals/) | Moodboard stills, one per world, in TikTok size (1080×1920) |
+| `generate.py` | The program that sends prompts to Runway and saves the results in `outputs/` |
+| `tools/` | Rebuilds the moodboards and world pages from `creative/worlds.json` (you don't need this to make videos) |
 
-   ```bash
-   python3 -m venv .venv && source .venv/bin/activate
-   pip install -r requirements.txt
-   cp .env.example .env   # then paste your key into .env
-   ```
+---
 
-## Use
+## Setup on Windows (one time, about 10 minutes)
 
-```bash
-python generate.py image "a neon-lit AR gallery at night"            # Gen-4 Image, ~8 credits
-python generate.py video "slow dolly shot through an AR gallery"     # Gen-4.5, 5 s = 60 credits
-python generate.py video "camera orbits the sculpture" --image photo.jpg --ratio 960:960
+### 1. Install Python
+1. Go to **python.org/downloads** and click **Download Python 3**.
+2. Run the installer. **Tick "Add python.exe to PATH"** at the bottom of the first screen, then click **Install Now**.
+
+### 2. Download this project
+1. On this repo's GitHub page, click the green **Code** button → **Download ZIP**.
+2. Open your Downloads folder, right-click the ZIP → **Extract All…** → choose somewhere easy, like `Documents`.
+
+### 3. Open a terminal in the project folder
+1. Open the extracted folder (the one containing `generate.py`).
+2. Click the address bar at the top of File Explorer, type `powershell` and press **Enter**. A blue/black window opens already in the right folder.
+
+### 4. Install the project's packages
+Copy and paste these lines into the PowerShell window, one at a time, pressing Enter after each:
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 ```
+> If PowerShell says *"running scripts is disabled"*, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, answer **Y**, and try the second line again.
 
-Results are saved in `outputs/`. Output links from Runway expire, so the script downloads them right away.
+### 5. Add your Runway key
+1. In the Runway Developer Portal (dev.runway.com): **add credits** to your project, then go to **API Keys** and create a key. Copy it.
+2. Back in PowerShell, run `copy .env.example .env` then `notepad .env`.
+3. Paste your key after `RUNWAYML_API_SECRET=` (no spaces), save and close Notepad.
 
-## Next steps
+Keep `.env` private and never upload it; it's already excluded from GitHub.
 
-Swap the `model=` value to try other models your project has (Veo 3.1 Fast, Kling 4.0 Flash, Seedance, …),
-or add other endpoints from the same SDK: `client.video_to_video`, `client.text_to_speech`, `client.text_to_music`, etc.
+---
+
+## Making images and videos
+Each time you open a new PowerShell window, first run `.venv\Scripts\Activate.ps1`.
+
+```powershell
+python generate.py list                                  # see every preset prompt
+python generate.py image --preset emberfall:image:1      # a still (~8 credits)
+python generate.py video --preset emberfall:video:1      # a 5-second vertical clip (60 credits)
+python generate.py image "a glowing fox spirit in a snowy forest"   # your own prompt
+python generate.py video "slow push-in as her eyes begin to glow" --image outputs\emberfall-image-1-....png
+```
+Results appear in the `outputs` folder.
+
+**Cheapest workflow:** make a still first (cheap), and when you like it, animate that still with `--image` (more expensive).
+Stills keep the look consistent and stop you spending video credits on scenes you don't like.
+
+### Options
+| Option | Meaning |
+|---|---|
+| `--preset world:kind:n` | Use a ready-made prompt from the creative bible |
+| `--duration 5` | Video length, 2–10 seconds (12 credits per second) |
+| `--image file.png` | Start the video from your own image |
+| `--ratio 1080:1920` | Change shape (vertical is the default) |
+| `--no-style` | Don't add the shared "house style" words to the prompt |
