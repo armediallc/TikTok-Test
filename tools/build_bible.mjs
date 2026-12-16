@@ -1,8 +1,9 @@
 // Renders creative/worlds.json into moodboard stills (visuals/) and markdown pages (creative/worlds/).
 // Run from the repo root:  node tools/build_bible.mjs   (needs Node 18+ and `npm i playwright`)
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { createRequire } from 'node:module';
-import { resolve } from 'node:path';
+import { resolve, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
@@ -42,7 +43,32 @@ ${c.look}
 - **Signature motion:** ${c.motion}
 - **Prompt description:** \`${c.prompt}\``).join('\n\n')}
 
-## Movement
+${w.anchor ? `## Location anchor (keeps the place consistent)
+Every Glimmerwick prompt reuses this exact description. Presets insert it wherever \`{anchor}\` appears:
+> ${w.anchor}
+
+` : ''}${w.landmarks ? `## Landmarks
+${w.landmarks.map((l) => `- **${l.name}:** ${l.about}`).join('\n')}
+
+![Map](../../visuals/glimmerwick-map.png)
+
+` : ''}${w.interiors ? `## Interiors (building tours)
+| Building | What's inside | Prompt |
+|---|---|---|
+${w.interiors.map((r) => `| ${r.name} | ${r.inside} | \`${r.prompt}\` |`).join('\n')}
+
+` : ''}${w.gloamwood ? `## Beyond the Wardgate: the Gloamwood
+${w.gloamwood.about}
+
+**Zones:** ${w.gloamwood.zones.join(' → ')}
+
+` : ''}${w.creatures ? `## Bestiary
+${w.creatures.map((c) => `### ${c.name} (${c.type})
+${c.look}
+- **Behaviour:** ${c.behaviour}
+- **Prompt description:** \`${c.prompt}\``).join('\n\n')}
+
+` : ''}## Movement
 **Camera:**
 ${list(w.motion.camera)}
 
@@ -83,6 +109,14 @@ ${worlds.map((w) => `**${w.name}:** ${w.palette.map((p) => `${p.name} \`${p.hex}
 `);
 
 // ---------- images ----------
+const beasts = worlds.flatMap((w) => (w.creatures || []).map((c) => `| ${c.name} | ${c.type} | [${w.name}](worlds/${w.id}.md) | ${c.look} |`));
+if (beasts.length) writeFileSync('creative/characters.md', readFileSync('creative/characters.md', 'utf8') + `
+## Bestiary (enemies)
+| Name | Type | World | Look |
+|---|---|---|---|
+${beasts.join('\n')}
+`);
+
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 await page.goto(pathToFileURL(resolve('tools/render_cards.html')).href);
@@ -107,10 +141,55 @@ if (data.channel_palette) {
   console.log('visuals/channel-look.png');
 }
 
+// Glimmerwick: the same village across seasons and times of day
+const tmp = mkdtempSync(join(tmpdir(), 'glimmer-'));
+const shoot = async (season, time) => {
+  await page.evaluate(([se, ti]) => window.renderScene(se, ti), [season, time]);
+  const f = join(tmp, `${season}-${time}.png`);
+  await page.screenshot({ path: f, clip: { x: 0, y: 0, width: 1080, height: 1400 } });
+  return f;
+};
+const grid = async (cells, cols, title, out) => {
+  const html = `<body style="margin:0;background:#0b0418;color:#fff;font-family:Georgia,serif;padding:30px">
+    <h1 style="font-size:44px;margin:0 0 6px">${title}</h1><p style="font:22px Helvetica,Arial;opacity:.75;margin:0 0 24px">Same village, same layout: only the season and light change. Use one as a reference image (--ref) to keep every variation consistent.</p>
+    <div style="display:grid;grid-template-columns:repeat(${cols},1fr);gap:18px">${cells.map((c) => `<figure style="margin:0"><img src="${pathToFileURL(c.file).href}" style="width:100%;border-radius:14px;display:block"><figcaption style="font:600 24px Helvetica,Arial;margin-top:8px">${c.label}</figcaption></figure>`).join('')}</div></body>`;
+  const f = join(tmp, 'grid.html'); writeFileSync(f, html);
+  await page.setViewportSize({ width: cols * 440, height: 1000 }); await page.goto(pathToFileURL(f).href);
+  await page.screenshot({ path: out, fullPage: true });
+  await page.setViewportSize({ width: 1080, height: 1920 }); await page.goto(pathToFileURL(resolve('tools/render_cards.html')).href);
+};
+const seasonsCells = [];
+for (const season of ['spring', 'summer', 'autumn', 'winter']) for (const time of ['day', 'night']) seasonsCells.push({ file: await shoot(season, time), label: `${season[0].toUpperCase() + season.slice(1)} · ${time}` });
+const timesCells = [];
+for (const time of ['dawn', 'day', 'golden-hour', 'dusk', 'night', 'full-moon']) timesCells.push({ file: await shoot('summer', time), label: time.replace('-', ' ') });
+await grid(seasonsCells, 4, 'Glimmerwick through the seasons', 'visuals/glimmerwick-seasons.png');
+await grid(timesCells, 6, 'Glimmerwick from dawn to full moon', 'visuals/glimmerwick-times.png');
+console.log('visuals/glimmerwick-seasons.png, visuals/glimmerwick-times.png');
+
+// Game map + HUD overlays (transparent PNGs to drop into CapCut)
+const game = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+await game.goto(pathToFileURL(resolve('tools/render_game.html')).href);
+await game.evaluate(() => window.renderMap());
+await game.locator('#stage').screenshot({ path: 'visuals/glimmerwick-map.png' });
+mkdirSync('visuals/hud', { recursive: true });
+const hudNames = await game.evaluate(() => window.hudNames);
+for (const n of hudNames) {
+  await game.evaluate((x) => window.renderHud(x), n);
+  await game.locator('#stage').screenshot({ path: `visuals/hud/${n}.png`, omitBackground: true });
+}
+// preview: HUD over a night village frame
+const bg = await shoot('autumn', 'dusk');
+const prev = join(tmp, 'hud.html');
+writeFileSync(prev, `<body style="margin:0;background:#000;display:flex;gap:20px;padding:20px">${['hud-explore', 'prompt-enter', 'enemy-goblin', 'boss-bar'].map((n) => `<div style="position:relative;width:540px;height:960px;background:url(${pathToFileURL(bg).href}) center/cover no-repeat,#0b0418;border-radius:14px;overflow:hidden"><img src="${pathToFileURL(resolve(`visuals/hud/${n}.png`)).href}" style="position:absolute;inset:0;width:540px"></div>`).join('')}</body>`);
+await game.setViewportSize({ width: 2260, height: 1000 }); await game.goto(pathToFileURL(prev).href);
+await game.screenshot({ path: 'visuals/hud-preview.png', fullPage: true });
+console.log(`visuals/glimmerwick-map.png, ${hudNames.length} HUD overlays`);
+rmSync(tmp, { recursive: true, force: true });
+
 // contact sheet + palette sheet
 const thumbs = worlds.map((w) => `<img src="${pathToFileURL(resolve(`visuals/${w.id}.png`)).href}">`).join('');
-await page.setViewportSize({ width: 2160, height: 1960 });
-await page.setContent(`<body style="margin:0;background:#111;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:20px;box-sizing:border-box">
+await page.setViewportSize({ width: worlds.length % 4 === 0 ? 2160 : 1640, height: 1960 });
+await page.setContent(`<body style="margin:0;background:#111;display:grid;grid-template-columns:repeat(${worlds.length % 4 === 0 ? 4 : 3},1fr);gap:20px;padding:20px;box-sizing:border-box">
   <style>img{width:100%;border-radius:16px;display:block}</style>${thumbs}</body>`);
 await page.waitForLoadState('load');
 await page.screenshot({ path: 'visuals/overview.png', fullPage: true });

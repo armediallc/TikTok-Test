@@ -2,20 +2,24 @@
 
 Everything you need to plan the videos before spending any credits.
 
-![All eight worlds](../visuals/overview.png)
+![All worlds](../visuals/overview.png)
 
 ## ★ Current direction
-Purple and green perform best, so the channel focuses on **Moonmoss Hollow** and **The Midnight Lantern Market**.
-See the **[channel plan and week-1 scripts](channel-plan.md)**.
+- **Home base: [Glimmerwick Village](village-and-gameplay.md).** One magical village shown in every season and time of day, with building tours
+  and live-action-gameplay trips into the Gloamwood to face evil fairies, goblins and the Thorn Queen.
+- **Look:** vibrant violet and neon jade against deep night (purple and green perform best). Glimmerwick sits between
+  **Moonmoss Hollow** and **The Midnight Lantern Market**, so their characters live there too.
+- Plans: **[village, seasons and gameplay guide](village-and-gameplay.md)** · [first-week plan and scripts](channel-plan.md)
 
 ## Start here
 1. **Look at the [moodboards](../visuals/)**: one vertical (9:16) still per world.
 2. **Pick 1–2 worlds** to focus the channel on. A consistent look grows an audience faster than jumping between styles.
 3. Read that world's page below, then try its **ready-to-run prompts** with `generate.py`.
 
-## The eight worlds
+## The worlds
 | World | Feel | Page |
 |---|---|---|
+| ★ Glimmerwick Village | home base: cosy village, seasons, gameplay adventures | [glimmerwick](worlds/glimmerwick.md) |
 | Emberfall | dark, epic, ruined volcanic kingdom | [emberfall](worlds/emberfall.md) |
 | ★ Moonmoss Hollow | glowing, whimsical fae forest | [moonmoss](worlds/moonmoss.md) |
 | The Drowned Archive | calm, eerie, flooded marble library | [drowned-archive](worlds/drowned-archive.md) |
@@ -26,7 +30,8 @@ See the **[channel plan and week-1 scripts](channel-plan.md)**.
 | Inkbrush Spirit Realm | minimal ink-wash spirits | [inkbrush](worlds/inkbrush.md) |
 
 ## Guides
-- **[Channel plan + week-1 scripts](channel-plan.md)**
+- **[Village, seasons and gameplay guide](village-and-gameplay.md)**
+- [Channel plan + week-1 scripts](channel-plan.md)
 - [Video ideas and series formats](ideas.md)
 - [Movement: camera moves and motion words](movement.md)
 - [Audio: music, sound effects, voice](audio.md)

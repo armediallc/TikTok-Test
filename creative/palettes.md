@@ -2,6 +2,8 @@
 
 ![All palettes](../visuals/palettes.png)
 
+**Glimmerwick Village:** Deep Night `#12061F` · Electric Violet `#8A3FFC` · Neon Jade `#1FE08F` · Moss Roof `#4E7A3A` · Lantern Amber `#FFB347`
+
 **Emberfall:** Ash Black `#1A1414` · Cinder Red `#8C2F1B` · Molten Orange `#E0662B` · Ember Gold `#F2B544` · Bone Ash `#D9CFC1`
 
 **Moonmoss Hollow:** Midnight Teal `#0B2A33` · Deep Moss `#1F4D3A` · Neon Moss `#3DFF9A` · Spore Violet `#A05BFF` · Moonpetal `#E8F3FF`

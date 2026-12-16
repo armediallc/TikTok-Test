@@ -3,6 +3,8 @@
 ![Channel look](../visuals/channel-look.png)
 
 ## Direction
+> **Update:** the channel's home base is now **[Glimmerwick Village](village-and-gameplay.md)**, which sits between these two worlds. This week-1 plan still works as is, and the village guide adds seasons, building tours and a gameplay episode series.
+
 Purple-and-green videos do best for us: **vibrant colour, strong contrast**. So the channel focuses on two worlds that share that look:
 
 | Focus world | Why it fits | Page |

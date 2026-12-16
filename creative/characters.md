@@ -5,6 +5,8 @@ For the closest match, generate one strong portrait first, then reuse it as a re
 
 | Name | Role | World | Look |
 |---|---|---|---|
+| The Wanderer | You, the player | [Glimmerwick Village](worlds/glimmerwick.md) | Hooded adventurer in a dark green cloak, leather gloves, jade lantern, short sword with violet runes. |
+| Old Fennick | Innkeeper of The Sleeping Glimmerkin (quest-giver) | [Glimmerwick Village](worlds/glimmerwick.md) | Round, bearded gnome-like innkeeper with moss in his beard, an apron and spectacles; always polishing a mug. |
 | Sera Ashveil | The Last Ember-Priestess | [Emberfall](worlds/emberfall.md) | Tall, tattered crimson robes, a cracked white porcelain mask, glowing orange fissures across her hands like cooling lava. |
 | Brannoch | The Kiln-Born Knight | [Emberfall](worlds/emberfall.md) | Hulking knight whose armour is fused with basalt; a furnace glows through the gaps in his chest plate; a greatsword with a molten edge. |
 | Wren Thistlewick | Moth-Winged Courier | [Moonmoss Hollow](worlds/moonmoss.md) | Small fae with translucent moth wings, freckles that glow cyan, a leather satchel stuffed with glowing letters. |
@@ -25,3 +27,12 @@ For the closest match, generate one strong portrait first, then reuse it as a re
 | The Lamplighter | Keeper of the Market | [The Midnight Lantern Market](worlds/lantern-market.md) | Tall, faceless figure in a long violet cloak with a glowing jade lantern where its head should be. |
 | Hana Kuroiro | Ink Wanderer | [Inkbrush Spirit Realm](worlds/inkbrush.md) | Wandering painter in a flowing black-and-white robe, a straw hat with a vermilion ribbon and a giant calligraphy brush on her back. |
 | Kitsune of Nine Brushes | Fox Spirit | [Inkbrush Spirit Realm](worlds/inkbrush.md) | White fox spirit with nine tails that end in dripping ink brushes, vermilion markings around the eyes. |
+
+## Bestiary (enemies)
+| Name | Type | World | Look |
+|---|---|---|---|
+| Gloam Sprites | Evil fairies (swarm) | [Glimmerwick Village](worlds/glimmerwick.md) | Hand-sized fae with torn black-violet wings, a sickly green glow, needle teeth and empty white eyes. |
+| Bramble Goblins | Goblins (ambush pack) | [Glimmerwick Village](worlds/glimmerwick.md) | Knee-high goblins with mossy grey-green skin, glowing yellow-green eyes, armour of bark and bone, rusty lantern-spears. |
+| Wisp Lures | Trick lights | [Glimmerwick Village](worlds/glimmerwick.md) | Floating lights that look exactly like friendly jade lanterns until you follow them, then they turn blood red. |
+| Mossback Troll | Mini-boss | [Glimmerwick Village](worlds/glimmerwick.md) | Huge hunched troll whose back is a hill of moss, ferns and glowing mushrooms; stone-grey skin, tiny glowing eyes. |
+| The Thorn Queen | Final boss | [Glimmerwick Village](worlds/glimmerwick.md) | Corrupted fae queen with a crown of black thorns, a gown of dead roses and violet fog, wings like cracked stained glass. |

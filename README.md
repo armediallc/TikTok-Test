@@ -2,13 +2,14 @@
 
 Vertical (9:16) fantasy images and videos for TikTok, made with the Runway API.
 
-![The eight worlds](visuals/overview.png)
+![Glimmerwick through the seasons](visuals/glimmerwick-seasons.png)
 
 ## What's in this repo
 | Folder / file | What it is |
 |---|---|
-| [`creative/`](creative/README.md) | **The creative bible.** 8 original worlds with themes, colours, characters, movement, audio, video ideas and book/game inspiration |
-| [`visuals/`](visuals/) | Moodboard stills, one per world, in TikTok size (1080×1920) |
+| [`creative/`](creative/README.md) | **The creative bible.** The Glimmerwick village home base plus 8 original worlds: themes, colours, characters, enemies, movement, audio, video ideas and book/game inspiration |
+| [`creative/village-and-gameplay.md`](creative/village-and-gameplay.md) | **Start here:** seasons and times of day, building tours, gameplay-style videos |
+| [`visuals/`](visuals/) | Moodboards (1080×1920), season grids, game map, and [`hud/`](visuals/hud) overlays for CapCut |
 | `generate.py` | The program that sends prompts to Runway and saves the results in `outputs/` |
 | `tools/` | Rebuilds the moodboards and world pages from `creative/worlds.json` (you don't need this to make videos) |
 
@@ -50,7 +51,8 @@ Keep `.env` private and never upload it; it's already excluded from GitHub.
 Each time you open a new PowerShell window, first run `.venv\Scripts\Activate.ps1`.
 
 ```powershell
-python generate.py list                                  # see every preset prompt
+python generate.py list                                  # every preset, season, time and shot
+python generate.py image --preset glimmerwick:image:1 --season winter --time night --dry-run   # check prompt + cost first
 python generate.py image --preset emberfall:image:1      # a still (~8 credits)
 python generate.py video --preset emberfall:video:1      # a 5-second vertical clip (60 credits)
 python generate.py image "a glowing fox spirit in a snowy forest"   # your own prompt
@@ -61,10 +63,22 @@ Results appear in the `outputs` folder.
 **Cheapest workflow:** make a still first (cheap), and when you like it, animate that still with `--image` (more expensive).
 Stills keep the look consistent and stop you spending video credits on scenes you don't like.
 
+More commands:
+```powershell
+python generate.py variants --preset glimmerwick:image:1 --ref outputs\master.png --seasons all --times day,night
+python generate.py restyle --video outputs\clip.mp4 --season winter     # re-season a finished clip (28 credits/second)
+```
+The [village guide](creative/village-and-gameplay.md) walks through these step by step.
+
 ### Options
 | Option | Meaning |
 |---|---|
 | `--preset world:kind:n` | Use a ready-made prompt from the creative bible |
+| `--season` / `--time` | spring, summer, autumn, winter / dawn, day, golden-hour, dusk, night, full-moon |
+| `--shot` | Gameplay camera: fps, combat, ots, bodycam, drone |
+| `--ref master.png` | Keep the same place or character as a reference image (up to 3) |
+| `--style` | painterly or live-action |
+| `--dry-run` | Show the final prompt and credit cost without spending anything |
 | `--duration 5` | Video length, 2–10 seconds (12 credits per second) |
 | `--image file.png` | Start the video from your own image |
 | `--ratio 1080:1920` | Change shape (vertical is the default) |

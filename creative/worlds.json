@@ -1,6 +1,274 @@
 {
-  "house_style": "cinematic fantasy concept art, vibrant saturated colours, high contrast, glowing light against deep shadows, painterly, subtle film grain",
   "worlds": [
+    {
+      "id": "glimmerwick",
+      "name": "Glimmerwick Village",
+      "style": "live-action",
+      "logline": "A moss-roofed fae village at the edge of Moonmoss Hollow, where the Lantern Market lands on full moons and the dark Gloamwood waits beyond the Wardgate.",
+      "mood": [
+        "cosy",
+        "magical",
+        "lived-in",
+        "adventurous",
+        "a little dangerous"
+      ],
+      "anchor": "the moss-roofed fae village of Glimmerwick: crooked timber cottages with round violet-glass windows around a giant hollow oak with a glowing round jade door, a stone arch bridge over a firefly creek, giant glowing mushrooms, dark forest all around",
+      "palette": [
+        {
+          "name": "Deep Night",
+          "hex": "#12061F"
+        },
+        {
+          "name": "Electric Violet",
+          "hex": "#8A3FFC"
+        },
+        {
+          "name": "Neon Jade",
+          "hex": "#1FE08F"
+        },
+        {
+          "name": "Moss Roof",
+          "hex": "#4E7A3A"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#FFB347"
+        }
+      ],
+      "inspiration": {
+        "books": [
+          "The Hobbit — J. R. R. Tolkien (the Shire as a cosy home base)",
+          "Howl's Moving Castle — Diana Wynne Jones",
+          "Stardust — Neil Gaiman (the village of Wall and the market)"
+        ],
+        "games": [
+          "The Elder Scrolls V: Skyrim (village life, walking into every house)",
+          "The Witcher 3 (monster hunts beyond the village)",
+          "Fable (a storybook village with a dark wood)"
+        ],
+        "borrow": "A home base you get to know in every season, buildings you can walk into, and a dangerous wood just past the edge of town. Explore, return, repeat."
+      },
+      "settings": [
+        "The village green and Great Hollow Oak (establishing shot)",
+        "Firefly Bridge over the creek",
+        "Market square and the Moonwell",
+        "The Wardgate: rune-carved arch where the village ends and the Gloamwood begins"
+      ],
+      "landmarks": [
+        {
+          "name": "The Great Hollow Oak",
+          "about": "Ancient oak in the centre of the village; its trunk holds the library and village hall behind a round jade door."
+        },
+        {
+          "name": "Firefly Bridge",
+          "about": "Mossy stone arch over Firefly Creek, the main way into the village."
+        },
+        {
+          "name": "Market Square & the Moonwell",
+          "about": "Cobbled square with an old well that glows on full moons, when the Lantern Market appears."
+        },
+        {
+          "name": "The Sleeping Glimmerkin",
+          "about": "The village tavern, with a crooked chimney that puffs green smoke."
+        },
+        {
+          "name": "Briar's Stilt Hut",
+          "about": "The Thornwitch's apothecary on stilts at the marshy edge of the village."
+        },
+        {
+          "name": "Wren's Post Roost",
+          "about": "A leaning tower of cubbyholes where moth-couriers deliver glowing letters."
+        },
+        {
+          "name": "The Lamplighter's Workshop",
+          "about": "A narrow, soot-dark building full of unlit lanterns."
+        },
+        {
+          "name": "The Wardgate",
+          "about": "A rune-carved stone arch at the village edge; past it lies the Gloamwood."
+        }
+      ],
+      "interiors": [
+        {
+          "id": "tavern",
+          "name": "The Sleeping Glimmerkin (tavern)",
+          "inside": "Low crooked beams, a hearth burning green fire, mismatched mugs, patrons in cloaks, tiny glowing spirits asleep in teacups on the shelves.",
+          "prompt": "Inside a cosy crooked fantasy tavern with low wooden beams, a hearth burning with green fire, mismatched mugs on the tables, cloaked patrons, tiny glowing spirits asleep in teacups on the shelves, warm amber and jade light"
+        },
+        {
+          "id": "apothecary",
+          "name": "Briar's Apothecary Hut",
+          "inside": "Shelves of glowing jars, bundles of drying herbs, a bubbling cauldron with violet steam, a raven skull, candles.",
+          "prompt": "Inside a witch's apothecary hut, shelves crowded with glowing jars of violet and green potions, bundles of drying herbs hanging from the ceiling, a bubbling cauldron with violet steam, candlelight"
+        },
+        {
+          "id": "dream-shop",
+          "name": "Madame Oriel's Dream Shop",
+          "inside": "The ceiling is hung with hundreds of tiny bottles, each with a moving miniature scene of light inside.",
+          "prompt": "Inside a tiny magical shop whose ceiling is hung with hundreds of small glass bottles, each containing a glowing swirling miniature dream scene, velvet curtains, violet and jade light"
+        },
+        {
+          "id": "workshop",
+          "name": "The Lamplighter's Workshop",
+          "inside": "Hundreds of unlit lanterns hanging in rows, jars of captured jade flame, soot, brass tools, one lantern always burning.",
+          "prompt": "Inside a dark narrow workshop with hundreds of unlit paper and brass lanterns hanging in rows, glass jars holding captured jade-green flames, soot-stained brass tools, a single lantern burning"
+        },
+        {
+          "id": "library",
+          "name": "Library in the Hollow Oak",
+          "inside": "A spiral staircase winding up inside the tree trunk, books in the curved walls, glowing fungus lamps, reading nooks.",
+          "prompt": "Inside a giant hollow tree, a spiral wooden staircase winding upward, books lining the curved wooden walls, glowing mushroom lamps, cosy reading nooks with cushions, dust motes in green light"
+        },
+        {
+          "id": "post-roost",
+          "name": "Wren's Post Roost",
+          "inside": "Walls of cubbyholes, glowing letters fluttering between them like moths, parcels tied with violet string.",
+          "prompt": "Inside a tall leaning post office tower with walls of wooden cubbyholes, glowing letters fluttering between them like moths, parcels tied with violet string"
+        },
+        {
+          "id": "cottage-loft",
+          "name": "Cottage Loft Bedroom",
+          "inside": "A round violet-glass window, patchwork quilt, rain on the roof, a candle and a sleeping Glimmerkin on the pillow.",
+          "prompt": "A cosy cottage loft bedroom with a round violet-glass window, a patchwork quilt, rain streaming on the window, a candle, a tiny glowing spirit asleep on the pillow"
+        },
+        {
+          "id": "forge",
+          "name": "The Green-Fire Forge",
+          "inside": "A blacksmith's forge burning green, sparks, swords with violet runes cooling on racks.",
+          "prompt": "Inside a fantasy blacksmith's forge burning with bright green fire, sparks flying from the anvil, swords with glowing violet runes cooling on racks"
+        }
+      ],
+      "gloamwood": {
+        "about": "The dark forest beyond the Wardgate: twisted black trees, violet poison fog, sickly green light, and things that do not want you there.",
+        "zones": [
+          "The Whispering Thicket",
+          "The Goblin Warrens (mushroom caves)",
+          "The Gloam Court fairy ring",
+          "The Drowning Bog",
+          "The Thorn Throne (boss arena)"
+        ]
+      },
+      "creatures": [
+        {
+          "name": "Gloam Sprites",
+          "type": "Evil fairies (swarm)",
+          "look": "Hand-sized fae with torn black-violet wings, a sickly green glow, needle teeth and empty white eyes.",
+          "behaviour": "Giggle, swarm, and lure travellers off the path.",
+          "prompt": "a swarm of small evil fairies with torn black-violet wings, a sickly green glow, needle-sharp teeth and empty white eyes, in a dark misty forest"
+        },
+        {
+          "name": "Bramble Goblins",
+          "type": "Goblins (ambush pack)",
+          "look": "Knee-high goblins with mossy grey-green skin, glowing yellow-green eyes, armour of bark and bone, rusty lantern-spears.",
+          "behaviour": "Cackle, hide in bushes, ambush in groups.",
+          "prompt": "a pack of knee-high goblins with mossy grey-green skin, glowing yellow-green eyes, armour made of bark and bone, holding rusty spears with little lanterns"
+        },
+        {
+          "name": "Wisp Lures",
+          "type": "Trick lights",
+          "look": "Floating lights that look exactly like friendly jade lanterns until you follow them, then they turn blood red.",
+          "behaviour": "Drift ahead slowly, then flare red.",
+          "prompt": "floating jade-green wisps of light drifting between dark twisted trees, one of them flaring blood red"
+        },
+        {
+          "name": "Mossback Troll",
+          "type": "Mini-boss",
+          "look": "Huge hunched troll whose back is a hill of moss, ferns and glowing mushrooms; stone-grey skin, tiny glowing eyes.",
+          "behaviour": "Sleeps under a forest bridge; slow, crushing.",
+          "prompt": "a huge hunched troll with stone-grey skin and a back covered in moss, ferns and glowing mushrooms, small glowing eyes, rising from under a forest bridge"
+        },
+        {
+          "name": "The Thorn Queen",
+          "type": "Final boss",
+          "look": "Corrupted fae queen with a crown of black thorns, a gown of dead roses and violet fog, wings like cracked stained glass.",
+          "behaviour": "Floats above her throne; thorns burst from the ground when she raises her hand.",
+          "prompt": "a corrupted fae queen with a crown of black thorns, a gown of dead roses dissolving into violet fog, wings like cracked violet stained glass, floating above a throne of thorns"
+        }
+      ],
+      "player": {
+        "name": "The Wanderer",
+        "look": "The player character: a hooded adventurer in a dark green cloak, leather gloves, a jade lantern on the belt and a short sword with glowing violet runes.",
+        "prompt": "a hooded adventurer in a dark green cloak and leather gloves, a glowing jade lantern on the belt and a short sword with glowing violet runes"
+      },
+      "characters": [
+        {
+          "name": "The Wanderer",
+          "role": "You, the player",
+          "look": "Hooded adventurer in a dark green cloak, leather gloves, jade lantern, short sword with violet runes.",
+          "motion": "Seen as gloved hands in first-person, or from behind over the shoulder.",
+          "prompt": "a hooded adventurer in a dark green cloak and leather gloves, a glowing jade lantern on the belt and a short sword with glowing violet runes"
+        },
+        {
+          "name": "Old Fennick",
+          "role": "Innkeeper of The Sleeping Glimmerkin (quest-giver)",
+          "look": "Round, bearded gnome-like innkeeper with moss in his beard, an apron and spectacles; always polishing a mug.",
+          "motion": "Leans in and whispers rumours about the Gloamwood.",
+          "prompt": "a round bearded gnome-like innkeeper with moss growing in his white beard, little spectacles and a stained apron, polishing a mug behind a wooden bar"
+        }
+      ],
+      "motion": {
+        "camera": [
+          "First-person walk through the village and in through doorways",
+          "Over-the-shoulder follow down the forest path",
+          "Drone establishing shot, repeated identically in every season"
+        ],
+        "subject": [
+          "Doors creaking open to warm light",
+          "Goblins bursting from bushes",
+          "Fairies swarming toward the camera",
+          "Seasonal particles: petals, fireflies, falling leaves, snow"
+        ]
+      },
+      "audio": {
+        "music": "Cosy fantasy village theme with fiddle, acoustic guitar, flute and soft hand percussion, 96 BPM, warm and adventurous",
+        "sfx": [
+          "Village ambience: distant chatter, chickens, a creaking sign, a creek",
+          "Footsteps on cobblestones then forest leaves",
+          "Goblin cackles and rustling bushes",
+          "Fairy giggles with buzzing wings"
+        ],
+        "voice": "Friendly in-game guide voice, like a quest narrator"
+      },
+      "prompts": {
+        "image": [
+          "Wide establishing view of {anchor}",
+          "Eye-level view walking up the cobbled main street of {anchor}, the hollow oak at the end of the street",
+          "The Wardgate: a rune-carved stone arch glowing violet at the edge of a magical village, beyond it a dark twisted forest full of violet fog and sickly green lights",
+          "Inside a cosy crooked fantasy tavern with low wooden beams, a hearth burning with green fire, cloaked patrons, tiny glowing spirits asleep in teacups on the shelves",
+          "A pack of knee-high goblins with mossy grey-green skin and glowing yellow-green eyes, bark and bone armour, crouching in dark ferns, ready to ambush"
+        ],
+        "video": [
+          "Slow drone shot gliding over {anchor}",
+          "Walking forward across the mossy stone bridge into {anchor}, villagers going about their day",
+          "Walking up to a crooked tavern door that swings open, revealing a warm interior with a hearth burning green fire and cloaked patrons turning to look",
+          "Walking slowly along a dark twisted forest path in violet fog, a goblin with glowing eyes bursts out of the bushes and charges toward the camera",
+          "A swarm of evil fairies with torn black-violet wings and sickly green glow streams out of the dark trees toward the camera, giggling",
+          "A corrupted fae queen with a crown of black thorns rises above a throne of thorns, violet fog swirling, black thorns bursting from the ground toward the camera"
+        ]
+      },
+      "scene": {
+        "layers": "village",
+        "season": "summer",
+        "time": "night",
+        "sky": [
+          "#05020d",
+          "#12061F",
+          "#2a0f55"
+        ],
+        "layerColors": [
+          "#1d0c3a",
+          "#160a2c",
+          "#100720",
+          "#0b0418"
+        ],
+        "particles": "fireflies",
+        "particleColor": "#1FE08F",
+        "accentColor": "#8A3FFC",
+        "celestial": "moon",
+        "celestialColor": "#E8F3FF",
+        "panel": "#0b0418"
+      }
+    },
     {
       "id": "emberfall",
       "name": "Emberfall",
@@ -1025,6 +1293,7 @@
     }
   ],
   "focus": [
+    "glimmerwick",
     "moonmoss",
     "lantern-market"
   ],
@@ -1059,5 +1328,31 @@
       "hex": "#FFB347",
       "use": "Tiny warm accent only (under 5% of the frame) for contrast"
     }
-  ]
+  ],
+  "styles": {
+    "painterly": "cinematic fantasy concept art, vibrant saturated colours, high contrast, glowing light against deep shadows, painterly, subtle film grain",
+    "live-action": "photorealistic live-action footage, cinema camera, realistic textures, practical lighting, vivid violet and neon green glow, high contrast"
+  },
+  "default_style": "painterly",
+  "times": {
+    "dawn": "at dawn, soft pink and lilac light, low mist, dew sparkling",
+    "day": "in bright midday sun, clear blue sky, vivid colours, crisp shadows",
+    "golden-hour": "at golden hour, warm low sun, long shadows, glowing haze",
+    "dusk": "at dusk, deep violet sky, first windows and lanterns glowing jade and amber",
+    "night": "at night, lit only by glowing jade mushrooms, violet lanterns and warm windows, stars overhead",
+    "full-moon": "on a full-moon night, huge bright moon, magic lanterns floating everywhere, fireflies, intense violet and green glow"
+  },
+  "seasons": {
+    "spring": "in spring, violet wisteria and blossom trees in bloom, fresh green grass, petals drifting",
+    "summer": "in high summer, lush deep green foliage, tall grass, wildflowers, fireflies",
+    "autumn": "in autumn, trees in plum, magenta and amber leaves, leaves falling, pumpkins and harvest garlands",
+    "winter": "in winter, deep snow on the roofs, icicles, a frozen creek, jade lanterns glowing against the snow"
+  },
+  "shots": {
+    "fps": "First-person POV like live-action game footage, a gloved hand holding a glowing jade lantern at the bottom of the frame, walking forward",
+    "combat": "First-person POV like live-action game combat, a gloved hand gripping a short sword with glowing violet runes",
+    "ots": "Third-person over-the-shoulder shot like live-action game footage, following a hooded adventurer in a dark green cloak",
+    "bodycam": "Handheld chest-mounted action-camera footage, wide-angle lens, slight shake",
+    "drone": "Smooth cinematic aerial drone shot"
+  }
 }

@@ -277,17 +277,93 @@ function drawParticles(ctx, s, R) {
   }
 }
 
-const LAYERS = { spires: drawSpires, trees: drawTrees, columns: drawColumns, islands: drawIslands, dunes: drawDunes, ice: drawIce, rooftops: drawRooftops, inkmountains: drawInkMountains };
+
+// ---- Glimmerwick: one fixed village layout, recoloured per season and time of day ----
+function mix(a, b, t) { const A = parseInt(a.slice(1), 16), B = parseInt(b.slice(1), 16); const c = (sh) => Math.round(((A >> sh) & 255) * (1 - t) + ((B >> sh) & 255) * t); return '#' + ((1 << 24) + (c(16) << 16) + (c(8) << 8) + c(0)).toString(16).slice(1); }
+const SEASON = {
+  spring: { ground: '#6fbf5a', trees: '#3f8f4a', canopy: '#5aa84e', bloom: ['#c79bff', '#f2b8e0', '#ffffff'], roof: '#5d9a45', creek: '#4fa3c8' },
+  summer: { ground: '#3f8a3a', trees: '#1f5a2c', canopy: '#2f7a34', bloom: [], roof: '#4E7A3A', creek: '#3d8fb8' },
+  autumn: { ground: '#7a6a3a', trees: '#5a2a4e', canopy: '#a0366e', bloom: ['#ff8a3d', '#e040fb', '#ffb347'], roof: '#6a7a3a', creek: '#3d7fa0' },
+  winter: { ground: '#e6eef7', trees: '#2a3550', canopy: '#cfdcec', bloom: [], roof: '#f4f8fc', creek: '#bcd8ea' },
+};
+const TIME = {
+  dawn: { sky: ['#3b2a6b', '#c98bc4', '#ffc7a8'], tint: '#e7a7c6', amt: 0.25, lit: 0.4, sun: { x: 0.2, y: 760, c: '#ffd9b8' } },
+  day: { sky: ['#2f7fd0', '#6fb4ea', '#cfe8f7'], tint: '#ffffff', amt: 0.0, lit: 0.0, sun: { x: 0.75, y: 230, c: '#fff6d6' } },
+  'golden-hour': { sky: ['#5b3a8e', '#e0703c', '#ffcf7a'], tint: '#ffb347', amt: 0.28, lit: 0.3, sun: { x: 0.82, y: 700, c: '#ffd27a' } },
+  dusk: { sky: ['#12061F', '#3d1a7a', '#8A3FFC'], tint: '#3a1c6e', amt: 0.55, lit: 0.85, moon: { x: 0.7, y: 300 } },
+  night: { sky: ['#05020d', '#12061F', '#2a0f55'], tint: '#120a2a', amt: 0.72, lit: 1, moon: { x: 0.72, y: 260 } },
+  'full-moon': { sky: ['#0a0420', '#1B1033', '#4a1c8a'], tint: '#1b1040', amt: 0.6, lit: 1, moon: { x: 0.5, y: 330, big: true }, lanterns: true },
+};
+function drawVillage(ctx, s, R) {
+  const se = SEASON[s.season], ti = TIME[s.time], night = ti.lit > 0.5;
+  const shade = (c, extra = 0) => mix(c, ti.tint, Math.min(0.9, ti.amt + extra));
+  // sky
+  const g = ctx.createLinearGradient(0, 0, 0, 1000); ti.sky.forEach((c, i) => g.addColorStop(i / (ti.sky.length - 1), c));
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  if (night || s.time === 'dawn') drawStarsBg(ctx, R, night ? 240 : 60, '#ffffff', 650);
+  if (ti.sun) { const x = W * ti.sun.x, gl = ctx.createRadialGradient(x, ti.sun.y, 20, x, ti.sun.y, 520); gl.addColorStop(0, hexA(ti.sun.c, 0.7)); gl.addColorStop(1, hexA(ti.sun.c, 0)); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H); ctx.fillStyle = ti.sun.c; ctx.beginPath(); ctx.arc(x, ti.sun.y, 80, 0, 7); ctx.fill(); }
+  if (ti.moon) { const x = W * ti.moon.x, r = ti.moon.big ? 150 : 70, gl = ctx.createRadialGradient(x, ti.moon.y, r, x, ti.moon.y, r * 4); gl.addColorStop(0, 'rgba(232,243,255,0.35)'); gl.addColorStop(1, 'rgba(232,243,255,0)'); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#eef4ff'; ctx.beginPath(); ctx.arc(x, ti.moon.y, r, 0, 7); ctx.fill(); }
+  // far hills + forest wall
+  const R2 = rng('glimmerwick-layout'); // layout never changes between seasons
+  ridge(ctx, shade(mix(se.trees, ti.sky[2], 0.55)), 700, 120, 1, R2);
+  for (let k = 0; k < 26; k++) { const x = k * 44 + R2() * 20, y = 760 + R2() * 40, r = 60 + R2() * 40; ctx.fillStyle = shade(se.trees, 0.08); ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); if (s.season === 'winter') { ctx.fillStyle = shade('#f4f8fc', 0.05); ctx.beginPath(); ctx.arc(x, y - r * 0.55, r * 0.6, Math.PI, 0); ctx.fill(); } }
+  // ground
+  ctx.fillStyle = shade(se.ground); ctx.beginPath(); ctx.moveTo(0, 820); ctx.bezierCurveTo(300, 790, 700, 830, W, 800); ctx.lineTo(W, H); ctx.lineTo(0, H); ctx.fill();
+  // great hollow oak
+  const ox = 560, oy = 840; ctx.fillStyle = shade('#4a3424', 0.1);
+  ctx.beginPath(); ctx.moveTo(ox - 90, oy); ctx.bezierCurveTo(ox - 70, oy - 160, ox - 60, oy - 260, ox - 40, oy - 330); ctx.lineTo(ox + 40, oy - 330); ctx.bezierCurveTo(ox + 60, oy - 260, ox + 70, oy - 160, ox + 90, oy); ctx.fill();
+  [[ox, oy - 440, 210], [ox - 170, oy - 380, 140], [ox + 170, oy - 390, 150], [ox - 60, oy - 540, 150], [ox + 90, oy - 520, 140]].forEach(([x, y, r]) => { ctx.fillStyle = shade(se.canopy); ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); });
+  if (s.season === 'winter') [[ox, oy - 560], [ox - 170, oy - 480], [ox + 170, oy - 500]].forEach(([x, y]) => { ctx.fillStyle = shade('#ffffff'); ctx.beginPath(); ctx.ellipse(x, y, 130, 40, 0, Math.PI, 0); ctx.fill(); });
+  const R3 = rng('oak-blooms'); if (se.bloom.length) for (let k = 0; k < 90; k++) { const a = R3() * 6.3, d = R3() * 220; ctx.fillStyle = shade(se.bloom[k % se.bloom.length]); ctx.beginPath(); ctx.arc(ox + Math.cos(a) * d, oy - 450 + Math.sin(a) * d * 0.7, 6 + R3() * 6, 0, 7); ctx.fill(); }
+  // jade door
+  const dg = ctx.createRadialGradient(ox, oy - 60, 5, ox, oy - 60, 160); dg.addColorStop(0, hexA('#1FE08F', 0.25 + 0.5 * ti.lit)); dg.addColorStop(1, hexA('#1FE08F', 0)); ctx.fillStyle = dg; ctx.fillRect(ox - 200, oy - 260, 400, 400);
+  ctx.fillStyle = mix('#1a6b4a', '#1FE08F', ti.lit); ctx.beginPath(); ctx.arc(ox, oy - 60, 42, 0, 7); ctx.fill();
+  // cottages (fixed positions)
+  [[150, 930, 170], [880, 920, 160], [300, 1040, 200], [760, 1050, 210], [90, 1120, 150]].forEach(([x, y, w], i) => {
+    const h = w * 0.62;
+    ctx.fillStyle = shade('#7a5a3a', 0.05); ctx.fillRect(x - w / 2, y - h, w, h);
+    ctx.strokeStyle = shade('#3a2a1a', 0.1); ctx.lineWidth = 5; ctx.strokeRect(x - w / 2, y - h, w, h); ctx.beginPath(); ctx.moveTo(x - w / 2, y - h / 2); ctx.lineTo(x + w / 2, y - h / 2); ctx.stroke();
+    ctx.fillStyle = shade(se.roof); ctx.beginPath(); ctx.moveTo(x - w / 2 - 26, y - h + 6); ctx.quadraticCurveTo(x - w * 0.1, y - h - w * 0.75, x + w / 2 + 26, y - h + 6); ctx.fill();
+    if (i === 1) { ctx.fillStyle = shade('#5a4a3a', 0.1); ctx.fillRect(x + w * 0.2, y - h - 70, 26, 60); ctx.fillStyle = hexA('#1FE08F', 0.35); ctx.beginPath(); ctx.arc(x + w * 0.2 + 13, y - h - 100, 22, 0, 7); ctx.arc(x + w * 0.2 + 30, y - h - 140, 28, 0, 7); ctx.fill(); }
+    const wc = i % 2 ? '#FFB347' : '#8A3FFC';
+    [[-0.22, -0.58], [0.22, -0.58]].forEach(([dx, dy]) => { const wx = x + dx * w, wy = y + dy * h, r = w * 0.09;
+      if (ti.lit > 0) { const gl = ctx.createRadialGradient(wx, wy, 0, wx, wy, r * 5); gl.addColorStop(0, hexA(wc, 0.45 * ti.lit)); gl.addColorStop(1, hexA(wc, 0)); ctx.fillStyle = gl; ctx.fillRect(wx - r * 5, wy - r * 5, r * 10, r * 10); }
+      ctx.fillStyle = mix(mix('#6a5a8a', ti.sky[1], 0.4), wc, ti.lit); ctx.beginPath(); ctx.arc(wx, wy, r, 0, 7); ctx.fill(); });
+    ctx.fillStyle = shade('#3a2a1a', 0.1); ctx.fillRect(x - w * 0.08, y - h * 0.32, w * 0.16, h * 0.32);
+  });
+  // glowing mushrooms along the path
+  const R4 = rng('mushrooms'); for (let k = 0; k < 9; k++) { const x = 180 + k * 95 + R4() * 30, y = 1180 + R4() * 60, r = 16 + R4() * 14, col = k % 2 ? '#1FE08F' : '#8A3FFC';
+    if (ti.lit > 0) { const gl = ctx.createRadialGradient(x, y, 0, x, y, r * 4); gl.addColorStop(0, hexA(col, 0.45 * ti.lit)); gl.addColorStop(1, hexA(col, 0)); ctx.fillStyle = gl; ctx.fillRect(x - r * 4, y - r * 4, r * 8, r * 8); }
+    ctx.fillStyle = shade('#e8e0d0'); ctx.fillRect(x - 4, y, 8, r); ctx.fillStyle = mix(shade(col, -0.2), col, ti.lit); ctx.beginPath(); ctx.ellipse(x, y, r, r * 0.6, 0, Math.PI, 0); ctx.fill(); }
+  // creek + stone bridge (foreground)
+  ctx.fillStyle = shade(se.creek); ctx.beginPath(); ctx.moveTo(0, 1250); ctx.bezierCurveTo(400, 1220, 700, 1300, W, 1260); ctx.lineTo(W, 1340); ctx.bezierCurveTo(700, 1380, 400, 1300, 0, 1330); ctx.fill();
+  ctx.fillStyle = shade('#8a8f8a', 0.05); ctx.beginPath(); ctx.moveTo(380, 1330); ctx.quadraticCurveTo(540, 1180, 700, 1330); ctx.lineTo(670, 1330); ctx.quadraticCurveTo(540, 1240, 410, 1330); ctx.fill();
+  ctx.fillRect(370, 1236, 340, 14);
+  // particles per season / time
+  const R5 = rng(s.season + s.time);
+  const dot = (x, y, r, c, a) => { ctx.fillStyle = hexA(c, a); ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); };
+  if (s.season === 'winter') for (let k = 0; k < 380; k++) dot(R5() * W, R5() * 1400, 1 + R5() * 3, '#ffffff', 0.5 + R5() * 0.5);
+  if (s.season === 'spring') for (let k = 0; k < 70; k++) { ctx.save(); ctx.translate(R5() * W, R5() * 1350); ctx.rotate(R5() * 6); ctx.fillStyle = hexA(se.bloom[k % 2], 0.85); ctx.beginPath(); ctx.ellipse(0, 0, 8, 4, 0, 0, 7); ctx.fill(); ctx.restore(); }
+  if (s.season === 'autumn') for (let k = 0; k < 60; k++) { ctx.save(); ctx.translate(R5() * W, R5() * 1350); ctx.rotate(R5() * 6); ctx.fillStyle = shade(se.bloom[k % 3]); ctx.beginPath(); ctx.ellipse(0, 0, 11, 6, 0, 0, 7); ctx.fill(); ctx.restore(); }
+  if (s.season === 'summer' && ti.lit > 0.3) for (let k = 0; k < 120; k++) { const x = R5() * W, y = 500 + R5() * 850, gl = ctx.createRadialGradient(x, y, 0, x, y, 14); gl.addColorStop(0, hexA('#1FE08F', 0.8)); gl.addColorStop(1, hexA('#1FE08F', 0)); ctx.fillStyle = gl; ctx.fillRect(x - 14, y - 14, 28, 28); }
+  if (ti.lanterns) for (let k = 0; k < 40; k++) lantern(ctx, R5() * W, 120 + R5() * 700, 9 + R5() * 9, k % 3 ? '#FFB347' : '#1FE08F');
+}
+
+const LAYERS = { village: drawVillage, spires: drawSpires, trees: drawTrees, columns: drawColumns, islands: drawIslands, dunes: drawDunes, ice: drawIce, rooftops: drawRooftops, inkmountains: drawInkMountains };
 
 function render(world) {
   const s = world.scene, R = rng(world.id), ctx = document.getElementById('c').getContext('2d');
   ctx.clearRect(0, 0, W, H);
-  drawSky(ctx, s);
-  if (['moon'].includes(s.celestial) || s.aurora) drawStarsBg(ctx, R, 220, '#ffffff', 700);
-  if (s.aurora) drawAurora(ctx, s, R);
-  drawCelestial(ctx, s, R);
+  if (s.layers !== 'village') {
+    drawSky(ctx, s);
+    if (['moon'].includes(s.celestial) || s.aurora) drawStarsBg(ctx, R, 220, '#ffffff', 700);
+    if (s.aurora) drawAurora(ctx, s, R);
+    drawCelestial(ctx, s, R);
+  }
   LAYERS[s.layers](ctx, s, R);
-  if (s.particles === 'fireflies') { drawParticles(ctx, s, R); const p = s.particleColor; s.particleColor = s.accentColor; s.particles = 'motes'; drawParticles(ctx, s, R); s.particleColor = p; s.particles = 'fireflies'; }
+  if (s.layers === 'village') { s.particlesDone = true; }
+  if (s.particlesDone) {}
+  else if (s.particles === 'fireflies') { drawParticles(ctx, s, R); const p = s.particleColor; s.particleColor = s.accentColor; s.particles = 'motes'; drawParticles(ctx, s, R); s.particleColor = p; s.particles = 'fireflies'; }
   else drawParticles(ctx, s, R);
   // fade into the info panel
   const panelColor = s.paper ? '#F3EBDD' : world.palette[0].hex;
@@ -306,6 +382,11 @@ function render(world) {
     <div class="chars">${chars}</div>`;
 }
 window.render = render;
+window.renderScene = function (season, time) {
+  const ctx = document.getElementById('c').getContext('2d'); ctx.clearRect(0, 0, W, H);
+  document.getElementById('panel').innerHTML = ''; document.getElementById('card').className = '';
+  drawVillage(ctx, { season, time }, rng(season + time));
+};
 </script>
 </body>
 </html>

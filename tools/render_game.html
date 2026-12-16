@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; }
+  #stage { width: 1080px; height: 1920px; position: relative; overflow: hidden; font-family: Georgia, "Times New Roman", serif; color: #fff; }
+  .sans { font-family: "Helvetica Neue", Arial, sans-serif; }
+  .glow { text-shadow: 0 0 18px rgba(31,224,143,.65), 0 2px 6px rgba(0,0,0,.9); }
+  .vglow { text-shadow: 0 0 20px rgba(138,63,252,.8), 0 2px 6px rgba(0,0,0,.9); }
+  .bar { height: 22px; border-radius: 12px; background: rgba(10,4,24,.75); border: 2px solid rgba(255,255,255,.35); overflow: hidden; }
+  .bar > i { display: block; height: 100%; }
+  .frame { background: linear-gradient(180deg, rgba(18,6,31,.82), rgba(18,6,31,.6)); border: 2px solid rgba(138,63,252,.7); box-shadow: 0 0 24px rgba(138,63,252,.45), inset 0 0 18px rgba(31,224,143,.15); border-radius: 18px; }
+  .diamond { display: inline-block; width: 14px; height: 14px; transform: rotate(45deg); border: 2px solid #1FE08F; margin-right: 14px; vertical-align: 2px; }
+  .rule { height: 2px; background: linear-gradient(90deg, transparent, #8A3FFC, #1FE08F, #8A3FFC, transparent); }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="c" width="1080" height="1920" style="position:absolute;inset:0"></canvas><div id="ui" style="position:absolute;inset:0"></div></div>
+<script>
+const ui = document.getElementById('ui');
+const ctx = document.getElementById('c').getContext('2d');
+const clear = () => { ctx.clearRect(0, 0, 1080, 1920); ui.innerHTML = ''; };
+
+// TikTok covers roughly the top 160px (tabs), the right 140px from y≈900 down (buttons) and the bottom 380px (caption).
+// Every overlay below stays inside the safe area.
+const HUD = {
+  'hud-explore': () => `
+    <div style="position:absolute;left:44px;top:190px;display:flex;gap:18px;align-items:center">
+      <div style="width:110px;height:110px;border-radius:50%;border:3px solid #1FE08F;box-shadow:0 0 22px rgba(31,224,143,.6);background:radial-gradient(circle at 50% 40%,#3a2a6a,#12061F)"></div>
+      <div style="width:330px">
+        <div class="sans" style="font-size:24px;font-weight:700;letter-spacing:.06em;margin-bottom:8px" class="glow">THE WANDERER <span style="opacity:.7;font-weight:400">· Lv 7</span></div>
+        <div class="bar" style="margin-bottom:10px"><i style="width:82%;background:linear-gradient(90deg,#0fa866,#1FE08F)"></i></div>
+        <div class="bar" style="height:16px"><i style="width:64%;background:linear-gradient(90deg,#5a1fc0,#8A3FFC)"></i></div>
+      </div>
+    </div>
+    <div style="position:absolute;right:44px;top:190px;width:200px;height:200px;border-radius:50%;border:3px solid rgba(255,255,255,.6);box-shadow:0 0 22px rgba(138,63,252,.6);background:radial-gradient(circle,#24124a 0%,#12061F 70%);overflow:hidden">
+      <svg width="200" height="200" viewBox="0 0 200 200"><path d="M10 140 C60 120 120 160 190 120" stroke="#3d8fb8" stroke-width="10" fill="none" opacity=".8"/>
+      <path d="M100 190 L100 40" stroke="#c9a55a" stroke-width="5" stroke-dasharray="8 8" fill="none" opacity=".8"/>
+      <circle cx="70" cy="80" r="8" fill="#FFB347"/><circle cx="140" cy="60" r="8" fill="#8A3FFC"/><circle cx="130" cy="150" r="8" fill="#FFB347"/>
+      <path d="M100 92 l14 26 l-14 -7 l-14 7z" fill="#1FE08F"/><text x="100" y="28" fill="#fff" font-size="20" text-anchor="middle" font-family="Georgia">N</text></svg>
+    </div>
+    <div class="frame" style="position:absolute;right:44px;top:415px;width:430px;padding:20px 24px">
+      <div class="sans" style="font-size:18px;letter-spacing:.3em;color:#1FE08F;margin-bottom:8px">QUEST</div>
+      <div style="font-size:30px;font-weight:700;margin-bottom:12px">Into the Gloamwood</div>
+      <div class="sans" style="font-size:22px;opacity:.9"><span class="diamond"></span>Find the Wardgate key <span style="opacity:.7">(0/1)</span></div>
+    </div>`,
+  'banner-location': () => `
+    <div style="position:absolute;left:0;right:0;top:560px;text-align:center">
+      <div class="sans glow" style="font-size:26px;letter-spacing:.45em;color:#1FE08F;margin-bottom:18px">LOCATION DISCOVERED</div>
+      <div class="vglow" style="font-size:104px;font-weight:700">Glimmerwick</div>
+      <div class="rule" style="width:640px;margin:22px auto 0"></div>
+    </div>`,
+  'banner-gloamwood': () => `
+    <div style="position:absolute;left:0;right:0;top:560px;text-align:center">
+      <div class="sans" style="font-size:26px;letter-spacing:.45em;color:#ff5a7a;margin-bottom:18px;text-shadow:0 0 18px rgba(255,60,100,.7),0 2px 6px #000">DANGER · ENTERING</div>
+      <div class="vglow" style="font-size:104px;font-weight:700">The Gloamwood</div>
+      <div class="rule" style="width:640px;margin:22px auto 0"></div>
+    </div>`,
+  'banner-quest': () => `
+    <div class="frame" style="position:absolute;left:120px;right:120px;top:600px;padding:36px 30px;text-align:center">
+      <div class="sans glow" style="font-size:26px;letter-spacing:.4em;color:#1FE08F;margin-bottom:14px">NEW QUEST</div>
+      <div style="font-size:58px;font-weight:700;margin-bottom:12px">The Lamplighter's Lost Flame</div>
+      <div class="sans" style="font-size:26px;opacity:.85">Speak to Old Fennick at The Sleeping Glimmerkin</div>
+    </div>`,
+  'prompt-enter': () => `
+    <div style="position:absolute;left:0;right:0;top:1280px;text-align:center">
+      <span class="frame sans" style="display:inline-block;padding:18px 30px;font-size:32px">
+        <span style="display:inline-block;width:48px;height:48px;line-height:48px;border-radius:10px;background:#1FE08F;color:#12061F;font-weight:800;margin-right:16px">E</span>Enter <b>The Sleeping Glimmerkin</b></span>
+    </div>`,
+  'enemy-goblin': () => `
+    <div style="position:absolute;left:0;right:0;top:470px;text-align:center">
+      <div class="sans" style="font-size:30px;font-weight:700;text-shadow:0 2px 6px #000">Bramble Goblin <span style="color:#ff5a7a">· Lv 6</span></div>
+      <div class="bar" style="width:320px;height:16px;margin:10px auto 0"><i style="width:100%;background:linear-gradient(90deg,#a0142e,#ff3d5a)"></i></div>
+    </div>`,
+  'boss-bar': () => `
+    <div style="position:absolute;left:90px;right:90px;top:1300px;text-align:center">
+      <div class="vglow" style="font-size:46px;font-weight:700;letter-spacing:.08em;margin-bottom:14px">THE THORN QUEEN</div>
+      <div class="bar" style="height:28px;border-color:rgba(255,255,255,.55)"><i style="width:91%;background:linear-gradient(90deg,#5a0f8a,#e040fb)"></i></div>
+    </div>`,
+  'quest-complete': () => `
+    <div style="position:absolute;left:0;right:0;top:620px;text-align:center">
+      <div class="sans glow" style="font-size:30px;letter-spacing:.45em;color:#1FE08F;margin-bottom:16px">QUEST COMPLETE</div>
+      <div style="font-size:72px;font-weight:700;margin-bottom:18px" class="vglow">Into the Gloamwood</div>
+      <div class="sans" style="font-size:30px"><span style="color:#FFB347">+250 gold</span> · <span style="color:#1FE08F">Jade Lantern of Warding</span></div>
+    </div>`,
+};
+window.renderHud = (name) => { clear(); ui.innerHTML = HUD[name](); };
+window.hudNames = Object.keys(HUD);
+
+// ---------------- Game-style map of Glimmerwick and the Gloamwood ----------------
+window.renderMap = () => {
+  clear();
+  const g = ctx.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, '#0b0418'); g.addColorStop(0.45, '#130826'); g.addColorStop(1, '#0f1f1a');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920);
+  let s = 7; const R = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+  // Gloamwood trees (top), friendly trees (bottom)
+  for (let i = 0; i < 520; i++) { const x = R() * 1080, y = 140 + R() * 860, r = 10 + R() * 18; ctx.fillStyle = `rgba(${40 + R() * 30},${10 + R() * 20},${70 + R() * 50},0.9)`; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }
+  for (let i = 0; i < 260; i++) { const x = R() * 1080, y = 1100 + R() * 800; if (Math.abs(x - 540) < 330 && y > 1180 && y < 1760) continue; ctx.fillStyle = `rgba(${20 + R() * 30},${80 + R() * 50},${50 + R() * 30},0.9)`; ctx.beginPath(); ctx.arc(x, y, 10 + R() * 16, 0, 7); ctx.fill(); }
+  // violet fog
+  for (let i = 0; i < 14; i++) { const x = R() * 1080, y = 180 + R() * 800, gl = ctx.createRadialGradient(x, y, 0, x, y, 180); gl.addColorStop(0, 'rgba(138,63,252,0.22)'); gl.addColorStop(1, 'rgba(138,63,252,0)'); ctx.fillStyle = gl; ctx.fillRect(x - 180, y - 180, 360, 360); }
+  // creek
+  ctx.strokeStyle = '#3d8fb8'; ctx.lineWidth = 22; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-20, 1520); ctx.bezierCurveTo(300, 1440, 640, 1640, 1100, 1480); ctx.stroke();
+  ctx.strokeStyle = 'rgba(31,224,143,.35)'; ctx.lineWidth = 6; ctx.stroke();
+  // the path
+  ctx.setLineDash([16, 14]); ctx.strokeStyle = '#c9a55a'; ctx.lineWidth = 7; ctx.beginPath();
+  ctx.moveTo(540, 1800); ctx.lineTo(540, 1560); ctx.bezierCurveTo(540, 1350, 560, 1200, 540, 1060); ctx.bezierCurveTo(500, 900, 300, 850, 270, 720); ctx.bezierCurveTo(250, 600, 470, 560, 700, 500); ctx.bezierCurveTo(860, 450, 780, 330, 560, 260); ctx.stroke(); ctx.setLineDash([]);
+  // Wardgate line
+  ctx.strokeStyle = 'rgba(224,64,251,.75)'; ctx.lineWidth = 4; ctx.beginPath(); for (let x = 0; x <= 1080; x += 20) ctx.lineTo(x, 1060 + Math.sin(x / 40) * 10); ctx.stroke();
+  const pin = (x, y, color, label, sub, side = 1, icon = '●') => {
+    const gl = ctx.createRadialGradient(x, y, 0, x, y, 46); gl.addColorStop(0, color + 'aa'); gl.addColorStop(1, color + '00'); ctx.fillStyle = gl; ctx.fillRect(x - 46, y - 46, 92, 92);
+    ctx.fillStyle = '#12061F'; ctx.strokeStyle = color; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(x, y, 20, 0, 7); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = color; ctx.font = '700 20px Helvetica, Arial'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(icon, x, y + 1);
+    ctx.textAlign = side > 0 ? 'left' : 'right'; ctx.textBaseline = 'alphabetic'; const tx = x + side * 34;
+    ctx.fillStyle = '#fff'; ctx.font = '700 30px Georgia'; ctx.shadowColor = '#000'; ctx.shadowBlur = 8; ctx.fillText(label, tx, y + 2);
+    if (sub) { ctx.font = '400 21px Helvetica, Arial'; ctx.fillStyle = 'rgba(255,255,255,.78)'; ctx.fillText(sub, tx, y + 30); } ctx.shadowBlur = 0;
+  };
+  // village
+  pin(540, 1660, '#1FE08F', 'Great Hollow Oak', 'library · village hall', 1, '✦');
+  pin(560, 1520, '#c9a55a', 'Firefly Bridge', null, 1, '⌒');
+  pin(90, 1640, '#FFB347', 'The Sleeping Glimmerkin', 'tavern · quests', 1, '♨');
+  pin(740, 1790, '#FFB347', 'Market Square', 'Moonwell · Lantern Market', 1, '◎');
+  pin(230, 1340, '#8A3FFC', "Briar's Stilt Hut", 'apothecary', 1, '⚗');
+  pin(860, 1320, '#FFB347', "Wren's Post Roost", null, -1, '✉');
+  pin(700, 1200, '#FFB347', "Lamplighter's Workshop", null, 1, '☼');
+  pin(540, 1060, '#e040fb', 'The Wardgate', 'beyond here: danger', 1, '⛩');
+  // gloamwood
+  pin(300, 880, '#ff5a7a', 'Whispering Thicket', 'Gloam Sprites', 1, '!');
+  pin(270, 720, '#ff5a7a', 'Goblin Warrens', 'Bramble Goblins', 1, '!');
+  pin(700, 500, '#ff5a7a', 'Gloam Court', 'evil fairy ring', -1, '!');
+  pin(880, 760, '#ff5a7a', 'Drowning Bog', 'Mossback Troll', -1, '!');
+  pin(560, 260, '#e040fb', 'The Thorn Throne', 'final boss', 1, '♛');
+  // title + legend
+  ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.font = '700 62px Georgia'; ctx.shadowColor = '#8A3FFC'; ctx.shadowBlur = 24; ctx.fillText('The Gloamwood', 540, 110); ctx.shadowBlur = 0;
+  ctx.font = '700 50px Georgia'; ctx.shadowColor = '#1FE08F'; ctx.shadowBlur = 24; ctx.fillText('Glimmerwick', 300, 1880); ctx.shadowBlur = 0;
+};
+</script>
+</body>
+</html>
