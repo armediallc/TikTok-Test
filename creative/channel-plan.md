@@ -33,7 +33,7 @@ The other six worlds stay in the repo as one-off specials (for example, Frostwak
 ---
 
 ## Week 1 schedule
-Credits: still = 8 · 5-second video = 60. **Week total ≈ 520 credits** (7 videos, 9 clips + 4 stills).
+Credits: still = 8 · 5-second video = 60. **Week total ≈ 520 credits** (7 videos: 8 clips + 5 stills).
 Tip: run each video preset as an **image first** (8 credits) to check the look, then animate the best still with `--image`.
 
 ### Day 1: POV, *"You found the door"* (Moonmoss)
