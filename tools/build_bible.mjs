@@ -92,6 +92,21 @@ for (const w of worlds) {
   console.log(`visuals/${w.id}.png`);
 }
 
+// channel signature card (the look shared by the focus worlds)
+if (data.channel_palette) {
+  const cp = data.channel_palette;
+  await page.evaluate((world) => window.render(world), {
+    id: 'channel-look', kicker: 'Channel signature look', name: 'Violet & Neon Jade',
+    logline: 'Vibrant purple and green glowing against deep night. Keep most of the frame dark so the colours pop.',
+    palette: cp, mood: ['vibrant', 'high contrast', 'glowing', 'magical', 'night'],
+    characters: [{ name: 'Focus worlds', role: data.focus.map((id) => worlds.find((w) => w.id === id).name).join(' + ') }],
+    scene: { sky: ['#05020d', '#12061F', '#2a0f55', '#8A3FFC'], layers: 'trees', layerColors: ['#2b1350', '#1d0c3a', '#140828', '#0b0418'],
+      particles: 'fireflies', particleColor: '#1FE08F', accentColor: '#8A3FFC', celestial: 'moon', celestialColor: '#E8F3FF', panel: '#12061F' },
+  });
+  await page.locator('#card').screenshot({ path: 'visuals/channel-look.png' });
+  console.log('visuals/channel-look.png');
+}
+
 // contact sheet + palette sheet
 const thumbs = worlds.map((w) => `<img src="${pathToFileURL(resolve(`visuals/${w.id}.png`)).href}">`).join('');
 await page.setViewportSize({ width: 2160, height: 1960 });
@@ -100,7 +115,8 @@ await page.setContent(`<body style="margin:0;background:#111;display:grid;grid-t
 await page.waitForLoadState('load');
 await page.screenshot({ path: 'visuals/overview.png', fullPage: true });
 
-const rows = worlds.map((w) => `<div class="row"><div class="name">${w.name}</div>${w.palette.map((p) => `<div class="c" style="background:${p.hex}"><span>${p.name}<br>${p.hex}</span></div>`).join('')}</div>`).join('');
+const focusRow = data.channel_palette ? `<div class="row"><div class="name">★ Channel look</div>${data.channel_palette.map((p) => `<div class="c" style="background:${p.hex}"><span>${p.name}<br>${p.hex}</span></div>`).join('')}</div><hr style="border:0;border-top:1px solid #333;margin:22px 0">` : '';
+const rows = focusRow + worlds.map((w) => `<div class="row"><div class="name">${(data.focus || []).includes(w.id) ? '★ ' : ''}${w.name}</div>${w.palette.map((p) => `<div class="c" style="background:${p.hex}"><span>${p.name}<br>${p.hex}</span></div>`).join('')}</div>`).join('');
 await page.setViewportSize({ width: 1600, height: 900 });
 await page.setContent(`<body style="margin:0;background:#141414;color:#eee;font-family:Helvetica,Arial,sans-serif;padding:40px">
   <style>.row{display:flex;align-items:stretch;gap:10px;margin-bottom:14px}.name{width:300px;font:700 24px Georgia,serif;display:flex;align-items:center}

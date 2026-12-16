@@ -9,6 +9,8 @@ For the closest match, generate one strong portrait first, then reuse it as a re
 | Brannoch | The Kiln-Born Knight | [Emberfall](worlds/emberfall.md) | Hulking knight whose armour is fused with basalt; a furnace glows through the gaps in his chest plate; a greatsword with a molten edge. |
 | Wren Thistlewick | Moth-Winged Courier | [Moonmoss Hollow](worlds/moonmoss.md) | Small fae with translucent moth wings, freckles that glow cyan, a leather satchel stuffed with glowing letters. |
 | The Old Lantern Stag | Guardian of the Hollow | [Moonmoss Hollow](worlds/moonmoss.md) | Ancient white stag whose antlers are woven branches holding glowing mushrooms and tiny sleeping spirits. |
+| Briar Vex | The Thornwitch | [Moonmoss Hollow](worlds/moonmoss.md) | Sharp-featured witch with a crown of violet brambles, glowing jade-green eyes and a cloak of moss sewn with night-blooming magenta flowers. |
+| The Glimmerkin | Forest Spirits (channel mascots) | [Moonmoss Hollow](worlds/moonmoss.md) | Tiny round glowing spirits, each the size of a plum, wearing leaf hats; they glow neon green and violet and always travel in groups. |
 | Ilse Mariner | Tide-Archivist | [The Drowned Archive](worlds/drowned-archive.md) | Young scholar with salt-white braids, round sea-glass spectacles, a long coat stitched together from old book pages. |
 | The Speaking Statue | Keeper of Forgotten Spells | [The Drowned Archive](worlds/drowned-archive.md) | Weathered marble colossus streaked with green verdigris tears; its eyes glow gold when it speaks. |
 | Pip Galewright | Kite Engineer | [The Skyward Isles](worlds/skyward-isles.md) | Freckled teen with brass goggles, a long patched red scarf and folding mechanical kite-wings on their back. |
@@ -19,5 +21,7 @@ For the closest match, generate one strong portrait first, then reuse it as a re
 | Hrimvald | The Glacier Giant | [Frostwake Reach](worlds/frostwake.md) | Mountain-sized giant of blue ice and black stone, snow on his shoulders, runes running down his arms. |
 | Madame Oriel | Dream-Bottler | [The Midnight Lantern Market](worlds/lantern-market.md) | Elegant merchant in a plum velvet coat hung with dozens of tiny glowing bottles, half-moon spectacles, a mischievous smile. |
 | Tock | The Paper Fox | [The Midnight Lantern Market](worlds/lantern-market.md) | Cream origami fox with jade-ink markings that can fold itself into new shapes. |
+| Jinx Marrow | Charm-Seller and Trickster | [The Midnight Lantern Market](worlds/lantern-market.md) | Grinning young trickster with violet hair, jade earrings and a patchwork coat covered in jangling glowing charms; sells luck by the ounce. |
+| The Lamplighter | Keeper of the Market | [The Midnight Lantern Market](worlds/lantern-market.md) | Tall, faceless figure in a long violet cloak with a glowing jade lantern where its head should be. |
 | Hana Kuroiro | Ink Wanderer | [Inkbrush Spirit Realm](worlds/inkbrush.md) | Wandering painter in a flowing black-and-white robe, a straw hat with a vermilion ribbon and a giant calligraphy brush on her back. |
 | Kitsune of Nine Brushes | Fox Spirit | [Inkbrush Spirit Realm](worlds/inkbrush.md) | White fox spirit with nine tails that end in dripping ink brushes, vermilion markings around the eyes. |

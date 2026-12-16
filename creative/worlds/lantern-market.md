@@ -10,8 +10,8 @@
 | Name | Hex |
 |---|---|
 | Velvet Night | `#1B1033` |
-| Plum Silk | `#5A2A6E` |
-| Jade Charm | `#2FA37C` |
+| Electric Plum | `#7B2FBF` |
+| Neon Jade | `#1FE08F` |
 | Lantern Amber | `#FFB347` |
 | Paper Cream | `#FFF1D6` |
 
@@ -37,6 +37,16 @@ Cream origami fox with jade-ink markings that can fold itself into new shapes.
 - **Signature motion:** Trots, then folds and unfolds into a bird, a lantern, back into a fox.
 - **Prompt description:** `a small origami fox made of cream paper with jade ink markings, glowing softly, on a wooden market counter`
 
+### Jinx Marrow: Charm-Seller and Trickster
+Grinning young trickster with violet hair, jade earrings and a patchwork coat covered in jangling glowing charms; sells luck by the ounce.
+- **Signature motion:** Flips a glowing coin that turns into a moth mid-air; charms jingle and flicker.
+- **Prompt description:** `a grinning young trickster with violet hair and jade earrings, wearing a patchwork coat covered in glowing jangling charms`
+
+### The Lamplighter: Keeper of the Market
+Tall, faceless figure in a long violet cloak with a glowing jade lantern where its head should be.
+- **Signature motion:** Glides silently; every lantern it passes flickers alight.
+- **Prompt description:** `a tall faceless figure in a long violet cloak with a glowing jade-green lantern in place of a head`
+
 ## Movement
 **Camera:**
 - Slow walk-through POV down the market alley
@@ -59,8 +69,13 @@ Image (run with `python generate.py image --preset lantern-market:image:1`):
 1. A winding night-market alley filled with magical stalls under hundreds of floating amber paper lanterns, cosy and mysterious, deep purple night
 2. An elegant merchant in a plum velvet coat covered in tiny glowing bottles, each holding a swirling miniature dream
 3. A small glowing origami fox sitting on a cluttered wooden counter between potion bottles and paper charms
+4. A tall faceless figure in a long violet cloak with a glowing jade lantern in place of a head, standing at the entrance of a night market full of violet and green lanterns, high contrast
+5. A grinning young trickster with violet hair and jade earrings, coat covered in glowing charms, holding up a glowing coin in a lantern-lit market stall, vivid purple and green
 
 Video (run with `python generate.py video --preset lantern-market:video:1`):
 1. Slow walking POV through a magical night market, floating lanterns bobbing overhead, steam rising from stalls, warm light
 2. A merchant uncorks a tiny glowing bottle and a swirling miniature galaxy of light spills out into the air
 3. A paper origami fox folds itself into a paper bird, flutters upward, then unfolds back into a fox
+4. Hundreds of violet and jade-green paper lanterns slowly rise into the night sky from a market square, static camera, gentle seamless loop
+5. A faceless lamplighter with a glowing lantern for a head walks down a dark alley, and each lantern it passes flickers alight in violet and green
+6. Macro close-up of hands folding a cream paper fox on a wooden counter; the fox suddenly blinks, shakes itself and trots away, soft violet and jade light

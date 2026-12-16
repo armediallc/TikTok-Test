@@ -4,7 +4,7 @@
 
 **Emberfall:** Ash Black `#1A1414` · Cinder Red `#8C2F1B` · Molten Orange `#E0662B` · Ember Gold `#F2B544` · Bone Ash `#D9CFC1`
 
-**Moonmoss Hollow:** Midnight Teal `#0B2A33` · Deep Moss `#1F4D3A` · Glow Cyan `#5FF2D8` · Spore Violet `#9B6BFF` · Moonpetal `#E8F3FF`
+**Moonmoss Hollow:** Midnight Teal `#0B2A33` · Deep Moss `#1F4D3A` · Neon Moss `#3DFF9A` · Spore Violet `#A05BFF` · Moonpetal `#E8F3FF`
 
 **The Drowned Archive:** Tide Slate `#22303C` · Sea Glass `#6FA3A6` · Marble `#E9E4DA` · Verdigris `#3F7F6E` · Gilt `#C9A55A`
 
@@ -14,6 +14,6 @@
 
 **Frostwake Reach:** Polar Night `#0E1A2B` · Iron Grey `#5A6470` · Glacier Blue `#8CC8E8` · Aurora Green `#5BE3A1` · Rune Ice `#E6F4FA`
 
-**The Midnight Lantern Market:** Velvet Night `#1B1033` · Plum Silk `#5A2A6E` · Jade Charm `#2FA37C` · Lantern Amber `#FFB347` · Paper Cream `#FFF1D6`
+**The Midnight Lantern Market:** Velvet Night `#1B1033` · Electric Plum `#7B2FBF` · Neon Jade `#1FE08F` · Lantern Amber `#FFB347` · Paper Cream `#FFF1D6`
 
 **Inkbrush Spirit Realm:** Rice Paper `#F3EBDD` · Mist Grey `#A7A9A6` · Sumi Black `#1C1C1C` · Vermilion `#D2422E` · Plum Blossom `#E6A1B3`

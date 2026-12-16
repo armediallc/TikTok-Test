@@ -222,10 +222,10 @@ function drawRooftops(ctx, s, R) {
   });
   // lantern strings
   for (let row = 0; row < 3; row++) {
-    const y0 = 600 + row * 130, sag = 80;
+    const y0 = 500 + row * 115, sag = 80;
     ctx.strokeStyle = hexA('#FFF1D6', 0.35); ctx.lineWidth = 2; ctx.beginPath();
     for (let x = 0; x <= W; x += 10) { const t = x / W; ctx.lineTo(x, y0 + sag * 4 * t * (1 - t)); } ctx.stroke();
-    for (let x = 40; x < W; x += 70) { const t = x / W, y = y0 + sag * 4 * t * (1 - t); lantern(ctx, x, y + 26, 13 + row * 3, row % 2 ? '#2FA37C' : s.accentColor); }
+    for (let x = 40; x < W; x += 70) { const t = x / W, y = y0 + sag * 4 * t * (1 - t); lantern(ctx, x, y + 26, 13 + row * 3, row % 2 ? (s.jade || '#2FA37C') : s.accentColor); }
   }
 }
 function lantern(ctx, x, y, r, col) {
@@ -272,7 +272,7 @@ function drawParticles(ctx, s, R) {
       for (let i = 0; i < 14; i++) { const x = 520 + R() * 480, y = 120 + R() * 380, w = 10 + R() * 14; ctx.beginPath(); ctx.moveTo(x - w, y - w * 0.4); ctx.quadraticCurveTo(x - w * 0.4, y - w * 0.5, x, y); ctx.quadraticCurveTo(x + w * 0.4, y - w * 0.5, x + w, y - w * 0.4); ctx.stroke(); } break;
     case 'stars': drawStarsBg(ctx, R, 260, col, 520); for (let i = 0; i < 50; i++) { ctx.fillStyle = hexA('#F0C27B', R() * 0.7); ctx.fillRect(R() * W, 900 + R() * 450, 2, 2); } break;
     case 'snow': for (let i = 0; i < 420; i++) { ctx.fillStyle = hexA(col, 0.3 + R() * 0.6); ctx.beginPath(); ctx.arc(R() * W, R() * 1400, 1 + R() * 3.2, 0, 7); ctx.fill(); } break;
-    case 'lanterns': for (let i = 0; i < 46; i++) { const y = 80 + R() * 650; lantern(ctx, R() * W, y, 8 + (y / 650) * 14 * R() + 4, R() < 0.15 ? '#2FA37C' : col); } break;
+    case 'lanterns': for (let i = 0; i < 46; i++) { const y = 80 + R() * 650; lantern(ctx, R() * W, y, 8 + (y / 650) * 14 * R() + 4, R() < (s.jade ? 0.4 : 0.15) ? (s.jade || '#2FA37C') : col); } break;
     case 'petals': for (let i = 0; i < 46; i++) { ctx.save(); ctx.translate(R() * W, 200 + R() * 1100); ctx.rotate(R() * 6.3); ctx.fillStyle = hexA(col, 0.6 + R() * 0.35); ctx.beginPath(); ctx.ellipse(0, 0, 9, 5, 0, 0, 7); ctx.fill(); ctx.restore(); } break;
   }
 }
@@ -298,7 +298,7 @@ function render(world) {
   document.getElementById('card').className = s.paper ? 'light' : '';
   const chars = world.characters.map(c => `<b>${c.name}</b> — ${c.role}`).join('<br>');
   document.getElementById('panel').innerHTML = `
-    <div class="kicker">World ${world.index} of ${world.total} · Moodboard</div>
+    <div class="kicker">${world.kicker || `World ${world.index} of ${world.total} · Moodboard`}</div>
     <h1>${world.name}</h1>
     <p class="logline">${world.logline}</p>
     <div class="swatches">${world.palette.map(p => `<div class="sw"><div class="chip" style="background:${p.hex}"></div><div class="n">${p.name}</div><div class="h">${p.hex}</div></div>`).join('')}</div>
