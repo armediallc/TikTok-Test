@@ -26,6 +26,7 @@ This page covers what still needs editing, the official storyline, how the chann
 
 ### Must do before the first real video
 - [x] **Style prompt**: the new `retro-game` style is now the default in `creative/worlds.json` (section 6). "Glossy" is gone.
+- [x] **Style switched to match the reference video** (Dec 17): `dream-cgi` (smooth 3D CGI, bumpy textures, bloom) is now the default. New mockups: `visuals/mockups/cgi/` and `visuals/characters/cgi/`.
 - [x] **Added the 5 landscapes**: `glimmerwick:image:8–12` and `video:10–14`, plus an eyes close-up (`image:13`, `video:15`) and the lantern (`image:14`, `video:16`). Landscape stills use their mockup as a layout guide automatically. A new `--time blood-moon` option was added too.
 - [x] **Replaced the 4 characters that were too close to the reference video**:
   - Old Sol Groovington → **Morrow the Moonmoth** (`meet:12`)

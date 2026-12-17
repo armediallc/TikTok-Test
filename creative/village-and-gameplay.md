@@ -84,7 +84,7 @@ Full table: [world page](worlds/glimmerwick.md#characters-you-run-into).
 | `bodycam` | Chest-mounted action cam, slight shake | Found-footage horror moments |
 | `drone` | Smooth aerial | Establishing shots, seasons |
 
-Everything uses the **90s dark fantasy game** style (`retro-game`) by default ([style guide](dream-tour-style.md)). `--style painterly` and `--style live-action` are still available for experiments.
+Everything uses the **90s 3D CGI** style (`dream-cgi`, like the reference video) by default ([style guide](dream-tour-style.md)). `--style painterly` and `--style live-action` are still available for experiments.
 
 ### Making it feel like real gameplay
 - **Keep the player consistent:** generate one image of *The Wanderer* (prompt on the world page) and pass it as `--ref` for over-the-shoulder shots.

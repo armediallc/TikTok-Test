@@ -478,12 +478,12 @@
         }
       ],
       "mockups": {
-        "image:6": "visuals/mockups/03-blood-moon-bridge.png",
-        "image:8": "visuals/mockups/01-lava-falls.png",
-        "image:9": "visuals/mockups/02-goo-vat-cellar.png",
-        "image:10": "visuals/mockups/03-blood-moon-bridge.png",
-        "image:11": "visuals/mockups/04-crystal-cave.png",
-        "image:12": "visuals/mockups/05-goo-river-swamp.png"
+        "image:6": "visuals/mockups/cgi/03-blood-moon-bridge.png",
+        "image:8": "visuals/mockups/cgi/01-lava-falls.png",
+        "image:9": "visuals/mockups/cgi/02-goo-vat-cellar.png",
+        "image:10": "visuals/mockups/cgi/03-blood-moon-bridge.png",
+        "image:11": "visuals/mockups/cgi/04-crystal-cave.png",
+        "image:12": "visuals/mockups/cgi/05-goo-river-swamp.png"
       }
     },
     {
@@ -1545,14 +1545,14 @@
     }
   ],
   "styles": {
-    "dream-cgi": "retro 1990s CGI 3D render like a vintage fantasy PC game, bump-mapped textures, psychedelic neon violet, cyan, toxic green and lava orange, deep blue-black shadows, surreal trippy glow",
+    "dream-cgi": "late-1990s pre-rendered 3D CGI fantasy PC game look, bump-mapped mottled textures, smooth organic gnarled shapes, glowing faceted gems, saturated neon violet, toxic green, lava orange, cyan glow, soft bloom, black shadows, eerie",
     "painterly": "cinematic fantasy concept art, vibrant saturated colours, high contrast, glowing light against deep shadows, painterly, subtle film grain",
     "live-action": "photorealistic live-action footage, cinema camera, realistic textures, practical lighting, vivid violet and neon green glow, high contrast",
     "retro-game": "late-90s PS1-era pre-rendered fantasy game graphics, matte, no reflections, chunky low-res dithered textures, faceted glowing gems, jagged gnarled shapes, dark eerie mood, neon violet, toxic green, lava orange, cyan glow, black shadows",
     "coloring-book": "black and white line art coloring book page, clean bold black outlines, no shading, no colour, no grey, white background, simple clear shapes to colour in",
     "storybook": "friendly children's picture book illustration with a soft retro 90s game look, gentle warm moonlight, cute rounded characters, glowing gems, cosy and magical, not scary"
   },
-  "default_style": "retro-game",
+  "default_style": "dream-cgi",
   "times": {
     "sunrise": "at sunrise, a swirling sky melting from violet to hot pink to tangerine, a glowing sun with rays cresting the hills, rainbow lens flares, mist",
     "dawn": "at dawn, soft pink and lilac light, low mist, dew sparkling",

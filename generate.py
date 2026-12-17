@@ -159,7 +159,7 @@ def main() -> None:
     parser.add_argument("--season", help="spring, summer, autumn, winter")
     parser.add_argument("--time", help="sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon, blood-moon")
     parser.add_argument("--shot", help="Gameplay camera: fps, combat, ots, bodycam, drone")
-    parser.add_argument("--style", help="retro-game (default), dream-cgi, coloring-book, storybook, painterly or live-action")
+    parser.add_argument("--style", help="dream-cgi (default: 90s 3D CGI), retro-game, coloring-book, storybook, painterly or live-action")
     parser.add_argument("--no-style", action="store_true", help="Don't append a style to the prompt")
     parser.add_argument("--ref", action="append", help="Reference image to keep the same place/character (up to 3)")
     parser.add_argument("--no-mockup", action="store_true", help="Don't use the preset's mockup image as a layout reference")

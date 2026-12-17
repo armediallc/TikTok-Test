@@ -1,6 +1,6 @@
 # Style guide: 90s dark fantasy game
 
-This is the channel's look. Every prompt gets it automatically: the `retro-game` style is the default in `creative/worlds.json`.
+This is the channel's look. Every prompt gets it automatically: the `dream-cgi` style (smooth 90s 3D CGI, like the reference video) is the default in `creative/worlds.json`. The older flat, pixelated `retro-game` look is still available with `--style retro-game`.
 
 ![Landscape mockups](../visuals/mockups/landscapes-strip.png)
 

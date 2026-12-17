@@ -83,7 +83,7 @@ The [village guide](creative/village-and-gameplay.md) walks through these step b
 | `--season` / `--time` | spring, summer, autumn, winter / sunrise, dawn, day, golden-hour, sunset, dusk, night, full-moon, blood-moon |
 | `--shot` | Camera: glide, face (the main moves), fps, combat, ots, bodycam, drone |
 | `--ref master.png` | Keep the same place or character as a reference image (up to 3) |
-| `--style` | retro-game (default: 90s dark fantasy game), coloring-book, storybook, dream-cgi, painterly or live-action |
+| `--style` | dream-cgi (default: 90s 3D CGI, like the reference video), retro-game, coloring-book, storybook, painterly or live-action |
 | `--no-mockup` | Landscape presets send their mockup as a layout reference; this turns that off |
 | `--dry-run` | Show the final prompt and credit cost without spending anything |
 | `--duration 5` | Video length, 2–10 seconds (12 credits per second) |
